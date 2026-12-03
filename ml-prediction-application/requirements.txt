@@ -1,0 +1,10 @@
+# model.pkl was saved with these versions; load it with the same scikit-learn version
+# (or re-run training.ipynb to save the model again with your version).
+scikit-learn==1.9.1
+pandas>=2.2
+numpy>=2.0
+joblib>=1.4
+streamlit>=1.40
+# only for re-running training.ipynb
+matplotlib>=3.8
+notebook
