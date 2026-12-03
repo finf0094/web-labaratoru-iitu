@@ -1,0 +1,44 @@
+{
+  "model_name": "SVM (RBF)",
+  "task": "classification",
+  "target": "final_result",
+  "classes": [
+    "Fail",
+    "Pass"
+  ],
+  "main_metric": "F1 (macro), repeated stratified 5-fold CV",
+  "f1_macro": 0.809,
+  "f1_std": 0.109,
+  "accuracy": 0.818,
+  "n_records": 60,
+  "features": [
+    "study_hours",
+    "attendance",
+    "previous_gpa",
+    "sleep_hours",
+    "assignments_done",
+    "part_time_job"
+  ],
+  "training_ranges": {
+    "study_hours": [
+      1.0,
+      29.0
+    ],
+    "attendance": [
+      44.0,
+      100.0
+    ],
+    "previous_gpa": [
+      1.41,
+      4.0
+    ],
+    "sleep_hours": [
+      4.5,
+      9.2
+    ],
+    "assignments_done": [
+      4.0,
+      10.0
+    ]
+  }
+}

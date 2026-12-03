@@ -94,3 +94,9 @@ python3 common/make_reference_docx.py
 | [`web-pw-10-form-validation/`](web-pw-10-form-validation/) | **PW10.** Form validation and data processing — Flask | `pip install flask && python3 app.py` |
 
 В каждой папке есть `README.md` (как запустить, что сдавать, как защищать), автотесты (`python3 -m unittest discover tests`), а в PW9 и PW10 ещё скриншоты и `ANSWERS.md`.
+
+## Machine Learning — Prediction Application
+
+| Папка | Работа | Запуск |
+|---|---|---|
+| [`ml-prediction-application/`](ml-prediction-application/) | **Prediction Application** — прогноз Pass/Fail студента: датасет, ноутбук с 5 моделями, `model.pkl` (SVM), приложение Streamlit, тесты, скриншоты, отчёт `.docx` | `pip install -r requirements.txt && streamlit run app.py` |
