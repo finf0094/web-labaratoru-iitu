@@ -1,0 +1,8 @@
+{
+ "records_raw": 544,
+ "duplicates_removed": 31,
+ "missing_abstract": 48,
+ "missing_country": 162,
+ "missing_citations_arxiv": 30,
+ "records_clean": 513
+}

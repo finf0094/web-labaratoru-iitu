@@ -1,0 +1,53 @@
+@startuml
+title Component diagram — modules and interfaces (Kulush Askhat)
+skinparam shadowing false
+skinparam componentStyle uml2
+package "Browser: Vue 3 SPA (PWA)" {
+  [exam] as WExam
+  [offline\n(IndexedDB, event log,\nsync loop, chunk upload)] as WOff
+  [proctoring\n(Web Worker, MediaPipe,\nring buffer)] as WProc
+  [oral] as WOral
+  [review / authoring / admin] as WStaff
+}
+package "Shared packages" {
+  [@exam/contracts\n(Zod schemas)] as Contracts
+  [@exam/integrity\n(JCS, SHA-256 chain, HMAC)] as Integrity
+}
+package "API: Node.js + Fastify (modular monolith)" {
+  [auth] as AAuth
+  [attempts] as AAtt
+  [sync] as ASync
+  [blobs] as ABlobs
+  [review] as ARev
+  [oral] as AOral
+  [preload] as APre
+}
+[worker\n(analysis, risk score,\nmerge-audio, retention)] as Worker
+database "PostgreSQL" as PG
+folder "Blob storage" as FS
+[LiveKit] as LK
+interface "HTTPS /api" as API
+WExam --> WOff
+WProc --> WOff : signals,\nfragments
+WOff --> API
+WOral --> LK : WebRTC
+WStaff --> API
+API - ASync
+API - AAtt
+API - ABlobs
+API - ARev
+API - AAuth
+API - AOral
+API - APre
+WOff ..> Integrity
+ASync ..> Integrity
+WOff ..> Contracts
+ASync ..> Contracts
+ASync --> PG
+AAtt --> PG
+ARev --> PG
+ABlobs --> FS
+AOral --> LK : tokens,\nwebhooks
+Worker --> PG
+Worker --> FS
+@enduml

@@ -1,0 +1,45 @@
+@startuml
+title Object diagram — one attempt and its hash chain (Kulush Askhat)
+skinparam shadowing false
+object "a1 : Attempt" as a1 {
+  status = active
+  lastSeq = 3
+  lastHash = "9c4e…"
+  chainBrokenAt = null
+}
+object "e1 : Event" as e1 {
+  seq = 1
+  type = session.started
+  prevHash = h0 = SHA-256("genesis|a1")
+  hash = "51a2…"
+}
+object "e2 : Event" as e2 {
+  seq = 2
+  type = network.changed
+  data = {from: online, to: offline}
+  prevHash = "51a2…"
+  hash = "07fd…"
+}
+object "e3 : Event" as e3 {
+  seq = 3
+  type = answer
+  data = {questionId: q4, value: "B"}
+  prevHash = "07fd…"
+  hash = "9c4e…"
+}
+object "q4 : Question" as q4 {
+  kind = single choice
+}
+object "ans : Answer" as ans {
+  questionId = q4
+  value = "B"
+  seq = 3
+}
+a1 *-- e1
+a1 *-- e2
+a1 *-- e3
+e1 <.. e2 : prevHash
+e2 <.. e3 : prevHash
+a1 *-- ans
+ans --> q4
+@enduml

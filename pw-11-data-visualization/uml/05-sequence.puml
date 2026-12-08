@@ -1,0 +1,32 @@
+@startuml
+title Sequence diagram — answering during a connection loss (Kulush Askhat)
+skinparam shadowing false
+actor Student
+participant "Exam page" as UI
+participant "Event log\n(offline module)" as Log
+database "IndexedDB" as IDB
+participant "Sync loop" as Sync
+participant "API /attempts/:id/sync" as API
+database "PostgreSQL" as PG
+== Network is lost ==
+Student -> UI : choose answer
+UI -> Log : append(answer)
+Log -> Log : h_i = SHA-256(h_(i-1) | JCS(event))\nmac_i = HMAC(K, h_i)
+Log -> IDB : one transaction:\nevent + answer projection
+IDB --> Log : committed (≈15 ms)
+Log --> UI : "Answer saved"
+Sync -> API : POST batch
+API -[#red]x Sync : network error
+Sync -> Sync : backoff 1, 2, 4 … 30 s (±25 %)
+== Network returns ==
+Sync <- Sync : browser "online" event\nwakes the loop
+Sync -> API : POST unacknowledged events
+activate API
+API -> PG : lock attempt row
+API -> API : skip accepted seq,\nstop at a gap,\ncheck prevHash, hash, mac
+API -> PG : INSERT events (append-only)\n+ receivedAt, project answers
+API --> Sync : ack seq, status, deadline, commands
+deactivate API
+Sync -> IDB : mark acknowledged
+Sync --> UI : "Everything saved"
+@enduml

@@ -21,7 +21,7 @@ if [ -z "$FILTER" ] || [[ "pw-04" == "$FILTER"* ]]; then
   python3 pw-04-citation-and-literature-review/tools/generate_citations.py
 fi
 
-for dir in lab-* pw-*; do
+for dir in lab-* pw-* end-term-*; do
   [ -d "$dir" ] || continue
   if [ -n "$FILTER" ] && [[ "$dir" != "$FILTER"* ]]; then continue; fi
 
@@ -49,13 +49,34 @@ for dir in lab-* pw-*; do
     out="$dir/${name//_/}_${group}_PW6.docx"
     rm -f "$dir"/*_PW6.docx
   fi
+  # A work may carry build.conf (PW7+): OUT_NAME (file name), PROFILE (formatting profile of
+  # common/make_reference_docx.py), CSL (citation style), TOC (1/0), FILTERS (Lua filters),
+  # PRE (a command run first, e.g. figure generation), BIBFILE (bibliography). references.json in the folder replaces
+  # the common bibliography.
+  bib="$BIB"; csl="common/csl/ieee.csl"; toc=(--toc --toc-depth 2)
+  if [ -f "$dir/build.conf" ]; then
+    OUT_NAME=""; PROFILE=""; CSL=""; TOC=1; FILTERS=""; PRE=""; BIBFILE=""
+    # shellcheck disable=SC1090
+    source "$dir/build.conf"
+    if [ -n "$PRE" ]; then (eval "$PRE") >/dev/null; fi
+    [ -n "$OUT_NAME" ] && { rm -f "$out"; out="$dir/$OUT_NAME"; }
+    if [ -n "$PROFILE" ]; then
+      ref="common/reference-$PROFILE.docx"
+      [ -f "$ref" ] || python3 common/make_reference_docx.py "$PROFILE"
+    fi
+    [ -n "$CSL" ] && csl="$CSL"
+    [ -n "$BIBFILE" ] && bib="$BIBFILE"
+    [ "$TOC" = 1 ] || toc=()
+    for f in $FILTERS; do extra+=(--lua-filter "$f"); done
+  fi
+  [ -f "$dir/references.json" ] && bib="$dir/references.json"
   pandoc "${inputs[@]}" \
     --from markdown \
-    --citeproc --bibliography "$BIB" --csl common/csl/ieee.csl \
+    --citeproc --bibliography "$bib" --csl "$csl" \
     --metadata link-citations=true \
     --resource-path "$dir:$dir/report" \
     --reference-doc "$ref" \
-    --toc --toc-depth 2 \
+    "${toc[@]}" \
     "${extra[@]}" \
     -o "$out"
   echo "built $out"

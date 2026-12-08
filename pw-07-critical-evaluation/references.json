@@ -1,0 +1,472 @@
+[
+ {
+  "id": "nigam2021",
+  "type": "article-journal",
+  "title": "A Systematic Review on AI-based Proctoring Systems: Past, Present and Future",
+  "author": [
+   {
+    "family": "Nigam",
+    "given": "Aditya"
+   },
+   {
+    "family": "Pasricha",
+    "given": "Rhitvik"
+   },
+   {
+    "family": "Singh",
+    "given": "Tarishi"
+   },
+   {
+    "family": "Churi",
+    "given": "Prathamesh Padmakar"
+   }
+  ],
+  "container-title": "Education and Information Technologies",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "volume": "26",
+  "issue": "5",
+  "page": "6421–6445",
+  "DOI": "10.1007/s10639-021-10597-x"
+ },
+ {
+  "id": "coghlan2021",
+  "type": "article-journal",
+  "title": "Good Proctor or “Big Brother”? Ethics of Online Exam Supervision Technologies",
+  "author": [
+   {
+    "family": "Coghlan",
+    "given": "Simon"
+   },
+   {
+    "family": "Miller",
+    "given": "Tim"
+   },
+   {
+    "family": "Paterson",
+    "given": "Jeannie"
+   }
+  ],
+  "container-title": "Philosophy & Technology",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "volume": "34",
+  "issue": "4",
+  "page": "1581–1606",
+  "DOI": "10.1007/s13347-021-00476-1"
+ },
+ {
+  "id": "yoderhimes2022",
+  "type": "article-journal",
+  "title": "Racial, skin tone, and sex disparities in automated proctoring software",
+  "author": [
+   {
+    "family": "Yoder-Himes",
+    "given": "Deborah R."
+   },
+   {
+    "family": "Asif",
+    "given": "Alina"
+   },
+   {
+    "family": "Kinney",
+    "given": "Kaelin"
+   },
+   {
+    "family": "Brandt",
+    "given": "Tiffany J."
+   },
+   {
+    "family": "Cecil",
+    "given": "Rhiannon E."
+   },
+   {
+    "family": "Himes",
+    "given": "Paul"
+   },
+   {
+    "family": "Cashon",
+    "given": "Cara H."
+   },
+   {
+    "family": "Hopp",
+    "given": "Rachel"
+   },
+   {
+    "family": "Ross",
+    "given": "Edna"
+   }
+  ],
+  "container-title": "Frontiers in Education",
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "volume": "7",
+  "page": "881449",
+  "DOI": "10.3389/feduc.2022.881449"
+ },
+ {
+  "id": "kleppmann2019",
+  "type": "paper-conference",
+  "title": "Local-first software: you own your data, in spite of the cloud",
+  "author": [
+   {
+    "family": "Kleppmann",
+    "given": "Martin"
+   },
+   {
+    "family": "Wiggins",
+    "given": "Adam"
+   },
+   {
+    "family": "Hardenberg",
+    "given": "Peter van"
+   },
+   {
+    "family": "McGranaghan",
+    "given": "Mark"
+   }
+  ],
+  "container-title": "ACM SIGPLAN International Symposium on New Ideas, New Paradigms, and Reflections on Programming and Software (Onward!)",
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "page": "154–178",
+  "DOI": "10.1145/3359591.3359737"
+ },
+ {
+  "id": "hevner2004",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Hevner",
+    "given": "Alan R."
+   },
+   {
+    "family": "March",
+    "given": "Salvatore T."
+   },
+   {
+    "family": "Park",
+    "given": "Jinsoo"
+   },
+   {
+    "family": "Ram",
+    "given": "Sudha"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2004
+    ]
+   ]
+  },
+  "title": "Design science in information systems research",
+  "container-title": "MIS Quarterly",
+  "volume": "28",
+  "issue": "1",
+  "page": "75-105",
+  "DOI": "10.2307/25148625"
+ },
+ {
+  "id": "creswell2018rd",
+  "type": "book",
+  "author": [
+   {
+    "family": "Creswell",
+    "given": "John W."
+   },
+   {
+    "family": "Creswell",
+    "given": "J. David"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "title": "Research design: Qualitative, quantitative, and mixed methods approaches",
+  "edition": "5",
+  "publisher": "SAGE",
+  "publisher-place": "Thousand Oaks, CA",
+  "ISBN": "978-1-5063-8670-6"
+ },
+ {
+  "id": "shih2024",
+  "type": "article",
+  "title": "AI-assisted gaze detection for proctoring online exams",
+  "author": [
+   {
+    "family": "Shih",
+    "given": "Yong-Siang"
+   },
+   {
+    "family": "Zhao",
+    "given": "Zach"
+   },
+   {
+    "family": "Niu",
+    "given": "Chenhao"
+   },
+   {
+    "family": "Iberg",
+    "given": "Bruce"
+   },
+   {
+    "family": "Sharpnack",
+    "given": "James"
+   },
+   {
+    "family": "Baig",
+    "given": "Mirza Basim"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "arXiv preprint arXiv:2409.16923 (HCOMP-24 Works-in-Progress and Demonstration track)",
+  "DOI": "10.48550/arXiv.2409.16923",
+  "URL": "https://arxiv.org/abs/2409.16923"
+ },
+ {
+  "id": "burgess2022",
+  "type": "paper-conference",
+  "title": "Watching the watchers: Bias and vulnerability in remote proctoring software",
+  "author": [
+   {
+    "family": "Burgess",
+    "given": "Ben"
+   },
+   {
+    "family": "Ginsberg",
+    "given": "Avi"
+   },
+   {
+    "family": "Felten",
+    "given": "Edward W."
+   },
+   {
+    "family": "Cohney",
+    "given": "Shaanan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "31st USENIX Security Symposium (USENIX Security 22)",
+  "publisher": "USENIX Association",
+  "note": "arXiv:2205.03009",
+  "DOI": "10.48550/arXiv.2205.03009",
+  "URL": "https://arxiv.org/abs/2205.03009"
+ },
+ {
+  "id": "balash2021",
+  "type": "paper-conference",
+  "title": "Examining the examiners: Students' privacy and security perceptions of online proctoring services",
+  "author": [
+   {
+    "family": "Balash",
+    "given": "David G."
+   },
+   {
+    "family": "Kim",
+    "given": "Dongkun"
+   },
+   {
+    "family": "Shaibekova",
+    "given": "Darikia"
+   },
+   {
+    "family": "Fainchtein",
+    "given": "Rahel A."
+   },
+   {
+    "family": "Sherr",
+    "given": "Micah"
+   },
+   {
+    "family": "Aviv",
+    "given": "Adam J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Seventeenth Symposium on Usable Privacy and Security (SOUPS 2021)",
+  "page": "633–652",
+  "DOI": "10.48550/arXiv.2106.05917"
+ },
+ {
+  "id": "rastogi2023",
+  "type": "article-journal",
+  "title": "A taxonomy of human and ML strengths in decision-making to investigate human-ML complementarity",
+  "author": [
+   {
+    "family": "Rastogi",
+    "given": "Charvi"
+   },
+   {
+    "family": "Leqi",
+    "given": "Liu"
+   },
+   {
+    "family": "Holstein",
+    "given": "Kenneth"
+   },
+   {
+    "family": "Heidari",
+    "given": "Hoda"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Proceedings of the AAAI Conference on Human Computation and Crowdsourcing",
+  "volume": "11",
+  "issue": "1",
+  "page": "127–139",
+  "DOI": "10.1609/hcomp.v11i1.27554"
+ },
+ {
+  "id": "belzak2024",
+  "type": "article-journal",
+  "title": "Measuring variability in proctor decision making on high-stakes assessments: Improving test security in the digital age",
+  "author": [
+   {
+    "family": "Belzak",
+    "given": "William C. M."
+   },
+   {
+    "family": "Lockwood",
+    "given": "J. R."
+   },
+   {
+    "family": "Attali",
+    "given": "Yigal"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "Educational Measurement: Issues and Practice",
+  "volume": "43",
+  "issue": "1",
+  "page": "52–65",
+  "DOI": "10.1111/emip.12591"
+ },
+ {
+  "id": "team2026",
+  "type": "manuscript",
+  "title": "Сохранность ответов на онлайн-экзаменах при нестабильном интернете: архитектура local-first с журналом событий на хеш-цепочке и её экспериментальная оценка [Answer preservation in online exams under unstable internet: a local-first architecture with a hash-chained event log and its experimental evaluation]",
+  "author": [
+   {
+    "family": "Zholdygaliev",
+    "given": "Serik"
+   },
+   {
+    "family": "Kulush",
+    "given": "Askhat"
+   },
+   {
+    "family": "Yermukhan",
+    "given": "Ravil"
+   },
+   {
+    "family": "Kamalova",
+    "given": "Sofia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "publisher": "International Information Technology University",
+  "publisher-place": "Almaty",
+  "genre": "Unpublished manuscript"
+ },
+ {
+  "id": "brooke1996",
+  "type": "chapter",
+  "author": [
+   {
+    "family": "Brooke",
+    "given": "John"
+   }
+  ],
+  "editor": [
+   {
+    "family": "Jordan",
+    "given": "Patrick W."
+   },
+   {
+    "family": "Thomas",
+    "given": "B."
+   },
+   {
+    "family": "Weerdmeester",
+    "given": "Bernard A."
+   },
+   {
+    "family": "McClelland",
+    "given": "Ian L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1996
+    ]
+   ]
+  },
+  "title": "SUS: A \"quick and dirty\" usability scale",
+  "container-title": "Usability evaluation in industry",
+  "page": "189-194",
+  "publisher": "Taylor & Francis",
+  "publisher-place": "London"
+ }
+]

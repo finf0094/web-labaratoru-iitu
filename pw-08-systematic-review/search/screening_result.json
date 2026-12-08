@@ -1,0 +1,1466 @@
+{
+ "counts": {
+  "identified": 544,
+  "by_source": {
+   "OpenAlex": 507,
+   "arXiv": 37
+  },
+  "duplicates_removed": 31,
+  "screened": 513,
+  "excluded_no_abstract": 48,
+  "excluded_stage1_rules": 357,
+  "assessed_for_eligibility": 108,
+  "excluded_eligibility": {
+   "E2": 41,
+   "E1": 17,
+   "E3": 7
+  },
+  "not_yet_decided": 0,
+  "included": 43
+ },
+ "stage1": [
+  {
+   "key": "onlineexamsystemandrealtimeproctoring",
+   "year": 2022,
+   "title": "Online Exam System and Real Time Proctoring"
+  },
+  {
+   "key": "smartproctorlightweightprivacycentricremoteexammonitoring",
+   "year": 2025,
+   "title": "Smart Proctor: Lightweight, Privacy-Centric Remote Exam Monitoring"
+  },
+  {
+   "key": "onlineexamproctoringacomprehensivereviewandcriticalanalysis",
+   "year": 2025,
+   "title": "Online Exam Proctoring: A Comprehensive Review and Critical Analysis"
+  },
+  {
+   "key": "experiencesofconductingonlineexamproctoringinlowresourcesettingsasrilankancasest",
+   "year": 2023,
+   "title": "EXPERIENCES OF CONDUCTING ONLINE EXAM PROCTORING IN LOW-RESOURCE SETTINGS: A SRI LANKAN CASE STUDY"
+  },
+  {
+   "key": "artificialintelligenceenabledonlineexamproctoringsystemstechnologieschallengesan",
+   "year": 2025,
+   "title": "Artificial Intelligence-Enabled Online Exam Proctoring Systems: Technologies, Challenges, and Scalable Solutions for Remote Education"
+  },
+  {
+   "key": "tertiarystudentattitudestoinvigilatedonlinesummativeexaminations",
+   "year": 2016,
+   "title": "Tertiary student attitudes to invigilated, online summative examinations"
+  },
+  {
+   "key": "experiencewithlanguageonlineexam",
+   "year": 2017,
+   "title": "Experience with Language Online Exam"
+  },
+  {
+   "key": "unpackingthechallengesofproctoredonlineexaminationinhighereducationacasestudyofa",
+   "year": 2025,
+   "title": "Unpacking the Challenges of Proctored Online Examination in Higher Education: A Case Study of a Ghanaian University"
+  },
+  {
+   "key": "aiproctoringforofflineexaminationswith2longitudinalstreamconvolutionalneuralnetw",
+   "year": 2022,
+   "title": "AI proctoring for offline examinations with 2-Longitudinal-Stream Convolutional Neural Networks"
+  },
+  {
+   "key": "ahorizontallyscalablewebsocketarchitectureforcosteffectiveonlineexaminationproct",
+   "year": 2025,
+   "title": "A Horizontally Scalable WebSocket Architecture for Cost-Effective Online Examination Proctoring System on AWS Cloud Infrastructure"
+  },
+  {
+   "key": "virtualizationmethodsforsecuringonlineexam",
+   "year": 2016,
+   "title": "Virtualization methods for securing online exam"
+  },
+  {
+   "key": "examproctoringclassificationusingeyegazedetection",
+   "year": 2022,
+   "title": "Exam Proctoring Classification Using Eye Gaze Detection"
+  },
+  {
+   "key": "stressanalysisinonlineexaminationusingdeeplearningapproach",
+   "year": 2023,
+   "title": "Stress Analysis in Online Examination using Deep Learning Approach"
+  },
+  {
+   "key": "acheatingdetectionsysteminonlineexaminationsbasedontheanalysisofeyegazeandheadpo",
+   "year": 2022,
+   "title": "A Cheating Detection System in Online Examinations Based on the Analysis of Eye-Gaze and Head-Pose"
+  },
+  {
+   "key": "proctxamaibasedproctoring",
+   "year": 2022,
+   "title": "Proct-Xam – AI Based Proctoring"
+  },
+  {
+   "key": "statisticalmodelingandanalysisofonlineexaminationsincovid19",
+   "year": 2022,
+   "title": "Statistical Modeling and Analysis of Online Examinations in Covid-19"
+  },
+  {
+   "key": "hybridaritificialintelligenceandinternetofthingsdrivenproctoringframeworkforsecu",
+   "year": 2025,
+   "title": "Hybrid Aritificial Intelligence and Internet of Things-Driven Proctoring Framework for Secure, Scalable, and Ethical Examination Monitoring in Online and Offline Environments"
+  },
+  {
+   "key": "statisticalmodelingandanalysisofonlineexaminationsassessingtheprevalenceofcheati",
+   "year": 2025,
+   "title": "Statistical Modeling and Analysis of Online Examinations: Assessing the Prevalence of Cheating"
+  },
+  {
+   "key": "designandimplementationofawebbasedonlineexamsystemwithscreenmonitoringforacademi",
+   "year": 2025,
+   "title": "Design and Implementation of a Web-Based Online Exam System with Screen Monitoring for Academic Integrity"
+  },
+  {
+   "key": "navigatingtheshiftonlineexaminationformedicalstudentsduringthepandemic",
+   "year": 2024,
+   "title": "Navigating The Shift: Online Examination For Medical Students During The Pandemic"
+  },
+  {
+   "key": "examguardaprivacypreservingwebbasedbehavioralanalyticssystemforonlineexamcheatin",
+   "year": 2026,
+   "title": "ExamGuard: A Privacy-Preserving Web-Based Behavioral Analytics System for Online Exam Cheating Detection System"
+  },
+  {
+   "key": "challengesinimplementingonlineexaminationamidstcovid19pandemic",
+   "year": 2024,
+   "title": "Challenges in Implementing Online Examination amidst COVID-19 Pandemic"
+  },
+  {
+   "key": "undergraduatestudentsperceptionsoftheuseofonlineexaminationsinanopenanddistancel",
+   "year": 2023,
+   "title": "Undergraduate Students’ Perceptions of the Use of Online Examinations in an Open and Distance Learning Environment"
+  },
+  {
+   "key": "distanceonlineexamsinruralindiaamidcovid19theengineeringstudentsperspectives",
+   "year": 2025,
+   "title": "Distance Online Exams in Rural India Amid COVID-19: The Engineering Student's Perspectives"
+  },
+  {
+   "key": "medicalstudentsperspectivesononlineproctoringduringremotedigitalprogresstest",
+   "year": 2021,
+   "title": "Medical Students’ Perspectives on Online Proctoring During Remote Digital Progress Test"
+  },
+  {
+   "key": "proctoringtestanattempttoimprovefairnessduringonlineassessment",
+   "year": 2021,
+   "title": "Proctoring Test: An Attempt to Improve Fairness during Online Assessment"
+  },
+  {
+   "key": "opportunitiesandlimitationsofremotetestingthroughonlineproctors",
+   "year": 2022,
+   "title": "Opportunities and Limitations of Remote Testing Through Online Proctors"
+  },
+  {
+   "key": "objectdetectioninonlineproctoringthroughtwocamerausingfasterrcnn",
+   "year": 2023,
+   "title": "Object Detection in Online Proctoring Through Two Camera Using Faster-RCNN"
+  },
+  {
+   "key": "insightintothechallengesofimplementingeproctoringexamsataregionaluniversitydurin",
+   "year": 2024,
+   "title": "Insight into the challenges of implementing e - Proctoring exams at a regional university during COVID-19"
+  },
+  {
+   "key": "secureremotehomeelectronicexamsystemsfeatureschallengesanddevelopmentofanoffline",
+   "year": 2024,
+   "title": "Secure Remote (Home) Electronic Exam Systems: Features, Challenges, and Development of an Offline Model"
+  },
+  {
+   "key": "navigatingthetransitiontoremoteonlineexaminationsinundergraduatemedicaleducation",
+   "year": 2025,
+   "title": "Navigating the Transition to Remote Online Examinations in Undergraduate Medical Education in a Resource-Limited Setting: A Student Satisfaction and Perception Analysis"
+  },
+  {
+   "key": "trustawebbasedexaminationplatformunifyingfido2passwordlessauthenticationandlight",
+   "year": 2026,
+   "title": "Trust: A Web-Based Examination Platform Unifying FIDO2 Password-less Authentication and Lightweight Snapshot-Based Proctoring"
+  },
+  {
+   "key": "redesignofonlineproctoredexamsforstemlearnersinhighereducationinstitutionspropos",
+   "year": 2023,
+   "title": "Redesign of online proctored exams for STEM learners in higher education institutions: proposal for incorporating higher-order thinking skills and democratic pedagogy via OPERHOT platform"
+  },
+  {
+   "key": "implementingquilgotomonitoronlinelearningevaluationsaqualitativecasestudy",
+   "year": 2025,
+   "title": "Implementing Quilgo to Monitor Online Learning Evaluations: A Qualitative Case Study"
+  },
+  {
+   "key": "medicalstudentsperformanceandsatisfactionwithonlinetheoryexamsduringthecovid19pa",
+   "year": 2020,
+   "title": "Medical Student’s Performance and Satisfaction with Online Theory Exams during the Covid-19 Pandemic"
+  },
+  {
+   "key": "areviewofdeeplearningbasedmethodsforexaminationcheatingbehaviordetection",
+   "year": 2026,
+   "title": "A Review of Deep Learning-Based Methods for Examination Cheating Behavior Detection"
+  },
+  {
+   "key": "assessinguserexperienceofasecuremobileexamapplicationusingueq",
+   "year": 2020,
+   "title": "Assessing User Experience of a Secure Mobile Exam Application using UEQ+"
+  },
+  {
+   "key": "onlineeducationproblemsandprospectsofdevelopment",
+   "year": 2020,
+   "title": "Online education: problems and prospects of development"
+  },
+  {
+   "key": "analisisdeteksikecuranganujianonlinedengansistempakarberbasiseventbrowsertanpaka",
+   "year": 2026,
+   "title": "Analisis Deteksi Kecurangan Ujian Online Dengan Sistem Pakar Berbasis Event Browser Tanpa Kamera: Studi Kasus Penyelenggara Olimpiade Sains Digniti"
+  },
+  {
+   "key": "watchfulleyesagazebasedtrackingsystemforexamintegrityusingcomputervisionandmachi",
+   "year": 2025,
+   "title": "Watchfull-Eyes: A Gaze Based Tracking System for Exam Integrity Using Computer Vision and Machine Learning"
+  },
+  {
+   "key": "conformancearchitecturefornetworkisolatedexaminationsoncandidatedeviceswithtampe",
+   "year": 2026,
+   "title": "Conformance Architecture for Network-Isolated Examinations on Candidate Devices with Tamper-Evident Transcripts"
+  },
+  {
+   "key": "onlineassessmentinundergraduatemedicaleducationchallengesandsolutionsfromalmicun",
+   "year": 2021,
+   "title": "Online assessment in undergraduate medical education: Challenges and solutions from a LMIC university"
+  },
+  {
+   "key": "howtoprepareformd102effectivelybeyondtraditionallearningmethods",
+   "year": 2026,
+   "title": "How to Prepare for MD-102 Effectively: Beyond Traditional Learning Methods"
+  },
+  {
+   "key": "whatworkedwhatdidnotuniversityinstructionduringapandemic",
+   "year": 2021,
+   "title": "What Worked, What Did Not: University Instruction during a Pandemic"
+  },
+  {
+   "key": "onlineassessmentconceptandapplications",
+   "year": 2020,
+   "title": "Online assessment: Concept and applications"
+  },
+  {
+   "key": "effectofonlineeducationonstudentsengagementandperformance",
+   "year": 2024,
+   "title": "EFFECT OF ONLINE EDUCATION ON STUDENTS’ ENGAGEMENT AND PERFORMANCE"
+  },
+  {
+   "key": "aidrivenonlineexamproctoringanenhancedmachinelearningapproach",
+   "year": 2025,
+   "title": "Ai-Driven Online Exam Proctoring: An Enhanced Machine Learning Approach"
+  },
+  {
+   "key": "educhainsentinelablockchainintegratedrealtimesentimentanalysisandexamproctorings",
+   "year": 2025,
+   "title": "EduChainSentinel: A Blockchain-Integrated Real-Time Sentiment Analysis and Exam Proctoring System"
+  },
+  {
+   "key": "integritygaurdanaidrivenproctoringsystemforfaironlineexaminations",
+   "year": 2025,
+   "title": "INTEGRITY GAURD: An AI-Driven Proctoring System for Fair Online Examinations"
+  },
+  {
+   "key": "automatedonlineexamproctoringsystemusingcomputervisionhybridmlclassifier",
+   "year": 2025,
+   "title": "Automated Online Exam Proctoring System Using Computer Vision Hybrid ML Classifier"
+  },
+  {
+   "key": "beyondfacerecognitionamultilayeredapproachtoacademicintegrityinonlineexams",
+   "year": 2025,
+   "title": "Beyond Face Recognition: A Multi-Layered Approach to Academic Integrity in Online Exams"
+  },
+  {
+   "key": "proctoriserobustonlineexamproctoringsystemusingmovenetcocossdandfaceverification",
+   "year": 2024,
+   "title": "Proctorise: Robust online exam proctoring system using MoveNet, COCO-SSD and face verification"
+  },
+  {
+   "key": "secureexamaprivacyconsciousaiandbiometricframeworkforonlineassessmentintegrity",
+   "year": 2025,
+   "title": "Secure Exam+: A Privacy-Conscious AI and Biometric Framework for Online Assessment Integrity"
+  },
+  {
+   "key": "comprehensivesurveillanceacomputervisionapproachtoproctoring",
+   "year": 2024,
+   "title": "Comprehensive Surveillance: A Computer Vision Approach to Proctoring"
+  },
+  {
+   "key": "offlinemachinebasedproctoredexamination",
+   "year": 2026,
+   "title": "Offline Machine-based Proctored Examination"
+  },
+  {
+   "key": "amultilayeredaidriveneproctoringsystemusingwearableeegandsecureiotintegrationfor",
+   "year": 2025,
+   "title": "A Multi-Layered AI-Driven E-Proctoring System Using Wearable EEG and Secure IoT Integration for Cheating Prevention and Cybersecurity in Online Exams"
+  },
+  {
+   "key": "offlineproctoringusingyolov8andvgg16",
+   "year": 2025,
+   "title": "Offline Proctoring Using YOLOv8 and VGG-16"
+  },
+  {
+   "key": "stepsintakingtheexam",
+   "year": 2020,
+   "title": "Steps in Taking the Exam"
+  },
+  {
+   "key": "advancingacademicintegritythroughintelligentexaminationoversightacomprehensivefr",
+   "year": 2026,
+   "title": "Advancing Academic Integrity Through Intelligent Examination Oversight: A Comprehensive Framework Leveraging Deep Learning and Computer Vision for Next-Generation Automated Proctoring"
+  },
+  {
+   "key": "desktopbasededgeaiproctoringsystem",
+   "year": 2026,
+   "title": "Desktop Based Edge AI Proctoring System"
+  },
+  {
+   "key": "developmentofaipoweredproctoringsystemforcomputerbasedexamination",
+   "year": 2026,
+   "title": "DEVELOPMENT OF AI-POWERED PROCTORING SYSTEM FOR COMPUTER BASED EXAMINATION"
+  },
+  {
+   "key": "cryptoproctorblockchainbasedsecuredonlineproctoringsystem",
+   "year": 2026,
+   "title": "Cryptoproctor: Blockchain Based Secured Online Proctoring System"
+  },
+  {
+   "key": "cryptoproctorsecureandtransparentonlineproctoringusingblockchain",
+   "year": 2026,
+   "title": "CryptoProctor: Secure and Transparent Online Proctoring Using Blockchain"
+  },
+  {
+   "key": "onlineproctoringandassessmentindistancelearningduringcovid19",
+   "year": 2021,
+   "title": "ONLINE PROCTORING AND ASSESSMENT IN DISTANCE LEARNING DURING COVID-19"
+  },
+  {
+   "key": "exploringonlineproctoringsolutionsensuringfairandsecureassessment",
+   "year": 2026,
+   "title": "Exploring Online Proctoring Solutions: Ensuring Fair and Secure Assessment"
+  },
+  {
+   "key": "smartpreparationanaiintegratedunifiedlearningproctoredexaminationplatform",
+   "year": 2026,
+   "title": "SmartPreparation: An AI-Integrated Unified Learning & Proctored Examination Platform"
+  },
+  {
+   "key": "realtimeonlineexaminationandintelligentproctoringsystemusingai",
+   "year": 2026,
+   "title": "Real-Time Online Examination and Intelligent Proctoring System using AI"
+  },
+  {
+   "key": "surveycheatingdetectioninonlineexams",
+   "year": 2022,
+   "title": "SURVEY:CHEATING DETECTION IN ONLINE EXAMS"
+  },
+  {
+   "key": "towardsintelligentofflineproctoringaidrivenspatiotemporalbehavioralanalysis",
+   "year": 2026,
+   "title": "Towards Intelligent Offline Proctoring: AI-Driven Spatio-Temporal Behavioral Analysis"
+  },
+  {
+   "key": "secureproctoringofcontactlesshandwrittenassessmentswithinsufficientcomputingreso",
+   "year": 2022,
+   "title": "Secure Proctoring of Contactless Handwritten-Assessments with Insufficient Computing Resources using Smartphones"
+  },
+  {
+   "key": "opeesonlineproctoredentranceexaminationsystemwithdegreeprogramrecommenderforcoll",
+   "year": 2022,
+   "title": "OPEES: Online Proctored Entrance Examination System with Degree Program Recommender for Colleges and Universities"
+  },
+  {
+   "key": "cryptoproctorinelevatingonlineexamsthroughblockchaintechnology",
+   "year": 2024,
+   "title": "CryptoProctor In Elevating Online Exams through Blockchain Technology"
+  },
+  {
+   "key": "designingwebbasedproctoringsystemforonlineexaminationspirit10intelkomuniversity",
+   "year": 2022,
+   "title": "Designing Web Based Proctoring System for Online Examination (SPIRIT 1.0) in Telkom University"
+  },
+  {
+   "key": "preferencesandscoresofdifferenttypesofexamsduringcovid19pandemicinfacultyofveter",
+   "year": 2021,
+   "title": "Preferences and Scores of Different Types of Exams during COVID-19 Pandemic in Faculty of Veterinary Medicine in Spain: A Cross-Sectional Study of Paper and E-exams"
+  },
+  {
+   "key": "undersurveillancemappingremoteproctoringpracticesintheassessmentofnursingstudent",
+   "year": 2026,
+   "title": "Under surveillance: mapping remote proctoring practices in the assessment of nursing students— a scoping review"
+  },
+  {
+   "key": "tokenizationofdigitalassetsforethicalandequitablemodeltraininginanaibasedproctor",
+   "year": 2023,
+   "title": "Tokenization of Digital Assets for Ethical and Equitable Model Training in an AI-Based Proctoring Application"
+  },
+  {
+   "key": "assuringacademicintegrityofonlinetestinginfundamentalsofaccountingcourses",
+   "year": 2024,
+   "title": "Assuring Academic Integrity of Online Testing in Fundamentals of Accounting Courses"
+  },
+  {
+   "key": "intelligentofflineexammonitoringsystemforidentifyingsuspiciousbehaviorofthestude",
+   "year": 2025,
+   "title": "Intelligent Offline Exam Monitoring System for Identifying Suspicious Behavior of the Student"
+  },
+  {
+   "key": "digitalsignalprocessingandmachinelearningforexamfrauddetection",
+   "year": 2025,
+   "title": "Digital Signal Processing and Machine Learning for Exam Fraud Detection"
+  },
+  {
+   "key": "automatedinvigilationsystemforofflineexammonitoringusingdeeplearning",
+   "year": 2024,
+   "title": "Automated Invigilation System for Offline Exam Monitoring Using Deep Learning"
+  },
+  {
+   "key": "anopensourceonlineexaminationsystemtomeettheintegritydemandsofelearning",
+   "year": 2024,
+   "title": "An Open-Source Online Examination System to Meet the Integrity Demands of E-Learning"
+  },
+  {
+   "key": "effectivetoolsandstrategiestopromoteacademicintegrityinelearning",
+   "year": 2017,
+   "title": "Effective Tools and Strategies to Promote Academic Integrity in e-Learning"
+  },
+  {
+   "key": "researchonsomeanticheatingmethodsinonlineuniversityexamsandwaystodealwiththeseis",
+   "year": 2024,
+   "title": "Research on Some Anti-Cheating Methods in Online University Exams and Ways to Deal with These Issues"
+  },
+  {
+   "key": "evaluatingintegrityandgovernanceefficiencyinblockchainsupportedonlineassessment",
+   "year": 2026,
+   "title": "Evaluating integrity and governance efficiency in blockchain-supported online assessment"
+  },
+  {
+   "key": "examwatchintelligentrealtimeacademicproctoringsystemfordetectionandanalysisofirr",
+   "year": 2026,
+   "title": "ExamWatch: Intelligent Real-Time Academic Proctoring System for Detection and Analysis of Irregular Behaviors in Computer-Assisted In-Person Examination Environments"
+  },
+  {
+   "key": "defendingaiassistedassessmentsagainstadversarialpromptinjectionamultilayeredarch",
+   "year": 2026,
+   "title": "Defending AI-Assisted Assessments Against Adversarial Prompt Injection: A Multi-Layered Architecture With Real-Time Exam Termination"
+  },
+  {
+   "key": "enhancingonlineexamoutcomedependabilitythroughablockchainbasedframeworkforsecure",
+   "year": 2025,
+   "title": "Enhancing Online Exam Outcome Dependability Through a Blockchain-Based Framework for Secure and Transparent Assessment"
+  },
+  {
+   "key": "blockchainpoweredtrustframeworkforsecuringonlineexaminationintegrityandauthentic",
+   "year": 2025,
+   "title": "Blockchain-Powered Trust Framework for Securing Online Examination Integrity and Authenticity Through Smart Validation"
+  },
+  {
+   "key": "assessmentàlamodeimplementinganadaptablelargescalemultivariantonlinedeferredgrad",
+   "year": 2020,
+   "title": "Assessment à la Mode: Implementing an Adaptable Large-Scale Multivariant Online Deferred-Grade Exam for Virtual Learning"
+  },
+  {
+   "key": "school360xacoherenterplmsemsplatformwithconscientiousgenaitosupportacademicandco",
+   "year": 2026,
+   "title": "\"School 360X: A Coherent ERP-LMS-EMS Platform with Conscientious GenAI to Support Academic and Conduct Exams Privately\""
+  },
+  {
+   "key": "ahybriddeeplearningapproachforrealtimecheatingbehaviourdetectioninonlineexamsusi",
+   "year": 2025,
+   "title": "A Hybrid Deep Learning Approach for Real-Time Cheating Behaviour Detection in Online Exams Using Video Captured Analysis"
+  },
+  {
+   "key": "exammalpracticedetectorarealtimerulebasedcomputervisionsystemwithseatlevelriskhe",
+   "year": 2026,
+   "title": "Exam Malpractice Detector: A Real-Time, Rule-Based Computer Vision System with Seat-Level Risk Heatmaps and Automated Evidence Reporting"
+  },
+  {
+   "key": "movingassessmentonlineexperienceswithinaschoolofpharmacy",
+   "year": 2021,
+   "title": "Moving Assessment Online: Experiences within a School of Pharmacy"
+  },
+  {
+   "key": "designingaloglifecyclesystemforenglishproficiencytestsept",
+   "year": 2025,
+   "title": "Designing a Log Lifecycle System for English Proficiency Tests (EPT)"
+  },
+  {
+   "key": "administeringoralandwrittenboardexaminationsremotelyduringthecovid19pandemic",
+   "year": 2021,
+   "title": "Administering oral and written board examinations remotely during the COVID‐19 pandemic"
+  },
+  {
+   "key": "educationvaluechainmodelforexaminationgradingandevaluationprocessinhighereducati",
+   "year": 2020,
+   "title": "Education Value Chain Model for Examination, Grading, and Evaluation Process in Higher Education based on Blockchain Technology"
+  },
+  {
+   "key": "cheatlockailockingoutcheatingwithfocusandtypingtracking",
+   "year": 2026,
+   "title": "CheatLock AI – Locking Out Cheating with Focus and Typing Tracking"
+  },
+  {
+   "key": "exammateonlineexaminationportal",
+   "year": 2024,
+   "title": "ExamMate-Online Examination Portal"
+  },
+  {
+   "key": "invigilensasmartrealtimemalpracticedetectionandmonitoringsystem",
+   "year": 2026,
+   "title": "InvigiLens: A Smart, Real-Time Malpractice Detection and Monitoring System"
+  },
+  {
+   "key": "eduproctorxaipoweredremoteassessmentmonitor",
+   "year": 2026,
+   "title": "EDU Proctorx: AI Powered Remote Assessment Monitor"
+  },
+  {
+   "key": "heliostoolssignedremoteoperationsforsecuremanagementofnondomainwindowsteachingla",
+   "year": 2026,
+   "title": "HeliosTools: Signed Remote Operations for Secure Management of Non-Domain Windows Teaching Laboratories"
+  },
+  {
+   "key": "blockchainenabledauditinfrastructureforartificialintelligencedrivenonlineexamina",
+   "year": 2026,
+   "title": "Blockchain-Enabled Audit Infrastructure for Artificial Intelligence-Driven Online Examination"
+  },
+  {
+   "key": "200onlmicrobiology",
+   "year": 2016,
+   "title": "200-ONL Microbiology"
+  },
+  {
+   "key": "privacypreservingonscreenactivitytrackingandclassificationinelearningusingai",
+   "year": 2026,
+   "title": "Privacy-Preserving On-Screen Activity Tracking and Classification in E-Learning using AI"
+  },
+  {
+   "key": "perspectivesononlineassessmentreflectingonthevoicesofstudentsandacademicsamidstt",
+   "year": 2025,
+   "title": "Perspectives on Online Assessment: Reflecting on the Voices of Students and Academics Amidst the COVID-19 Era"
+  },
+  {
+   "key": "movingonlineroadmapandlongtermforecast",
+   "year": 2020,
+   "title": "Moving online: roadmap and long-term forecast"
+  },
+  {
+   "key": "imagehashingbasedanomalydetectionforprivacypreservingonlineproctoring",
+   "year": 2021,
+   "title": "Image-Hashing-Based Anomaly Detection for Privacy-Preserving Online Proctoring"
+  },
+  {
+   "key": "designingairesilientassessmentsusinginterconnectedproblemsatheoreticallygrounded",
+   "year": 2025,
+   "title": "Designing AI-Resilient Assessments Using Interconnected Problems: A Theoretically Grounded and Empirically Validated Framework"
+  }
+ ],
+ "included": [
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W7118132273",
+   "doi": "10.36948/ijfmr.2025.v07i06.64932",
+   "title": "Smart Proctor: Lightweight, Privacy-Centric Remote Exam Monitoring",
+   "year": 2025,
+   "type": "article",
+   "venue": "International Journal For Multidisciplinary Research",
+   "authors": [
+    "Rajesh D",
+    "Hariharan C",
+    "Elakkiyan S",
+    "Harithira A",
+    "B. Silambarasan",
+    "Kishore R"
+   ],
+   "cited_by": 1,
+   "abstract": "The rising popularity of online tests has sparked the fear of academic dishonesty, bandwidth overuse, and privacy of candidates. Traditional remote proctoring systems to a large degree rely on constant live video streaming and single front-facing camera surveillance, which leads to high network usage, scalability constraints, and high privacy risks because of transmitting and storing sensitive visual information about personal setting. To address these issues, this paper introduces Smart Proctor, a lightweight and privacy oriented AI based remote examination monitoring system that will guarantee secure and fair online examinations. The suggested architecture instead of streaming video, captures images in regular intervals and conducts intelligent analysis behaviors in real-time on the candidate native device through on-device AI. The use of a dual-camera system, consisting of front and side facing cameras is employed to reduce the areas of monitoring blindness as well as improve the alertness of suspicious activities like gazes, absence of candidates, the presence of more than one person, and unauthorized use of objects. Instead of sending uncoded images or video streams, the system constructs small non-sensitive metadata flags that are safely transmitted over to a backend server to aggregate, generate alerts and visualize using a proctor dashboard. Movement of computational processing to the client side and reducing data transmission to necessary metadata, Smart Proctor helps greatly reduce bandwidth needs, decrease server load, and enhances privacy preservation without undermining efficient monitoring.",
+   "country_codes": [],
+   "oa_url": "https://www.ijfmr.com/papers/2025/6/64932.pdf"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W4414663568",
+   "doi": "10.63258/808bj269",
+   "title": "Online Exam Proctoring: A Comprehensive Review and Critical Analysis",
+   "year": 2025,
+   "type": "article",
+   "venue": "Asian Journal of Advanced Academic Research and Analysis",
+   "authors": [
+    "Hajiram Beevi J"
+   ],
+   "cited_by": 0,
+   "abstract": "Like most other fields, the use of artificial intelligence in education is already transforming online testing with smart proctoring services. The ﬂight to online education especially that of the COVID-19 pandemic, has increased the need for secure, scalable and dependable ways to take exams remotely. A new alternative is AI-driven online proctoring, which automates the old laborious proctoring process with systems that use facial recognition, gaze tracking, object detection and behavior monitoring to maintain the integrity of exams. This paper reviews the state-of-the-art AI exam proctoring systems, their technologies, features and issues. They are more secure, scalable and cost-effective and they can offer real-time feedback and analytics. Moreover, biometrics, anti-plagiarism, cloud scalability and offline capability make them far more useful in various educational contexts. But there are serious issues with data privacy, algorithmic bias, cost of implementation, fairness in access to technology and the mental health effects on test takers. This paper, through a survey of literature, examination of different models and consideration of applications, pinpoints the advantages as well as shortcomings of available systems and argues for more work in areas of ethical AI, algorithmic fairness and inclusive design. It ends with some ideas for the future, including using a combination of AI and humans to monitor, employing blockchain technology and developing flexible systems that maintain a healthy equilibrium between technology and human values in the educational realm.",
+   "country_codes": [
+    "IN"
+   ],
+   "oa_url": "https://www.scripownjournals.com/index.php/academic/article/download/19/18"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W4322627761",
+   "doi": "10.33407/itlt.v93i1.5094",
+   "title": "EXPERIENCES OF CONDUCTING ONLINE EXAM PROCTORING IN LOW-RESOURCE SETTINGS: A SRI LANKAN CASE STUDY",
+   "year": 2023,
+   "type": "article",
+   "venue": "Information Technologies and Learning Tools",
+   "authors": [
+    "Dilky N. Felsinger",
+    "Thilina Halloluwa",
+    "C. L. Ishani Fonseka"
+   ],
+   "cited_by": 6,
+   "abstract": "Online tests are becoming increasingly common as online learning gains popularity. Online assessments are more prone to academic dishonesty than traditional exams. Ad hoc online proctoring techniques have been used by institutions to prevent academic misconduct during online tests. In contexts with unreliable infrastructure, such as slow internet connections and a lack of compatible equipment, it is challenging to figure out how to employ technology to proctor online tests swiftly and efficiently. The goal of this study was to gain a better understanding of the context and requirements for scaling up online exams in Sri Lanka as well as to investigate what options for improving the subsequent deployment of online proctoring systems in low-resource settings exist in order to maintain the caliber of academic programs. In this work, an in-class assignment for a Software Engineering course at a higher education institution in Sri Lanka was manually proctored using video conferencing software in a completely remote context. A post-exam feedback survey was used to collect information about participants' experiences with online proctoring. The survey was supposed to reveal the experiences about the devices used, internet connectivity, the factors that led to stress and perceptions about cheating during the exam. The data obtained from both the assignment and the survey was analyzed in order to make well-informed decisions about the future deployment of online proctoring technologies. This paper presents evidence of the experiment that strongly recommends that online exam proctoring solutions be developed after a careful examination of the constraints such as internet connection speed, stability, and affordability, as well as sudden power outages of the environment in which they will be utilised, in order to unlock the true potential of e-learning technologies.",
+   "country_codes": [
+    "LK"
+   ],
+   "oa_url": "https://journal.iitta.gov.ua/index.php/itlt/article/download/5094/2108"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W7107861447",
+   "doi": "10.1109/iccbe65177.2025.11255752",
+   "title": "Artificial Intelligence-Enabled Online Exam Proctoring Systems: Technologies, Challenges, and Scalable Solutions for Remote Education",
+   "year": 2025,
+   "type": "conference-paper",
+   "venue": "IEEE International Conference on Computation, Big-Data and Engineering (ICCBE)",
+   "authors": [
+    "Noura Al-Hoqani",
+    "Thirupathi Regula",
+    "S Gouri Kiran Kumar",
+    "Madhusudhana Rao Battina",
+    "Aisha Nasser Al Salmi",
+    "Kasarapu Ayyaraju"
+   ],
+   "cited_by": 1,
+   "abstract": "The COVID-19 pandemic accelerated the global transition to online learning, underscoring the need for secure, scalable, and efficient digital evaluation tools. In this study, we reviewed fully automated, artificial intelligence (AI)-based online exam proctoring (OEP) systems. We compared technologies, tools, datasets, and adoption factors to mitigate academic dishonesty in virtual assessments, based on 23 studies published between 2017 and 2021. The results showed the growing prevalence of machine learning techniques, including biometric authentication, convolutional neural networks (CNNs), and natural language processing (NLP), in OEP systems. Commercial proctoring tools were also examined based on their functionalities such as real-time monitoring, facial recognition, behavioral analysis, and user authentication. Challenges were found, including data privacy, offline monitoring capabilities, and substantial infrastructure requirements in under-resourced regions. The results revealed a gap between the technical capabilities of existing tools and the practical demands of implementation, indicating a need for more adaptable, low-bandwidth solutions. The results of this study provide a reference for researchers and industry stakeholders to develop AI-integrated proctoring systems that balance technological sophistication with accessibility and ethical considerations.",
+   "country_codes": [
+    "IN",
+    "OM"
+   ],
+   "oa_url": null
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W2408485275",
+   "doi": "10.1186/s41239-016-0015-0",
+   "title": "Tertiary student attitudes to invigilated, online summative examinations",
+   "year": 2016,
+   "type": "article",
+   "venue": "International Journal of Educational Technology in Higher Education",
+   "authors": [
+    "Rosalind James"
+   ],
+   "cited_by": 141,
+   "abstract": "The outcomes of a trial implementation of an invigilated, online examination at a regional university in Australia and their implications for online education providers are discussed. Students in a first year online psychology course were offered the opportunity to complete their final examination task online with invigilation conducted via webcam. About a quarter of the students (125) initially elected to complete the online examination; however, after they had undertaken a practice online examination, only 29 (6.3 %) students elected to continue in the trial and proceed to take the final exam online. The study concluded that many students have substantial challenges with the idea of major stakes examinations being online. While lower associated costs and time requirements were motivations, many were challenged by the process due to technical difficulties and insufficient support. ICT infrastructure and reliable connectivity remain significant barriers to successful completion of online examinations under secure, proctored conditions.",
+   "country_codes": [
+    "AU"
+   ],
+   "oa_url": "https://educationaltechnologyjournal.springeropen.com/track/pdf/10.1186/s41239-016-0015-0"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W7219437179",
+   "doi": "",
+   "title": "Experience with Language Online Exam",
+   "year": 2017,
+   "type": "article",
+   "venue": "SMART MOVES JOURNAL IJELLH",
+   "authors": [
+    "Ishita M. Badiyani"
+   ],
+   "cited_by": 0,
+   "abstract": "Abstract The introduction of Online Examination in the teaching-learning field is considered as one of the major steps taken to improve and strengthen the quality of evaluation. The development of network technology polices has given the possibility to conduct the exams online. The paper is aimed at studying examinees perspectives towards a language online exam prepared by the researcher herself for English grammar. To study the perspectives a survey was developed based on the areas like time given to finish the test, content of the exam, invigilator, internet connection & electricity related factors, Language used in the test and overall experience of the test. The analysis of the survey indicated that the examinees were quite positive about the online exam. Some of them faced electricity and internet connection problems which need to be addressed. The researcher found that students are satisfied with the time, content of the exam, type of questions and invigilation of the exam. The evidence seems to indicate that it can be successfully used for language learning process.",
+   "country_codes": [],
+   "oa_url": "https://ijellh.com/index.php/OJS/article/view/833"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W4410638191",
+   "doi": "10.18848/2327-7920/cgp/v32i01/233-253",
+   "title": "Unpacking the Challenges of Proctored Online Examination in Higher Education: A Case Study of a Ghanaian University",
+   "year": 2025,
+   "type": "article",
+   "venue": "The International Journal of Assessment and Evaluation",
+   "authors": [
+    "Samuel Nuamah Eshun",
+    "Abigail Abena Owusuwaa Manu",
+    "Patience Emefa Dzandza Ocloo",
+    "Inusah Salifu"
+   ],
+   "cited_by": 0,
+   "abstract": "The literature suggests that proctored online examinations face several challenges, yet the specific nature of these challenges in Ghanaian Higher Education Institutions (HEIs) remains unclear due to limited research in this area. This qualitative case study aimed to explore these challenges using twenty participants purposively selected from one university in Ghana, the oldest provider of distance learning in the country. Data were analyzed using Braun and Clarke’s technique for thematic analysis. The findings revealed that the university’s efforts to implement proctored online examinations were hindered by a lack of consultations with key stakeholders, insufficient training for examination officials, inadequate computer resources, and unreliable internet connectivity. The study recommends that for successful implementation, universities should prioritize stakeholder consultations to identify and address potential challenges, establish comprehensive training programs for examination officials, and invest in infrastructure improvements such as adequate computer resources and reliable internet connectivity. Additionally, sustainable strategies for long-term stakeholder engagement and detailed funding models or potential collaborations with government and educational partners should be considered to strengthen these recommendations. These recommendations aim to enhance the integrity, effectiveness, and accessibility of online examinations in Ghanaian HEIs and similar educational settings worldwide.",
+   "country_codes": [],
+   "oa_url": null
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W4408679657",
+   "doi": "10.21512/emacsjournal.v7i1.12770",
+   "title": "A Horizontally Scalable WebSocket Architecture for Cost-Effective Online Examination Proctoring System on AWS Cloud Infrastructure",
+   "year": 2025,
+   "type": "article",
+   "venue": "Engineering MAthematics and Computer Science (EMACS) Journal",
+   "authors": [
+    "Eko Cahyo Nugroho"
+   ],
+   "cited_by": 1,
+   "abstract": "In this research work we present the cost-effective prototype of a WebSocket server with a horizontal scaling feature on AWS Cloud Service. AWS API Gateway for establishing WebSocket connections also works but is exceedingly expensive for schools. The solution presented in this study proposes an on-premise WebSocket server deployed at AWS EC2 instances. The server utilizes Node. js's cluster module to make the most out of the CPU's cores and has also implemented a Redis pub/sub mechanism to easily horizontal scale it to many EC2 instances. The system architecture utilizes DynamoDB to store students' proctoring status recorded on the first attempt at the quiz. Then, the real status update is delivered by WebSocket message. The implementation shows effective real-time monitoring capabilities for online examinations, including student activity tracking, automated disconnection detection, and proctor-student interaction features. The results show improved cost efficiency compared to API Gateway as the WebSocket server. This solution provides schools with a cost-effective and reliable proctoring feature in LMS for implementing online examination proctoring systems at scale.",
+   "country_codes": [
+    "ID"
+   ],
+   "oa_url": "https://journal.binus.ac.id/index.php/EMACS/article/download/12770/5317"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W2621284975",
+   "doi": "10.1109/icodse.2016.7936145",
+   "title": "Virtualization methods for securing online exam",
+   "year": 2016,
+   "type": "conference-paper",
+   "venue": "International Conference on Data and Software Engineering",
+   "authors": [
+    "Alvin Natawiguna",
+    "M. M. Inggriani Liem"
+   ],
+   "cited_by": 14,
+   "abstract": "The advancement of technology brings various changes to numerous fields, including education. Online exam usages are increasing, since it brings several benefits, including the possibility of automated grading. However, online exam also brings new possibilities for a cheating exam taker to access forbidden resources. Both manual and computer aided mechanisms to prevent cheating are needed. After conducting preliminary research on cheating in online exams and its detection and prevention, in this research, we present virtualization methods for securing online exams from cheating attempts in an exam client in real time. We analyzed and compared two virtualization methods, which are hardware level virtualization and operating system level virtualization, for implementing secure exam sandboxes. Based on our experiments, hardware level virtualization is the optimal method. The result of this research is a set of tools that can be used to enhance the existing proctoring methods used for securing online exam. The benefits of our proposed system are a better process isolation and low bandwidth usage.",
+   "country_codes": [
+    "ID"
+   ],
+   "oa_url": null
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W7125977081",
+   "doi": "10.56134/cje.v4i2.105",
+   "title": "Design and Implementation of a Web-Based Online Exam System with Screen Monitoring for Academic Integrity",
+   "year": 2025,
+   "type": "article",
+   "venue": "Ceddi Journal of Education",
+   "authors": [
+    "Rachael Davis",
+    "Robbi Rahim"
+   ],
+   "cited_by": 0,
+   "abstract": "The widespread use of online exams has exacerbated academic integrity issues due to limited visibility of proctoring in a digital environment. This study designed and implemented a web-based exam system that integrates screen-monitoring features to support transparency in proctoring between proctors and students. The system was developed using a Waterfall approach, encompassing needs analysis, system design, implementation, and functional testing. System evaluation was conducted through a limited pilot test involving 4 participants, with quantitative data obtained from system logs that recorded successful answer saving, exam time control, tab-switching detection, and real-time screen monitoring. Descriptive analysis showed that 100% of participants' answers were saved without data loss, all exam sessions ended with automatic access lockout, and tab-switching activity was detected and acted upon with up to 3 warnings before the exam was disabled. The screen monitoring feature operated stably under standard internet network conditions, although performance was affected by user bandwidth. These findings confirm that integrating screen monitoring into online exam systems is a viable, globally replicable proctoring solution, particularly for educational institutions that require technology-based academic integrity mechanisms without relying on complex AI-based proctoring.",
+   "country_codes": [
+    "ID",
+    "US"
+   ],
+   "oa_url": "https://journal.ceddi.id/index.php/cje/article/download/105/121"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W7159633462",
+   "doi": "10.5281/zenodo.19954656",
+   "title": "ExamGuard: A Privacy-Preserving Web-Based Behavioral Analytics System for Online Exam Cheating Detection System",
+   "year": 2026,
+   "type": "preprint",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "authors": [
+    "Ansam_it Alnasser"
+   ],
+   "cited_by": 0,
+   "abstract": "ExamGuard is a privacy‑preserving, web‑based behavioral analytics system designed to detect cheating during online examinations without relying on intrusive webcam monitoring. The system analyzes non‑visual behavioral indicators such as tab‑switching events, response‑time anomalies, and mouse‑activity patterns to identify suspicious actions in real time. Unlike traditional proctoring tools that depend on continuous video surveillance, ExamGuard operates entirely within the browser environment, ensuring lightweight performance, reduced bandwidth usage, and full user privacy. The project includes a client‑side monitoring module, a server‑side logging and analysis component, and an instructor dashboard for reviewing behavioral reports and automated alerts. This work demonstrates that behavioral analytics can provide an effective, scalable, and privacy‑aware alternative to camera‑based proctoring systems, achieving high detection accuracy while maintaining a zero‑video data footprint. This work was conducted at Arab International University (AIU), Syria. The official website of the university is: https://www.aiu.edu.sy",
+   "country_codes": [],
+   "oa_url": "https://zenodo.org/records/19954657/files/Ansam-2026-apr.pdf"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W4392968719",
+   "doi": "10.34002/jhrs.v3i0.87",
+   "title": "Challenges in Implementing Online Examination amidst COVID-19 Pandemic",
+   "year": 2024,
+   "type": "article",
+   "venue": "Journal of Health Research and Society",
+   "authors": [
+    "Camellia Yasmin",
+    "Dharitri Sinha",
+    "Sudeshna Lahiri"
+   ],
+   "cited_by": 1,
+   "abstract": "The COVID-19 outbreak led to a remarkable shift in teaching methods, forcing educational institutions to swiftly move from physical classrooms to digital platforms. In this regard, E-examinations became a crucial mode of evaluation during pandemic. This research aims to explore challenges faced by educators in higher education institutions, and examine potential gender-based differences in perceived difficulties. From 51 Higher Education Institutions (HEI) in West Bengal, 116 teachers (49 female and 67 male) participated in the study. Using Google Forms, data were collected and analyzed with six distinct codes to categorize the challenges expressed by the teachers. During online examinations, six major challenges encountered were: managing answer scripts and administering exams, invigilation and evaluation, network connectivity, overall planning and implementation, and technological equity and access. Predominant tools used for online examinations: laptops, mobile devices, and computers or tablets. Primary challenges highlighted by teachers are mainly: administration of examinations and management of response scripts and the ethical implications of online examinations. This research offers insights highlighting the need for further in-depth research, possibly integrating qualitative or mixed-methods approaches. The implications of these findings may inspire practitioners, and policymakers to enhance online examination procedures with cutting-edge tools and techniques. Moreover, the study strongly advocates for crucial measures to address identified challenges, fostering a seamless and equitable online examination experience for educators and students.",
+   "country_codes": [
+    "IN"
+   ],
+   "oa_url": "https://journal-msugensan.org/index.php/JHRS/article/download/87/27"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W4407040886",
+   "doi": "10.16920/jeet/2024/v38i3/24258",
+   "title": "Distance Online Exams in Rural India Amid COVID-19: The Engineering Student's Perspectives",
+   "year": 2025,
+   "type": "article",
+   "venue": "Journal of Engineering Education Transformations",
+   "authors": [
+    "Yogendra K. Tandel",
+    "Roshni Tandel",
+    "Jignesh B. Patel"
+   ],
+   "cited_by": 2,
+   "abstract": "The 2019 coronavirus disease pandemic has shown no concern for artificial borders, and it only took three months to a standstill in the world. During the lockdown period of the COVID-19 around the globe, the entire educational system level has suddenly collapsed. The students' attitudes of distance online exams during the COVID-19 pandemic among engineering students in rural areas of India were analysed in this study. A survey of 11 questions was prepared and distributed among 858 engineering students of the Gujarat Technological University (GTU), India. The questions include students' demographics, exams preferences, academic dishonesty, stress experience, factors affecting students' preference for distance online exams, factors related to students' exam dishonesty and measures that can be considered to reduce this behaviour and factors contributing to stress as well as behavioural changes related to distance online exams. The descriptive, cross tabulation, and Chi-square tests were used to interpret the data. The results of survey highlighted that approximately 41% students preferred distance online exams. This was significantly associated with student gender, academic degree, effort and time for distance online exams preparation and academic achievements. The main measures considered by students to reduce exam dishonesty included proctoring solutions during online exam. Only 26% students agree with merit-based promotion. About 15% students reported more stress with distance online exams. The internet connectivity and online exam platform appeared as the main factor related to stress in 64%, and 83%, respectively. Online exams had not negative impact on students' health. Keywords :COVID-19; distance online exam; engineering students; India; perspectives; rural.",
+   "country_codes": [],
+   "oa_url": "https://journaleet.in/index.php/jeet/article/download/2391/2224"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W3203334533",
+   "doi": "10.1007/s40670-021-01420-w",
+   "title": "Medical Students’ Perspectives on Online Proctoring During Remote Digital Progress Test",
+   "year": 2021,
+   "type": "article",
+   "venue": "Medical Science Educator",
+   "authors": [
+    "Fleur L. Meulmeester",
+    "Eline A. Dubois",
+    "C. Krommenhoek-van Es",
+    "Peter G. M. de Jong",
+    "Alexandra M. J. Langers"
+   ],
+   "cited_by": 33,
+   "abstract": "Remote teaching and assessment are essential for current education. During online examination, online proctoring is often used as a surveillance tool. Little is known about student perceptions on online proctoring. Using an online questionnaire, we found that medical students worry most about unjustified invalidation of their exam due to unstable internet connection, background noise or webcam issues, and privacy issues. It is important to be aware of these worries as they may influence test results.",
+   "country_codes": [
+    "NL"
+   ],
+   "oa_url": "https://link.springer.com/content/pdf/10.1007/s40670-021-01420-w.pdf"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W4387355146",
+   "doi": "10.5281/zenodo.8408977",
+   "title": "Proctoring Test: An Attempt to Improve Fairness during Online Assessment",
+   "year": 2021,
+   "type": "article",
+   "venue": "UiTM Institutional Repositories (Universiti Teknologi MARA)",
+   "authors": [
+    "Nursyuhada Azzman",
+    "Mohd Nadzri Mohd Najib"
+   ],
+   "cited_by": 3,
+   "abstract": "The recent pandemic has forced an overhaul to the overall approach towards education delivery in Malaysia in general, and UiTM specifically. One of the main aspects which have been modified is the evaluation of the taught materials. The current honour system implemented in UiTM, which requires every student to pledge their honesty during all evaluation processes, covers the legal aspect for the tertiary education provider. However, it does not guarantee that these pledges are upheld. Recent student work suggests that the pressure to provide the best answer during an online exam, tempts the students to violate their respective pledges. Hence, a proctored test is conducted to improve and ensure fairness among students during the online test session. In our recent approach, students were observed using video monitoring. Students were required to switch on the camera of their devices and share the entire screen during the online test. The proctored session was recorded and reviewed at a later time. Many issues and limitations were found in this first attempt, mainly due to internet connectivity issues, technical issues and device issues. Hence, improvement to the current proctoring method is suggested in this study. Improvements to the proctoring session include a two-device approach, live proctoring, using other platforms, and providing detailed guidance to avoid technical issues. While a live proctoring session with a set number of students monitored by an invigilator is best to ensure fairness, this approach is difficult to implement when dealing with a large number of students, and minimal invigilators",
+   "country_codes": [
+    "MY"
+   ],
+   "oa_url": "https://doi.org/10.5281/zenodo.8408977"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W7219241805",
+   "doi": "",
+   "title": "Insight into the challenges of implementing e - Proctoring exams at a regional university during COVID-19",
+   "year": 2024,
+   "type": "conference-paper",
+   "venue": "University of the South Pacific Electronic Research Repository (The University of the South Pacific)",
+   "authors": [
+    "Rajni K. Chand",
+    "Mohammed Juned Hussein"
+   ],
+   "cited_by": 0,
+   "abstract": "COVID-19 pandemic has had a profound effect on the global education sector, requiring universities to quickly modify their pedagogical approaches. Even though the virus arrived later in the South Pacific, the effects were still rather severe. Lockdowns that were imposed throughout the region made it difficult for people to travel and conduct traditional in-person education, which led colleges to adopt alternate teaching strategies. During this period, the University of the South Pacific (USP), a regional university with its main campus situated in Fiji, encountered difficulties. USP had to quickly deploy Emergency Remote Teaching (ERT) across its 14 scattered campuses due to the unexpected lockdowns. All institutions faced inherent challenges with ERT, but USP's regional organisation created additional complications. Campus-to-campus geographical separations, differences in on-site support systems, and regional variations in internet connectivity all contributed to a great deal of stress for the university's personnel, administration, and student body. Travel limitations made things much more difficult by making it impossible for USP faculty members to give inperson lectures at nearby campuses. USP used a combination of their current Learning Management System (LMS), Moodle, and easily accessible online tools like BigBlueButton (BBB) or Zoom to address these issues. Since 2006, the university has been using Moodle to ensure that all courses have dedicated online spaces. Moodle was already a well-known learning management system among USP academics. During the lockdowns in 2021 and 2022, USP moved all face-to-face (F2F) classes online, greatly reducing disruptions due to this prior familiarity. The introduction of online tests represented a significant modification. USP implemented Proctorio, an e-proctoring programme, to make sure that accreditation standards for courses that typically required exams were met (Hussein & Yusuf, 2021). This change required more work than just transferring lectures and course materials to the internet. To guarantee the seamless operation of e-proctored online tests, USP conducted training sessions, stringent testing procedures, and a trial programme for the Proctorio system. To integrate the new assessment system, the university's LMS was also modified, improving user experience and navigation for both teachers and students. This paper explores USP's ERT experiences during the COVID-19 lockdowns. It focuses on the steps involved in implementing e-proctored online exams, including training programs and testing protocols. The LMS changes made to accommodate the new online assessment method are examined in this research. It also looks at the challenges and successes USP students had when taking online tests using e-proctoring software. The purpose of this study is to provide important insights into the special difficulties and effective adjustments that a regional institution experienced during a worldwide pandemic by looking at these elements, especially in relation to upholding academic integrity through online examinations.",
+   "country_codes": [],
+   "oa_url": null
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W4401588517",
+   "doi": "10.20961/ijie.v8i1.87162",
+   "title": "Secure Remote (Home) Electronic Exam Systems: Features, Challenges, and Development of an Offline Model",
+   "year": 2024,
+   "type": "article",
+   "venue": "IJIE (Indonesian Journal of Informatics Education)",
+   "authors": [
+    "Clement Amone Keyamo",
+    "Onashoga Sadiat Adebukola",
+    "Abimbola Adebisi Baale"
+   ],
+   "cited_by": 2,
+   "abstract": "The development of e-assessment systems that can meet acceptable standards in the education industry is a present focus of researchers in the distance learning area. Cheating and impersonation in online examinations are two common challenges that have spawned diverse solutions that are usually based on continuous authentication and monitoring principles and technologies. Most of the solutions are focused on centralized e-proctoring schemes that depend massively on state-of the-art internet connectivity. However, many users of these systems, especially in the developing countries, have limited internet services. This is a major barrier to effective remote e-assessment of learners as many of these solutions fail with failing internet services. To resolve this challenge, this paper describes a Secure Offline Continuous Authentication and Monitoring(SOCAM) model for remote e-assessment.",
+   "country_codes": [
+    "NG"
+   ],
+   "oa_url": "https://jurnal.uns.ac.id/ijie/article/download/87162/pdf"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W4410538395",
+   "doi": "10.7759/cureus.84480",
+   "title": "Navigating the Transition to Remote Online Examinations in Undergraduate Medical Education in a Resource-Limited Setting: A Student Satisfaction and Perception Analysis",
+   "year": 2025,
+   "type": "article",
+   "venue": "Cureus",
+   "authors": [
+    "Sana Ali",
+    "Syed Muhammad Hammad Ali",
+    "Hamayle Saeed",
+    "Minahil Fatima Chaudhry",
+    "Javed Khalil",
+    "Noor Fatima Ahsen"
+   ],
+   "cited_by": 4,
+   "abstract": "Background Remote online assessment (ROA) systems gained prominence in undergraduate medical education during the COVID-19 pandemic. This study describes a uniquely phased implementation of an ROA system in a resource-limited setting, guided by an analysis of student satisfaction and perceptions. Methodology This observational study presents data from the implementation of ROAs at a private medical school in Lahore, Pakistan. Four principal activities were conducted on five undergraduate medical and four dental program classes, including two mock and two summative assessments. The ROA system utilized open-source, web-based software to administer the assessments. Primary outcomes included the rate of uninterrupted exam completions and student satisfaction (measured on a five-point Likert scale) during the first three activities. Secondary outcomes examined perceptions of educational impact, perceived usefulness, and the effectiveness of anti-cheating measures. Results Over 800 students participated in the ROA implementation process. Clinical-year students reported significantly higher levels of satisfaction compared to preclinical students (mean ranks = 443.18 vs. 372.81, 454.31 vs. 409, and 435.50 vs. 380.13, p < 0.05), while female students consistently reported lower satisfaction. One-on-one online training sessions conducted in small groups and mini-mock exams significantly improved overall satisfaction (p < 0.005). Key challenges included insufficient exam time (n = 614, 73.9%) and internet connectivity issues (n = 470, 57%). Although live proctoring effectively deterred cheating, it also heightened exam-related anxiety (n = 313, 77.9%). Despite perceiving ROAs as inferior to traditional examinations, students acknowledged their value in supporting course completion and preparation for summative assessments. Conclusions A phased, adaptive approach is essential for implementing ROAs in resource-limited settings. Repeated mock exams, small-group training, and targeted support for preclinical and female students can improve satisfaction and program outcomes. Addressing technical and psychological barriers is critical to successfully integrating online assessments into undergraduate medical education.",
+   "country_codes": [
+    "GB",
+    "PK",
+    "US"
+   ],
+   "oa_url": "https://assets.cureus.com/uploads/original_article/pdf/368583/20250520-80963-mcknjq.pdf"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W7202048688",
+   "doi": "10.32877/bt.v9i1.4009",
+   "title": "Trust: A Web-Based Examination Platform Unifying FIDO2 Password-less Authentication and Lightweight Snapshot-Based Proctoring",
+   "year": 2026,
+   "type": "article",
+   "venue": "bit-Tech",
+   "authors": [
+    "Abdulrahman Baiasy",
+    "Nugraha Nugraha",
+    "Muhammad Ikhsan Thohir"
+   ],
+   "cited_by": 0,
+   "abstract": "Remote online examinations struggle to balance identity verification and assessment integrity. Passwords remain weak and shareable, while continuous video proctoring compromises privacy and consumes high bandwidth. This thesis introduces Trust, an open-source, web-based platform unifying passwordless identity binding with lightweight, multimodal integrity monitoring. Trust rests on four architectural pillars: FIDO2/WebAuthn authentication, tri-modal proctoring, deterministic enforcement, and privacy-respecting data management. Authentication eliminates shared secrets utilizing admin-issued single-use registration tokens and server-side sign_count replay protection. The proctoring fabric fuses a visual axis processing randomized snapshots, an audio axis utilizing local-only voice activity detection, and a behavioural axis tracking edge-triggered DOM events. A unified three-strike policy evaluates submissions securely on the server, while biometric buffers remain strictly transient to retain only confirmed violation evidence. Trust is engineered with a Django/Celery backend (PostgreSQL/Redis) and a Next.js/React client executing in-tab inference. It was implemented under local Docker Compose and subsequently deployed to a cloud provider, though quantitative benchmarks against continuous-video baselines remain pending. Trust proposes an integrated design for passwordless authentication, snapshot-based proctoring, and tamper-resistant enforcement without continuous video, serving as a foundational prototype for future empirical validation.",
+   "country_codes": [
+    "ID"
+   ],
+   "oa_url": "https://doi.org/10.32877/bt.v9i1.4009"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W4412684746",
+   "doi": "10.58421/gehu.v4i3.628",
+   "title": "Implementing Quilgo to Monitor Online Learning Evaluations: A Qualitative Case Study",
+   "year": 2025,
+   "type": "article",
+   "venue": "Journal of General Education and Humanities",
+   "authors": [
+    "Nursyifa Azzahro",
+    "Citra Dewi",
+    "Naelul Rohmah"
+   ],
+   "cited_by": 1,
+   "abstract": "The need for a secure and efficient educational evaluation system in the digital era has been growing, especially with the increasing adoption of online exams. However, security and integrity issues remain significant challenges for educational institutions. This study aims to evaluate the effectiveness of Quilgo in addressing these challenges through its personalized registration system and proctoring features. This research involved observations of several educational institutions implementing online exams using Quilgo. It also included interviews with educators and exam participants as the main data sources. The participants were teachers and students with direct experience using Quilgo in various exam settings. The study begins with data collection through direct observation of Quilgo's use in several educational institutions that have adopted online exams and interviews with educators and exam participants. The collected data include user experiences related to registration ease, technical obstacles, and the effectiveness of proctoring features in preventing cheating. The analysis used qualitative and quantitative approaches to assess the application’s efficiency and reliability across different exam scenarios. Moreover, the data analysis process was carried out using behaviorism theory (Skinner, 1963), which highlights the presence of stimuli, responses, and reinforcement—both positive and negative—in the learning evaluation process. The research results show that using personalized link-based registration in Quilgo facilitates registration and enhances security, especially when combined with domain-based email restrictions. Moreover, the proctoring feature that monitors the visual activities of exam participants proved effective in maintaining exam integrity, although challenges related to internet connectivity and device compatibility remain. Despite remaining challenges such as internet connectivity and device compatibility, the results imply that Quilgo has the potential to support more trustworthy and effective online examinations in educational settings.",
+   "country_codes": [
+    "ID"
+   ],
+   "oa_url": "https://journal-gehu.com/index.php/gehu/article/download/628/480"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W7216955806",
+   "doi": "",
+   "title": "Medical Student’s Performance and Satisfaction with Online Theory Exams during the Covid-19 Pandemic",
+   "year": 2020,
+   "type": "article",
+   "venue": "Medical Forum Monthly",
+   "authors": [
+    "Muhammad Suleman Sadiq Hashmi, Afifa Tabassum, Sobia Ali and Faiza Ambreen",
+    "Afifa Tabassum",
+    "Sobia Ali",
+    "Faiza Ambreen"
+   ],
+   "cited_by": 6,
+   "abstract": "Objective: To compare the performance of medical undergraduate students in online and traditional exams and to gauge student satisfaction regarding online exams. Study Design: Cross Sectional study Place and Duration of Study: This study was conducted at the Liaquat National Hospital and Medical College during the period of June-July 2020. Materials and Methods: The target population was second year MBBS students who had given a paper based traditional exam in their first year of medical college and an online exam in second year. Scores of both the exams were compared. Students ‘opinions about the online exam were collected through an online survey. Data was analyzed using SPSS version-17. Results: There were 88 students who had attempted both year 1 and 2 examinations. There were statistically significant differences amongst median scores of both exams [p=0.016]. Out of 78 responses received majority of the students were satisfied with the instructions and felt that the amount of proctoring was sufficient for a fair exam. Students were equally divided in term of technical or connectivity issues and background noise. Regarding the entire online examination most students reported similar concerns i.e. not fully prepared for the exam due to Covid-19 patients at home and lack of resources. As compared to traditional exam students found online exam difficult to attempt due to technical issues such as power outages, internet issues and software glitches. Conclusion: With better performance in an online exam, students still prefer the traditional exam format better than online exams due to several reasons. This highlights the importance of investing in e-learning and e-assessment infrastructure.",
+   "country_codes": [],
+   "oa_url": "https://medicalforummonthly.com/index.php/mfm/article/download/2569/2230"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W3126565983",
+   "doi": "10.1109/icoiact50329.2020.9332091",
+   "title": "Assessing User Experience of a Secure Mobile Exam Application using UEQ+",
+   "year": 2020,
+   "type": "conference-paper",
+   "venue": "International Conference on Information and Communications Technology (ICOIACT)",
+   "authors": [
+    "Bayu Setiaji",
+    "Mardhiya Hayaty",
+    "Arief Setyanto",
+    "Krisnawati",
+    "Harry Budi Santoso"
+   ],
+   "cited_by": 15,
+   "abstract": "Online examination gains popularity during the COVID-19 pandemic due to the massive adoption of online learning. In the online examination, human proctoring activity is hardly possible, and therefore an alternative way to keep academic integrity is needed. Currently, camera, microphone, and gyro sensors have been standard embedded sensors in smartphones. This research utilizes those sensors to detect the possibility of cheating in the online examination. A mobile application with two main functions was developed to record the user activity during the exam as the background and carry out the examination function on the foreground task. Consequently, users may feel uncomfortable due to activity recording requirements. This research reveals many aspects of user convenience during the examination of varied user locations, available bandwidth, and gadgets. A user experience questionnaire plus (UEQ+) was used to understand user feelings while engaging with the application. Our analysis shows no strong correlation between key performance indicator achievement and the smartphone specification. According to the questionnaire analysis, the user considered that the secure exam application achieves 1.61 points in a range of -3 to 3. It is indicated that the users, in general, have a positive experience with the mobile exam application.",
+   "country_codes": [
+    "ID"
+   ],
+   "oa_url": "https://ieeexplore.ieee.org/ielx7/9331934/9331958/09332091.pdf"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W7216023199",
+   "doi": "10.61306/jnastek.v6i1.337",
+   "title": "Analisis Deteksi Kecurangan Ujian Online Dengan Sistem Pakar Berbasis Event Browser Tanpa Kamera: Studi Kasus Penyelenggara Olimpiade Sains Digniti",
+   "year": 2026,
+   "type": "article",
+   "venue": "Jurnal Nasional Teknologi Komputer",
+   "authors": [
+    "Ade Surya Bakti Pane",
+    "Harmiati Bungsu Bangun",
+    "Astri Mutia Rahma",
+    "Erbin Sitorus",
+    "Rian Farta Wijaya",
+    "Zulham Sitorus"
+   ],
+   "cited_by": 0,
+   "abstract": "The implementation of online exams differs significantly from exams supervised directly by proctors. Participants' body movements and interactions can be easily read. Even with camera monitoring, participants can still easily switch browser tabs or open applications on their devices. On the other hand, camera-based proctoring solutions can also raise invasive privacy concerns. Furthermore, device limitations can hinder someone from taking the exam due to the lack of a camera, and bandwidth limitations can result in unstable connections during the exam. Sample log activity data from test participants for log_id ranges from 44790 to 46883, while the actions consist of fullscreen_exit, context_switch, standby_log, focus_return, fullscreen_enter, and devtools_open. The results and rules of this test have scores, with each result having an average value of 1, and the rules having an average value of 1-10. In this process, experts assess each detection result using a binary scheme: a score of 1 is given if the expert system's conclusion matches the expert's decision, and a score of 0 is given if the expert system's decision does not match the expert's decision. This study proposes an expert system framework with a cameraless forward chaining method running on the Google Chrome browser (desktop and Android) as decision support. The system utilizes browser event telemetry (visibility changes, fullscreen, standby) that aligns with existing policies, such as mandatory fullscreen mode, copy/paste blocking, and question blurring when exiting fullscreen or a visibility change occurs. This can generate an audit trail that can be audited by decision makers.",
+   "country_codes": [
+    "ID"
+   ],
+   "oa_url": "https://publikasi.hawari.id/index.php/jnastek/article/download/337/266"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W7115166333",
+   "doi": "10.55041/ijsrem55208",
+   "title": "Watchfull-Eyes: A Gaze Based Tracking System for Exam Integrity Using Computer Vision and Machine Learning",
+   "year": 2025,
+   "type": "article",
+   "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+   "authors": [
+    "Manjula H",
+    "Nayana G B",
+    "Prajwal K V",
+    "Shashank S",
+    "V Ronald Supreeth"
+   ],
+   "cited_by": 0,
+   "abstract": "Online education platforms face significant challenges in maintaining exam integrity and detecting fraudulent behavior. This work presents WatchFull Eyes, a comprehensive gaze-based exam proctoring system that leverages computer vision, deep learning, and real-time analytics to monitor student behavior during online examinations. The system integrates MediaPipe Face Mesh for accurate eye-gaze tracking with calibration-based coordinate mapping, COCO-SSD (MobileNetV2) object detection for violation identification, and advanced heatmap visualization for focus analysis. The full-stack application is built using React (frontend), Django REST Framework (backend), and SQLite (database), operating entirely offline to ensure data privacy and institutional compliance. Seven regression algorithms were evaluated for focus score prediction, with Ridge Regression achieving the highest accuracy (R2 = 0.87, RMSE = 4.23) on validation data. The system detects six violation categories: unauthorized devices, additional persons, tab switching, head deviation, eye closure, and excessive gaze deviation. Field testing across 50 student sessions demonstrated 94.2% precision in violation detection and 99.8% system uptime. This work contributes a practical, privacy-preserving framework for academic proctoring and demonstrates the effectiveness of browser-based AI integration for real-time behavioral monitoring without external dependencies. Key Words: groundwater recharge, machine learning, neural networks, water management, hybrid approach, spatial analysis",
+   "country_codes": [],
+   "oa_url": "https://ijsrem.com/download/watchfull-eyes-a-gaze-based-tracking-system-for-exam-integrity-using-computer-vision-and-machine-learning/?wpdmdl=62474&refresh=69402670047e41765811824"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W7160659236",
+   "doi": "10.35542/osf.io/d2jtc_v2",
+   "title": "Conformance Architecture for Network-Isolated Examinations on Candidate Devices with Tamper-Evident Transcripts",
+   "year": 2026,
+   "type": "preprint",
+   "venue": "EdArXiv (OSF Preprints)",
+   "authors": [
+    "Gulmammad Mammadov"
+   ],
+   "cited_by": 0,
+   "abstract": "Restricted-but-online examinations on candidate devices depend on endpoint restrictions that cannot reliably prevent network-mediated assistance or access to unauthorized device-local resources. This paradigm creates integrity risks from both exposure channels, and reliability risks from differential disruption that introduces construct-irrelevant variance. This paper specifies an execution protocol and reference architecture, presented as an implementation-neutral conformance profile, that defines Verified Network Isolation and Verified Local Restriction as mandatory start conditions for examinations on candidate devices while preserving courseware workflows. Under the protocol, examinations are packaged as Sealed Examination Packages and unlocked only upon proctor authorization and verification; the Exam Runner executes locally, produces a tamper-evident Execution Transcript, and defers connectivity restoration for upload, receipt issuance, and reconciliation under a Conformance Manifest. The contributions include a state-modeled execution protocol with named artifacts and defined state transitions, a supervised adversary model with a tier-bounded analytical security argument, a comparative evaluation framework with minimum reporting fields, and a minimum viable prototype scope with feasibility checks. Claims are conditional on the declared isolation tier and should be interpreted as analytical reductions in risk surfaces rather than absolute security assurances.",
+   "country_codes": [],
+   "oa_url": "https://doi.org/10.35542/osf.io/d2jtc_v2"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q1",
+   "id": "https://openalex.org/W3157494379",
+   "doi": "10.12669/pjms.37.4.3948",
+   "title": "Online assessment in undergraduate medical education: Challenges and solutions from a LMIC university",
+   "year": 2021,
+   "type": "article",
+   "venue": "Pakistan Journal of Medical Sciences",
+   "authors": [
+    "Syeda Sadia Fatima",
+    "Romana Idress",
+    "Kausar Jabeed",
+    "Saniya Raghib Sabzwari",
+    "Sadaf Khan"
+   ],
+   "cited_by": 54,
+   "abstract": "Background and Objectives: The Covid-19 pandemic has caused large-scale disruption in almost all educational programs across the world. Planning and rapid implementation of assessment through an online format presents the next set of novel challenges that must be addressed by academic administrations across the globe. Methods: This cross-sectional study was conducted between March to August 2020 at the Aga Khan University Medical College. Two hundred medical students of year 1 and 2 participated in the study. We describe the planning, processes, and outcomes of online assessments using video communication platforms conducted at a private university in Pakistan. Standardized protocols were written and piloted, extensive training of student, proctors and staff for preparation and conduct of online assessments were developed. Feedback was recorded after each session and suggestions were incorporated in subsequent high-stakes assessments. Results: A total of three pilot assessments were conducted to identify issues and process refinement. Commercially available lockdown browser and ZOOM were used in the first pilot; 80% of the class was unable to launch lockdown browser and laptops required repeated reload/reboot. For the second pilot assessment, University’s VLE page & MS Teams was trailed. Issues with internet connectivity, VLE page slowdown, and suboptimal recording feature in MS Teams were identified. For the final pilot assessment, phased launching of VLE page with single test item per page was implemented with success. The students reported that attempting the online exam on VLE with ZOOM support was user friendly. Ninety percent of the class was supportive of the continuing with the online assessments. Conclusion: In order to device an effective protocol for e-assessments conducting multiple trial runs, and incorporating feedback from all stakeholders is a necessity. doi: https://doi.org/10.12669/pjms.37.4.3948 How to cite this:Fatima SS, Idrees R, Jabeen K, Sabzwari S, Khan S. Online assessment in undergraduate medical education: Challenges and solutions from a LMIC university. Pak J Med Sci. 2021;37(4):945-951. doi: https://doi.org/10.12669/pjms.37.4.3948 This is an Open Access article distributed under the terms of the Creative Commons Attribution License (http://creativecommons.org/licenses/by/3.0), which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.",
+   "country_codes": [
+    "PK"
+   ],
+   "oa_url": "https://doi.org/10.12669/pjms.37.4.3948"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q3",
+   "id": "https://openalex.org/W7129641122",
+   "doi": "10.1109/icbds67396.2025.11376906",
+   "title": "EduChainSentinel: A Blockchain-Integrated Real-Time Sentiment Analysis and Exam Proctoring System",
+   "year": 2025,
+   "type": "conference-paper",
+   "venue": "IEEE International Conference on Blockchain and Distributed Systems Security (ICBDS)",
+   "authors": [
+    "Tanvi R. Patil",
+    "Sanket Patil",
+    "Sayali Gurav",
+    "Siddheshwar Vilas Patil",
+    "Rajanigandha Patil",
+    "Sachin B. Takmare",
+    "S Desai",
+    "Priyanka Bhatmare"
+   ],
+   "cited_by": 1,
+   "abstract": "This research introduces EduChainSentinel, an advanced real-time sentiment analysis and automated exam proctoring system enhanced with blockchain technology. By integrating YOLOv8 for real-time visual detection and TextBlob for textual sentiment analysis, the system accurately monitors candidate behavior during both online and offline assessments. YOLOv8 enables precise recognition of suspicious activities, facial emotions, and unauthorized items, contributing to an overall proctoring accuracy of 95 percent. To address concerns of data manipulation and result integrity, blockchain is employed to securely log proctoring events, verify student identities, and issue tamper-proof performance certificates. Smart contracts are implemented to autonomously enforce examination rules, such as flagging sessions upon detection of suspicious activity. Through this fusion of AI-driven monitoring and decentralized infrastructure, EduChainSentinel delivers a transparent, secure, and scalable solution tailored for the evolving needs of modern, hybrid educational environments.",
+   "country_codes": [
+    "IN"
+   ],
+   "oa_url": null
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q3",
+   "id": "https://openalex.org/W7120083885",
+   "doi": "10.22214/ijraset.2026.76876",
+   "title": "Desktop Based Edge AI Proctoring System",
+   "year": 2026,
+   "type": "article",
+   "venue": "International Journal for Research in Applied Science and Engineering Technology",
+   "authors": [
+    "Patel Neel Maheshkumar"
+   ],
+   "cited_by": 1,
+   "abstract": "B. Scalability and Infrastructure ChallengesCloud-based proctoring architectures consume considerable server resources due to continuous high-definition video streaming and real-time AI processing. Narayana et al. [9] emphasize that when thousands of candidates are monitored simultaneously, cloud systems experience:• System failures during peak exam periods. Heinrich [7] further highlights the lack of standardized design across commercial proctoring providers, resulting in inconsistent handling of performance bottlenecks and inefficient scaling strategies. This fragmentation creates substantial disparities in user experience, system reliability, and exam integrity across platforms. C. Bandwidth and Connectivity ConstraintsShanmugapriya et al. [10] observe that existing systems require sustained bandwidth for continuous video upload, typically between 1.5-3 Mbps for 720p/1080p streaming. In developing regions or rural environments, students frequently experience:• Frozen feeds, • Delayed alerts, • Forced exam interruptions,• System restarts or relogs. Agarwal and Sharma [25], examining emergency remote teaching, found that 41% of students globally face connectivity issues, making cloud-based proctoring inherently inequitable. The dependence on stable, high-speed internet remains one of the major barriers to fair examination conditions. D. Limitations of Single-Camera MonitoringMost commercial proctoring tools rely on a single built-in webcam, which severely restricts situational awareness and introduces blind spots. Jobby et al. [22] demonstrate that students can easily bypass monitoring by:• Looking at off-screen notes, • Keeping unauthorized devices out of camera view, • Engaging in covert collaboration. Their dual-camera offline monitoring system improved suspicious-behavior detection by 78%, confirming that single-camera setups lack holistic environmental coverage. Furthermore, Holi et al. [14] show that many cheating behaviors occur at the periphery of the camera frame-regions where singlecamera systems consistently fail to detect anomalies. E. Lack of Real-Time Explainability and FeedbackAlthough primarily a system-design issue, technical limitations also extend to the opacity of detection mechanisms. Existing systems provide:• No visual explanation for flagged events, • No real-time model interpretability, • No contextual clues for proctors, • No feedback loops for students. This results in false accusations, poor transparency, and limited appeal mechanisms. The absence of explainable AI (XAI) is a technical limitation that directly impacts fairness, trust, and usability. III.ETHICAL, PSYCHOLOGICAL, AND PRIVACY CONCERNS While technical limitations hinder the performance of online proctoring systems, the ethical, psychological, and privacy concerns documented in recent literature represent equally critical barriers to their acceptance and long-term viability. Several studies show that existing cloud-based and AI-driven proctoring tools create environments of heightened stress, perceived surveillance, and significant privacy intrusions, often disproportionate to their intended benefits.",
+   "country_codes": [],
+   "oa_url": "https://doi.org/10.22214/ijraset.2026.76876"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q3",
+   "id": "https://openalex.org/W7214726663",
+   "doi": "10.5281/zenodo.23039713",
+   "title": "DEVELOPMENT OF AI-POWERED PROCTORING SYSTEM FOR COMPUTER BASED EXAMINATION",
+   "year": 2026,
+   "type": "article",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "authors": [
+    "Ibrahim Yusuf"
+   ],
+   "cited_by": 0,
+   "abstract": "Computer-based tests (CBT) are increasingly used in educational institutions, but ensuring exam integrity remains a challenge due to possibilities of cheating and unauthorized behavior. This final year project report presents the design and integration of the IntelliProctor Vision System, an AI-powered proctoring system tailored for computer-based examinations in resource-constrained environments. Developed as a lightweight web-based application, the system utilizes Flask for backend orchestration, SQLite for local data persistence, and computer vision / AI libraries including OpenCV, InsightFace (for facial recognition and verification), and YOLOv8n (for unauthorized object and person detection), alongside SoundDevice for real-time acoustic monitoring. System Capabilities & Architecture: Continuous Face & Identity Verification: Real-time embedding extraction and comparison to detect impersonation and face mismatches. Behavior & Object Monitoring: Real-time detection of multiple faces, gaze diversion (looking away), and unauthorized physical objects/devices via YOLOv8n. Audio & Screen Activity Tracking: Ambient noise/speech detection and browser-level tab-switching detection. Configurable Fairness Thresholds: Dynamic violation tolerances (e.g., face mismatch: 1, multiple faces: 2, looking away: 4, audio: 2, screen activity: 1) designed to reduce false positives. Audit Logging & Admin Dashboard: Persistent event logging paired with timestamped screenshots and integrity scoring for post-exam review. Key Performance Results: Detection Accuracy: Achieved an overall macro-average F1-score of 0.89 across all detection modules. Edge Performance: Maintained ~18 FPS with 78% CPU utilization on low-end hardware (Intel Celeron, 4GB RAM) with an overall storage footprint of under 1GB. Cloud Prototype Benchmark: Achieved ~32 FPS upon cloud container deployment on Hugging Face Spaces (IbnMuhd/IPS). Submitted to the Department of Computer Engineering, Ahmadu Bello University, Zaria, in partial fulfilment of the requirements for the award of Bachelor of Engineering (B.Eng) Degree in Computer Engineering.",
+   "country_codes": [
+    "NG"
+   ],
+   "oa_url": "https://zenodo.org/records/23039714/files/IPS-U18CO1005_105747.pdf"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q3",
+   "id": "https://openalex.org/W7155160174",
+   "doi": "10.64643/ijirtv12i8-191575-459",
+   "title": "CryptoProctor: Secure and Transparent Online Proctoring Using Blockchain",
+   "year": 2026,
+   "type": "article",
+   "venue": "International Journal of Innovative Research in Technology",
+   "authors": [
+    "shiva"
+   ],
+   "cited_by": 0,
+   "abstract": "Online examinations and assessments have become essential and important in today’s education system; however, they face some critical challenges like lack of security, integrity issues and high chance of cheating. Most existing systems depend on centralized platforms, which can be easily manipulated, hacked and tampered with, leading to major concerns for secure online exams. CryptoProctor is a blockchain-based secured online proctoring system that uses a decentralized platform and ensures data integrity, trust, transparency and security for online examinations. The proposed system uses blockchain for storing examination logs and proctoring evidence, while IPFS is used for efficient file storage. The proposed method provides a solution for traditional systems by enhancing the security for examinations by preventing unauthorized access and recording every change made. This makes CryptoProctor a perfect solution for conducting secure online examinations in today’s modern education systems.",
+   "country_codes": [],
+   "oa_url": "https://ijirt.org/publishedpaper/IJIRT191575_PAPER.pdf"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q3",
+   "id": "https://openalex.org/W4312753201",
+   "doi": "10.1109/ficloud57274.2022.00050",
+   "title": "Secure Proctoring of Contactless Handwritten-Assessments with Insufficient Computing Resources using Smartphones",
+   "year": 2022,
+   "type": "conference-paper",
+   "venue": "International Conference on Future Internet of Things and Cloud (FiCloud)",
+   "authors": [
+    "Maha Yaghi",
+    "Zia Farhan",
+    "Lana Qamhieh",
+    "Marah Talal Alhalabi",
+    "Mohamad Mustafa Hammoudi",
+    "Mohammed Yaghi",
+    "Mohammed Asaad Ghazal"
+   ],
+   "cited_by": 1,
+   "abstract": "The novel coronavirus (COVID-19) pandemic has changed many aspects of people’s lives, including education. The pandemic impacted schools, undergraduate, and graduate university education worldwide. Some educational institutions have moved to distance learning to prevent students and their families from getting infected, whereas others have face-to-face examinations to ensure students’ integrity. However, paper-based exams are more likely to increase the virus’s risk. From another perspective, the tremendous sums of papers used during exam preparation contribute significantly to paper waste. Existing proctoring solutions include learning management software or required additional hardware and software setup. In this paper, we propose a mobile application that facilitates the contactless submission of paper-based exams. The app is designed to be a medium where students can view exam questions and write down their solutions on their sheets of paper while in a proctored setting. Instructors can create exams, grade them, and monitor students through the app. The app consists of a cheating detection feature that constantly monitors app switches and network disconnects during test-taking to combat any cheating attempts. Once the exam is over, instructors are provided with the ability to view a list of students’ activities before submission. Once cleared, students can scan their solutions and upload them for grading. Our results show that the proposed tool is low-cost, user-friendly, and reliable and can be used to conduct exams in a safe and healthy environment.",
+   "country_codes": [
+    "AE"
+   ],
+   "oa_url": null
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q3",
+   "id": "https://openalex.org/W7169731347",
+   "doi": "10.1007/s40979-026-00229-7",
+   "title": "Under surveillance: mapping remote proctoring practices in the assessment of nursing students— a scoping review",
+   "year": 2026,
+   "type": "review",
+   "venue": "International Journal for Educational Integrity",
+   "authors": [
+    "Alexis Harerimana",
+    "Ntombifikile Mtshali",
+    "Gugu Gladness Mchunu"
+   ],
+   "cited_by": 1,
+   "abstract": "Remote proctoring has become an essential tool for ensuring academic integrity during online assessments. Evidence highlights the use of several proctoring methods, such as live, AI-based, recorded, and hybrid systems. While these technologies offer significant benefits, they also present challenges, including technical issues, inadequate infrastructure, limited digital literacy, increased stress and anxiety, and privacy concerns. To map the evidence on the use of remote proctoring in the assessment of nursing students. This scoping review employed the framework by Levac et al. (2010). Systematic searches were performed in CINAHL, MEDLINE, Emcare, Scopus, PsycInfo, and Web of Science, complemented by manual searches for studies published between 2015 and 2025. Of the 795 sources, six studies met the inclusion criteria and were included in the thematic analysis. Six studies included an aggregate total of 1,567 nursing students, with individual samples ranging from 17 to 970. The proctoring modalities included live online monitoring, AI-based automated or recorded systems, lockdown browsers, CCTV, and mobile invigilation applications. Remote proctoring was generally perceived as deterring cheating and supporting assessment continuity. Reported challenges included student anxiety, false positives, poor internet connectivity, device incompatibility, browser extension failures, environmental scan errors, device freezing, and incomplete recordings. While remote proctoring can support academic integrity in online assessment, its implementation must balance exam security with student well-being, fairness, and equitable access to digital tools.",
+   "country_codes": [
+    "AU",
+    "ZA"
+   ],
+   "oa_url": "https://link.springer.com/content/pdf/10.1007/s40979-026-00229-7.pdf"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q3",
+   "id": "https://openalex.org/W4395662550",
+   "doi": "10.3844/jcssp.2024.628.640",
+   "title": "An Open-Source Online Examination System to Meet the Integrity Demands of E-Learning",
+   "year": 2024,
+   "type": "article",
+   "venue": "Journal of Computer Science",
+   "authors": [
+    "Abdul Wahab Muzaffar"
+   ],
+   "cited_by": 8,
+   "abstract": "The rise of online learning platforms and the growing demand for remote education emphasize the importance of online exam-proctoring tools. Online proctoring tools presented in the literature require high internet speed and specialized hardware support, posing accessibility challenges for individuals in developing countries. This study aims to develop a solution that relies on something other than high internet speed and high-end hardware components. The proposed solution extracts data generated from keystroke logs, browser history, and applications opened during the assessment to predict online exam cheating. This data is compared to the words in the test using Term Frequency (TF) and Inverse Document Frequency (IDF) to predict cheating. To evaluate the effectiveness of the proposed solution, an experiment was conducted with sixteen undergraduate Software Engineering students divided into two groups of eight students. The groups were given 20-minute-long software engineering and database exams, each comprising 30 MCQS. These exams were conducted with the proposed proctoring tool and only one group was allowed to cheat. Results indicated that the proposed tool effectively detects cheating during exams. This approach can mitigate the digital divide, particularly for individuals lacking high-speed internet access and costly hardware. Consequently, the study proposes an inclusive solution designed to cater to users from diverse demographic backgrounds.",
+   "country_codes": [
+    "SA"
+   ],
+   "oa_url": "https://thescipub.com/pdf/jcssp.2024.628.640.pdf"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q3",
+   "id": "https://openalex.org/W7214562527",
+   "doi": "10.11591/ijere.v15i5.39221",
+   "title": "Evaluating integrity and governance efficiency in blockchain-supported online assessment",
+   "year": 2026,
+   "type": "article",
+   "venue": "International Journal of Evaluation and Research in Education (IJERE)",
+   "authors": [
+    "Айвар Сахипов",
+    "L. A. Smagulova",
+    "А.У. Елепбергенова",
+    "A.Yu. Fedenko"
+   ],
+   "cited_by": 0,
+   "abstract": "With the increasing deployment of remote proctoring systems, there is a noticeable gap in online testing governance due to the lack of credible evidence, which might have adverse implications in terms of trust between the testing platform and its participants. This study, therefore, examines the potential impact of blockchain-powered evidence management on auditability and audit process efficiency in the context of online examinations. In our study, we used an experimental research method and examined the impact of tamper-proof distributed ledger technology on auditability and audit time using a sample of 160 exam sessions divided equally into two groups: a control group (CG, n=80) and an experimental group (EG, n=80). The findings suggest a positive and statistically significant influence of blockchain adoption on auditability (12.5% higher), reaching 96.3% compared to 83.8% in the CG, as well as a 37% reduction in audit time. Furthermore, the inter-rater agreement level reached 0.846. Notably, based on our surveys, test-takers find the process more credible and legitimate without any increased privacy concerns.",
+   "country_codes": [
+    "KZ"
+   ],
+   "oa_url": "https://ijere.iaescore.com/index.php/IJERE/article/download/39221/15241"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q3",
+   "id": "https://openalex.org/W7225811604",
+   "doi": "10.26507/paper.5702",
+   "title": "ExamWatch: Intelligent Real-Time Academic Proctoring System for Detection and Analysis of Irregular Behaviors in Computer-Assisted In-Person Examination Environments",
+   "year": 2026,
+   "type": "conference-paper",
+   "venue": "Encuentro Internacional de Educación en Ingeniería",
+   "authors": [
+    "Juan David Tamayo Quintero",
+    "Silvana Lorena Vallejo Córdoba",
+    "Javier Stiven Vásquez Claros"
+   ],
+   "cited_by": 0,
+   "abstract": "Academic dishonesty in computer-assisted in-person examinations represents a growing challenge for educational institutions. In contexts where students have access to computing devices during assessments, human supervision alone proves insufficient: a single instructor cannot simultaneously monitor the screens of multiple students, creating conditions that favor the unauthorized use of digital resources such as web browsers, messaging applications, locally stored documents, or artificial intelligence tools. Existing solutions, such as lockdown browsers, limit access to certain applications but do not generate verifiable activity records nor provide the instructor with a centralized view of what is happening in the room in real time. Commercial proctoring platforms, on the other hand, are designed for remote examinations, carry high licensing costs, and are not well suited to in-person supervised environments. In response to this gap, the Automata research seedbed at the Tecnológico de Antioquia proposes the development of ExamWatch, a digital academic surveillance system oriented toward strengthening evaluation integrity in in-person computer-assisted examinations. The system aims to automatically and continuously monitor the digital activity of each student during an exam session, detect potentially irregular behaviors based on predefined rules, and present all of this information to the supervising instructor through a centralized interface updated in real time. To achieve this, the project will develop four integrated components: a desktop application installed on student computers that captures operating system activity indicators and transmits them securely to a central server; a webcam-based module that analyzes student presence and facial behavior using computer vision; a backend server that receives, stores, and processes events through an anomaly detection engine; and a web dashboard that allows the instructor to supervise all registered students simultaneously, receive automatic alerts classified by severity, and access a visual history of captured activity. The project is grounded in a principle of transparency and informed consent: students are explicitly notified before each exam about the scope of the monitoring, and all data handling is governed by Colombia's Personal Data Protection Law (Law 1581 of 2012). Captured information is stored securely, used exclusively for academic evaluation purposes, and deleted in accordance with institutional data retention policies. This ethical and legal framework is not an add-on but a core design criterion of the system. The expected outcomes include a functional prototype validated in a controlled simulated exam environment, capable of supporting concurrent student sessions on an institutional local area network with low transmission latency and reliable anomaly detection accuracy. Beyond its technical contribution, ExamWatch represents a replicable model of responsible educational technology development in the Colombian context, and constitutes a meaningful applied learning experience for the seedbed members, integrating skills in software development, computer security, and data ethics.",
+   "country_codes": [
+    "CO"
+   ],
+   "oa_url": "https://acofipapers.org/index.php/eiei/article/download/5702/3068"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q3",
+   "id": "https://openalex.org/W7235921009",
+   "doi": "10.55041/ijsrem69156",
+   "title": "Defending AI-Assisted Assessments Against Adversarial Prompt Injection: A Multi-Layered Architecture With Real-Time Exam Termination",
+   "year": 2026,
+   "type": "article",
+   "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+   "authors": [
+    "Isha Mishra",
+    "Meenakshi Tuwani",
+    "Isha Gupta",
+    "Astha Sharma"
+   ],
+   "cited_by": 0,
+   "abstract": "The rapid adoption of artificial intelligence (AI) in online assessments has introduced critical vulnerabilities, particularly adversarial prompt injection attacks intended to manipulate automated grading and proctoring models. This paper presents a secure AI-based examination framework that combines five foundational defense mechanisms with an Adversarial Prompt Injection Detection and Immediate Termination (APID-IT) protocol. Federated learning is used to support privacy-preserving proctoring, while deep learning supports behavioral and speech anomaly detection. Assessment integrity is strengthened through decentralized exam-paper encryption, AI-assisted question randomization, blockchain-backed audit logs, and compute isolation. At the core of the proposed system, an input-sanitization and semantic-intent classification pipeline monitors candidate inputs before they reach the grading language model. In the simulated evaluation described in this paper, 500 synthetic candidate sessions were considered, including 150 adversarial sessions. The reported results include a 99.2% prompt-injection detection rate, a 0.4% false-positive termination rate, and an average termination latency of 118 ms. These figures are simulation results and should be interpreted in the context of the stated experimental setup.",
+   "country_codes": [],
+   "oa_url": "https://ijsrem.com/uploads/certificates/1794978079069-21cc55582f59-IJSREM69156_main_certificate.pdf"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q3",
+   "id": "https://openalex.org/W7130588415",
+   "doi": "10.1109/icec2nt65402.2025.11379944",
+   "title": "Enhancing Online Exam Outcome Dependability Through a Blockchain-Based Framework for Secure and Transparent Assessment",
+   "year": 2025,
+   "type": "conference-paper",
+   "venue": "International Conference on Electronics and Computing, Communication Networking Automation Technologies (ICEC2NT)",
+   "authors": [
+    "Reddygari Bhanu Swetha",
+    "Shaik Anees Fathima",
+    "Tanju Shaik",
+    "Y. Madhuri",
+    "M. Jaya Sunitha"
+   ],
+   "cited_by": 0,
+   "abstract": "Online examinations that companies rely on more frequently have made traditional centralized Learning Management Systems (LMS) vulnerable to security threats and authentication problems and result manipulation issues. The place of storing examination data in a central location creates risks for intentional changes which compromises the process fairness as well as integrity. Currently deployed blockchain solutions are ineffective because they fail to deliver both economical solutions and scalable systems that work well with AI proctoring functions. This study introduces the BlockchainBased Examination Framework (BEF) as an integrated system which unites multi-LMS operation with blockchain-based safe storage along with AI-powered examination surveillance features for real-time academic dishonesty discovery. The system utilizes Ethereum together with Hyperledger Fabric and Solana blockchains to guarantee result security and activates Zero-Knowledge Proofs (ZKP) and ECDSA signatures for authentication privacy and implements AI models for live examination monitoring. A thorough examination analyzed speed and scalability and financial efficiency together to evaluate these aspects of the three platform frameworks. Solana demonstrates superior performance through its$\\mathbf{6 5, 0 0 0}$Transactions Per Second along with its affordable transaction fee of $0.00025 that makes it the best scalable and efficient choice. The AI-proctoring system demonstrated a 97.8% accuracy level together with a$\\mathbf{2. 2 \\%}$false positive error rate which improved examination security. The research demonstrates blockchain implementation as a critical enhancement for exam security as well as transparency levels. The future project will concentrate on Ethereum Layer-2 scaling alongside deep learning improvements to AI proctoring systems for better cost reduction and flexibility.",
+   "country_codes": [],
+   "oa_url": null
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q3",
+   "id": "https://openalex.org/W7117570048",
+   "doi": "10.1109/icscn67106.2025.11308576",
+   "title": "Blockchain-Powered Trust Framework for Securing Online Examination Integrity and Authenticity Through Smart Validation",
+   "year": 2025,
+   "type": "conference-paper",
+   "venue": "International Conference on Sustainable Communication Networks and Application (ICSCNA)",
+   "authors": [
+    "D. Chandravathi",
+    "M. Swetha",
+    "Sk. Khaja Shareef",
+    "Apathi Haripriya",
+    "Mallareddy Adudhodla",
+    "M Bhavsingh"
+   ],
+   "cited_by": 9,
+   "abstract": "Mass adoption of online learning and remote assessment has created significant challenges to maintaining exam integrity, verifying examinees, and ensuring veracity in scores. Existing solutions are frequently not based on consistent and robust validation mechanisms, and it is easy to commit impersonation, cheating and manipulation of the results. This research proposes deployment of a blockchain-based trust architecture to improve security in online examination systems by using smart validation. The primary objective is to create an all-inclusive system that ensures the veracity of exam takers and the validity of exam records when integrating biometric, behavioral, and the use of smart contract automation. We created a dataset of 50 scenarios from exams that included real world elements (face match confidence, keystroke patters, gaze tracking difference, device information and time logs). Deep learning algorithms were used on the dataset for session classification while dynamic validation criteria were applied by smart contracts and a private Ethereum blockchain for validated results maintained. Four main methods were applied to review the proposed model: rule-based logic, random forest, logistic regression and support vector machine (SVM) models. The outcome showed that the proposed technique gave an accuracy of 92%, an F1-score of 0.92 and a ROC-AUC of 0.95 which is lower than the other approaches. By examining confusion matrices and performing statistical tests, it was proved that the suggested model is both robust and generalizable and it has an unbelievably low p-value of 1.95 × 10−20in comparison with the weakest baseline. This research offers a scalable framework for handling e-proctored high stakes assessments, which is secure and auditable to overcome the current limitations and advances reliable digital educational platforms.",
+   "country_codes": [
+    "IN"
+   ],
+   "oa_url": null
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q3",
+   "id": "https://openalex.org/W7126221684",
+   "doi": "10.1109/icicyta68677.2025.11362739",
+   "title": "Designing a Log Lifecycle System for English Proficiency Tests (EPT)",
+   "year": 2025,
+   "type": "conference-paper",
+   "venue": "International Conference on Intelligent Cybernetics Technology & Applications (ICICyTA)",
+   "authors": [
+    "Priyagung Elza Y.",
+    "Niken Dwi Wahyu Cahyani",
+    "Vera Suryani"
+   ],
+   "cited_by": 0,
+   "abstract": "Online exams scale well but complicate integrity assurance and the maintenance of defensible evidence. This paper proposes a proactive digital forensics platform for English Proficiency Tests (EPT) that operates during live sessions to ensure evidentiary readiness and surface anomalies early for proctor response. Built around a log lifecycle paradigm, the platform integrates continuous evidence handling with deployable analytics through four modules: (i) agent-level capture of Moodle/EPT logs at the source, (ii) secure transport via rsync over SSH, (iii) tamper-evident storage using dual hashes (MD5 and SHA-256) to preserve chain of custody, and (iv) supervised anomaly detection with a Random Forest model embedded in a web dashboard that supports on-demand PDF reports. In a controlled EPT setup, the complete proactive pipeline covering identification, collection, transmission, preservation, analysis, and reporting ran reliably at the session level, yielded actionable examiner views, and left LMS operations unaffected. Compared with reactive log analysis baselines, the proactive design enables earlier, better substantiated decisions and establishes a defensible audit trail aligned with forensic readiness practices (time synchronization, RBAC, and periodic integrity verification). Limitations include evaluation outside production; scalability, LMS integration, user acceptance, and long-term reliability remain to be confirmed. Future work will pursue institution scale trials, richer behavioral features, and comparative evaluations against alternative detectors and commercial proctoring tools to quantify accuracy, latency, and false-positive trade-offs.",
+   "country_codes": [
+    "ID"
+   ],
+   "oa_url": null
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q3",
+   "id": "https://openalex.org/W3121038814",
+   "doi": "10.25046/aj0506202",
+   "title": "Education Value Chain Model for Examination, Grading, and Evaluation Process in Higher Education based on Blockchain Technology",
+   "year": 2020,
+   "type": "article",
+   "venue": "Advances in Science Technology and Engineering Systems Journal",
+   "authors": [
+    "Meyliana Meyliana",
+    "Yakob Utama Chandra",
+    "Cadelina Cassandra",
+    "Surjandy Surjandy",
+    "Erick Fernando",
+    "Henry Antonius Eka Widjaja",
+    "Harjanto Prabowo"
+   ],
+   "cited_by": 6,
+   "abstract": "Blockchain is a solution to improve data integrity and minimize data manipulation. Blockchain technology can be used in student examination management in universities. The process of managing student examination produces some information that can be stored in a blockchain database such as information about the lecturer as the exam creator, exam proctor, student attendance, student exam scores, and the student study continuity status. Blockchain technology ensures student data is valid and reliable, therefore, the company's or organizational trust the teaching and learning process in higher education. This research was conducted using a qualitative approach, which is user center design (UCD) the goal is building a blockchain technology model that can be used by universities in the process of managing student examination, grading, and evaluation. This process will be repeated every semester until students graduate from the university. The propose of this research is to create a business process model based on blockchain technology that can improve data integrity in universities.",
+   "country_codes": [
+    "ID"
+   ],
+   "oa_url": "https://www.astesj.com/publications/ASTESJ_0506202.pdf"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q3",
+   "id": "https://openalex.org/W7224957797",
+   "doi": "10.1109/i2itcon69735.2026.11747358",
+   "title": "CheatLock AI – Locking Out Cheating with Focus and Typing Tracking",
+   "year": 2026,
+   "type": "conference-paper",
+   "venue": "International Conference on Information, Implementation, and Innovation in Technology (I2ITCON)",
+   "authors": [
+    "Neha Prabhakar Rajas",
+    "Srushti Rokade",
+    "Varad Rathor",
+    "Vaibhav Patole",
+    "Sujal Sabne",
+    "Rohan Agasti"
+   ],
+   "cited_by": 0,
+   "abstract": "The increase of remote and online assessments has raised many questions and concerns about how to uphold academic integrity. The current methods for proctoring an online examination typically involve either accessing the user’s screen or watching their physical behavior; thus, there is ample opportunity for anyone taking a test to cheat. As a solution, we present CheatLock AI, a feature-rich proctoring application that operates directly within a web browser. CheatLock uses both eye-tracking and head-tracking technology to monitor candidates in real-time combined with keystroke dynamics and browser focus telemetry to identify any potential areas of questionable behavior during an online exam. CheatLock establishes a protected environment for completing an exam by enforcing full-screen view, disabling clipboard shortcuts and disabling paste/autocomplete capabilities on the candidate’s computer. The timing of keystrokes is monitored and recorded (with no content being captured); loss of focus from the candidate's screen is tracked (this includes scenarios such as when they have changed tabs or minimized their browser window); data from each candidate's webcam is processed locally for gaze tracking and head movements. Behind the scenes, the Analytics Engine collects telemetry, encrypts it and calculates a risk score for each candidate’s exam session using a multimodal fusion model. After the exam is finished, a proctor will receive a timestamped, evidence-based report for each candidate that has completed their exam and can also receive notification when an exam session is at risk of conventional cheating behavior. CheatLock is built with a React frontend (leveraging WebGazer.js and facial recognition technology) supported by a FastAPI backend and also uses Supabase for authentication and database storage making it run entirely in the cloud.",
+   "country_codes": [],
+   "oa_url": null
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q3",
+   "id": "https://openalex.org/W7202142252",
+   "doi": "10.5281/zenodo.21866900",
+   "title": "Blockchain-Enabled Audit Infrastructure for Artificial Intelligence-Driven Online Examination",
+   "year": 2026,
+   "type": "article",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "authors": [
+    "O.P.* Evoh",
+    "V.I.E Anireh",
+    "Bennett E.O.",
+    "DR. O. E. Taylor"
+   ],
+   "cited_by": 0,
+   "abstract": "Abstract: This paper presents the Blockchain subsystem of SecureExam Chain, a multi-modal online examination proctoring platform that integrates deep-learning-based fraud detection with a tamper-resistant audit ledger. The blockchain layer is implemented on a private Ethereum network using Solidity smart contracts, deployed via the Hardhat development framework, and interfaces through MetaMask-authenticated browser sessions. Two purpose-built contracts govern the system: ExamSystemsol, which manages role-based identity, exam life cycle and fraud history; and FraudLog.sol, which provides gas-optimised, privacy-preserving, immutable log of AI-generated fraud events. We describe the full contract architecture, state variables, function signatures, access-control modifiers, event schema, cryptographic privacy scheme, and deployment pipeline. The design ensures that no personally identifiable information (PII) is stored on-chain; instead, keccak256 hashes serve as verifiable integrity anchors that any third-party auditor can confirm without exposing raw student data.",
+   "country_codes": [
+    "NG"
+   ],
+   "oa_url": "https://zenodo.org/records/21866901/files/ISARJST-3102026%20GP.pdf"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "Q3",
+   "id": "https://openalex.org/W4414865133",
+   "doi": "10.7176/jep/16-10-06",
+   "title": "Perspectives on Online Assessment: Reflecting on the Voices of Students and Academics Amidst the COVID-19 Era",
+   "year": 2025,
+   "type": "article",
+   "venue": "",
+   "authors": [
+    "Thembaliphi Jerome Ntshingila",
+    "Lindokuhle Octavia Makhonza"
+   ],
+   "cited_by": 0,
+   "abstract": "The unprecedented change in the education system brought by COVID-19 has affected both students and academics in higher education institutions in many ways, including how assessment was conducted. The methods used to assess students shifted from in-person to virtual platforms. The sudden change from conventional classroom learning to online education has significantly influenced the evaluation processes and the strategies employed for student assessment. Hodges et al. (2020) define emergency online teaching methods as a temporary shift of instructional delivery to an alternate delivery mode due to crisis circumstances. It involves the use of fully remote teaching solutions for instruction or education that would otherwise be delivered face-to-face or as blended or hybrid courses and that will return to that format once the crisis or emergency has abated. This transition has brought about various challenges in maintaining fairness and accuracy in evaluations, emphasizing the importance of modifying assessment approaches to suit the evolving educational setting. The impact of the pandemic on learning and teaching in South Africa varies across different societies because of the social, economic, political, and cultural statuses. During the COVID-19 induced lockdown, students in many rural areas faced significant challenges with online assessment systems, primarily due to limited and unreliable internet access. The digital divide has posed significant obstacles for rural based students, making it difficult for them to engage in assessments fully. This has often impacted on their academic performance and resulted in an unequal learning experience compared to students in urban areas. This paper explores the challenges and experiences faced by students during online assessments amidst the COVID-19 era, particularly as they navigated emergency online teaching methods. Hence this review critically examines various assessment methods used in virtual mode. The focus of this paper employs the qualitative research approach, using convenient sampling to select and interview academics and students in higher education institutions. A case study research design approach was applied, and data collected using focus-group and semi-structured interviews. Data was analysed using the thematic analysis process. One of the significant issues the study found, reveals that the quality and integrity of assessments have been somewhat compromised. It transpired during data presentation that; students did cheat because they were not supervised. In solving the problem of online assessment dishonesty, it was recommended that implementation of online proctoring software programs be used as an effective tool to minimize academic dishonesty in online exams.",
+   "country_codes": [
+    "ZA"
+   ],
+   "oa_url": "https://iiste.org/Journals/index.php/JEP/article/download/63451/65583"
+  }
+ ]
+}

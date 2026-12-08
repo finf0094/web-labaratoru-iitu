@@ -1,0 +1,46 @@
+@startuml
+title Deployment diagram (Kulush Askhat)
+skinparam shadowing false
+node "Student laptop" <<device>> {
+  node "Browser (Chrome / Edge / Firefox / Safari)" {
+    artifact "SPA + Service Worker" as SPA
+    database "IndexedDB\n(event log, answers,\nvideo ring buffer)" as IDB
+  }
+}
+node "Student phone" <<device>> {
+  artifact "Flutter app\n(second camera)" as Flutter
+}
+node "Classroom mini-PC (optional)" <<device>> {
+  artifact "hub\n(relays /sync when\nthe building is offline)" as Hub
+}
+node "Ubuntu server (Docker Compose)" <<execution environment>> {
+  node "caddy" <<container>> {
+    artifact "TLS, static SPA,\nreverse proxy /api" as Caddy
+  }
+  node "api" <<container>> {
+    artifact "Fastify API" as Api
+  }
+  node "worker" <<container>> {
+    artifact "jobs: analysis,\nmerge-audio, retention" as Work
+  }
+  node "postgres" <<container>> {
+    database "PostgreSQL 17" as PG
+  }
+  node "livekit" <<container>> {
+    artifact "LiveKit SFU" as LK
+  }
+  folder "recordings volume" as Vol
+}
+SPA - IDB
+SPA --> Caddy : HTTPS
+SPA --> LK : WebRTC 7881/tcp, 7882/udp
+SPA ..> Hub : HTTPS (room DNS)
+Hub --> Caddy : forward when cloud is back
+Flutter --> Caddy : HTTPS
+Caddy --> Api
+Api --> PG
+Work --> PG
+Api --> Vol
+Work --> Vol
+Api --> LK : tokens / webhooks
+@enduml

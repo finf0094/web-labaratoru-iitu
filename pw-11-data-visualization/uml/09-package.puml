@@ -1,0 +1,38 @@
+@startuml
+title Package diagram — monorepo (pnpm workspaces) (Kulush Askhat)
+skinparam shadowing false
+package "apps" {
+  package "web (Vue 3)" as web {
+    package offline
+    package exam
+    package proctoring
+    package oral
+    package review
+    package authoring
+    package admin
+    package auth
+  }
+  package "api (Fastify)" as api {
+    package "modules" as mods
+    package jobs
+    package hub
+    package db
+  }
+  package "mobile (Flutter)" as mobile
+}
+package "packages" {
+  package "contracts" as contracts
+  package "integrity" as integrity
+}
+package "infra (Docker, Caddy)" as infra
+exam ..> offline : <<import>>
+proctoring ..> offline : <<import>>
+oral ..> offline : <<import>>
+web ..> contracts : <<import>>
+web ..> integrity : <<import>>
+api ..> contracts : <<import>>
+api ..> integrity : <<import>>
+mobile ..> contracts : <<uses API>>
+infra ..> web : builds
+infra ..> api : builds
+@enduml

@@ -1,0 +1,30 @@
+@startuml
+title Activity diagram — server verification of an event batch (Kulush Askhat)
+skinparam shadowing false
+start
+:Receive POST /attempts/:id/sync;
+:Authenticate session, check attempt owner;
+:Lock the attempt row (SELECT … FOR UPDATE);
+repeat :Take next event of the batch;
+  if (seq <= lastSeq?) then (yes)
+    :Skip (already accepted);
+  elseif (seq > lastSeq + 1?) then (gap)
+    :Stop: wait for missing events;
+    break
+  else (next in order)
+    if (prevHash = lastHash\nand hash = SHA-256(prevHash | JCS(event))\nand mac = HMAC(K, hash)?) then (valid)
+      :Append event with server receivedAt;
+      :Update answer projection;
+      :lastSeq := seq, lastHash := hash;
+    else (invalid)
+      :Save chainBrokenAt = seq;
+      :Refuse the rest of the batch;
+      :Send attempt to manual review\n(never annul automatically);
+      break
+    endif
+  endif
+repeat while (more events?) is (yes)
+->no;
+:Return ack (lastSeq), status, deadline, commands;
+stop
+@enduml

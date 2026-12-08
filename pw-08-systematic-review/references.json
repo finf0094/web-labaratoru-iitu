@@ -1,0 +1,1929 @@
+[
+ {
+  "id": "page2021prisma",
+  "type": "article-journal",
+  "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+  "author": [
+   {
+    "family": "Page",
+    "given": "Matthew James"
+   },
+   {
+    "family": "McKenzie",
+    "given": "Joanne E."
+   },
+   {
+    "family": "Bossuyt",
+    "given": "Patrick M."
+   },
+   {
+    "family": "Boutron",
+    "given": "Isabelle"
+   },
+   {
+    "family": "Hoffmann",
+    "given": "Tammy"
+   },
+   {
+    "family": "Mulrow",
+    "given": "Cynthia D."
+   },
+   {
+    "family": "Shamseer",
+    "given": "Larissa"
+   },
+   {
+    "family": "Tetzlaff",
+    "given": "Jennifer"
+   },
+   {
+    "family": "Akl",
+    "given": "Elie A."
+   },
+   {
+    "family": "Brennan",
+    "given": "Sue"
+   },
+   {
+    "family": "Chou",
+    "given": "Roger"
+   },
+   {
+    "family": "Glanville",
+    "given": "Julie"
+   },
+   {
+    "family": "Grimshaw",
+    "given": "Jeremy"
+   },
+   {
+    "family": "Hróbjartsson",
+    "given": "Asbjørn"
+   },
+   {
+    "family": "Lalu",
+    "given": "Manoj Mathew"
+   },
+   {
+    "family": "Tianjing",
+    "given": "Li"
+   },
+   {
+    "family": "Loder",
+    "given": "Elizabeth"
+   },
+   {
+    "family": "Mayo‐Wilson",
+    "given": "Evan"
+   },
+   {
+    "family": "McDonald",
+    "given": "Steve J"
+   },
+   {
+    "family": "McGuinness",
+    "given": "Luke Aidan"
+   }
+  ],
+  "container-title": "BMJ",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "volume": "372",
+  "page": "n71",
+  "DOI": "10.1136/bmj.n71"
+ },
+ {
+  "id": "stroup2000moose",
+  "type": "article-journal",
+  "title": "Meta-analysis of Observational Studies in Epidemiology A Proposal for Reporting",
+  "author": [
+   {
+    "family": "Stroup",
+    "given": "Donna Fox"
+   },
+   {
+    "family": "Berlin",
+    "given": "J A"
+   },
+   {
+    "family": "Morton",
+    "given": "S C"
+   },
+   {
+    "family": "Olkin",
+    "given": "I"
+   },
+   {
+    "family": "Williamson",
+    "given": "G. David"
+   },
+   {
+    "family": "Rennie",
+    "given": "D"
+   },
+   {
+    "family": "Moher",
+    "given": "D"
+   },
+   {
+    "family": "Becker",
+    "given": "B J"
+   },
+   {
+    "family": "Sipe",
+    "given": "T A"
+   },
+   {
+    "family": "Thacker",
+    "given": "S B"
+   }
+  ],
+  "container-title": "JAMA",
+  "issued": {
+   "date-parts": [
+    [
+     2000
+    ]
+   ]
+  },
+  "volume": "283",
+  "issue": "15",
+  "page": "2008–2012",
+  "DOI": "10.1001/jama.283.15.2008"
+ },
+ {
+  "id": "braun2006",
+  "type": "article-journal",
+  "title": "Using thematic analysis in psychology",
+  "author": [
+   {
+    "family": "Braun",
+    "given": "Virginia"
+   },
+   {
+    "family": "Clarke",
+    "given": "Victoria"
+   }
+  ],
+  "container-title": "Qualitative Research in Psychology",
+  "issued": {
+   "date-parts": [
+    [
+     2006
+    ]
+   ]
+  },
+  "volume": "3",
+  "issue": "2",
+  "page": "77–101",
+  "DOI": "10.1191/1478088706qp063oa"
+ },
+ {
+  "id": "kleppmann2019",
+  "type": "paper-conference",
+  "title": "Local-first software: you own your data, in spite of the cloud",
+  "author": [
+   {
+    "family": "Kleppmann",
+    "given": "Martin"
+   },
+   {
+    "family": "Wiggins",
+    "given": "Adam"
+   },
+   {
+    "family": "Hardenberg",
+    "given": "Peter van"
+   },
+   {
+    "family": "McGranaghan",
+    "given": "Mark"
+   }
+  ],
+  "container-title": "ACM SIGPLAN International Symposium on New Ideas, New Paradigms, and Reflections on Programming and Software (Onward!)",
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "page": "154–178",
+  "DOI": "10.1145/3359591.3359737"
+ },
+ {
+  "id": "nigam2021",
+  "type": "article-journal",
+  "title": "A Systematic Review on AI-based Proctoring Systems: Past, Present and Future",
+  "author": [
+   {
+    "family": "Nigam",
+    "given": "Aditya"
+   },
+   {
+    "family": "Pasricha",
+    "given": "Rhitvik"
+   },
+   {
+    "family": "Singh",
+    "given": "Tarishi"
+   },
+   {
+    "family": "Churi",
+    "given": "Prathamesh Padmakar"
+   }
+  ],
+  "container-title": "Education and Information Technologies",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "volume": "26",
+  "issue": "5",
+  "page": "6421–6445",
+  "DOI": "10.1007/s10639-021-10597-x"
+ },
+ {
+  "id": "coghlan2021",
+  "type": "article-journal",
+  "title": "Good Proctor or “Big Brother”? Ethics of Online Exam Supervision Technologies",
+  "author": [
+   {
+    "family": "Coghlan",
+    "given": "Simon"
+   },
+   {
+    "family": "Miller",
+    "given": "Tim"
+   },
+   {
+    "family": "Paterson",
+    "given": "Jeannie"
+   }
+  ],
+  "container-title": "Philosophy & Technology",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "volume": "34",
+  "issue": "4",
+  "page": "1581–1606",
+  "DOI": "10.1007/s13347-021-00476-1"
+ },
+ {
+  "id": "schneier1999",
+  "type": "article-journal",
+  "title": "Secure audit logs to support computer forensics",
+  "author": [
+   {
+    "family": "Schneier",
+    "given": "Bruce"
+   },
+   {
+    "family": "Kelsey",
+    "given": "John M."
+   }
+  ],
+  "container-title": "ACM Transactions on Information and System Security",
+  "issued": {
+   "date-parts": [
+    [
+     1999
+    ]
+   ]
+  },
+  "volume": "2",
+  "issue": "2",
+  "page": "159–176",
+  "DOI": "10.1145/317087.317089"
+ },
+ {
+  "id": "newton2024",
+  "type": "article-journal",
+  "title": "How Common is Cheating in Online Exams and did it Increase During the COVID-19 Pandemic? A Systematic Review",
+  "author": [
+   {
+    "family": "Newton",
+    "given": "Philip Mark"
+   },
+   {
+    "family": "Essex",
+    "given": "Keioni"
+   }
+  ],
+  "container-title": "Journal of Academic Ethics",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "volume": "22",
+  "issue": "2",
+  "page": "323–343",
+  "DOI": "10.1007/s10805-023-09485-5"
+ },
+ {
+  "id": "yoderhimes2022",
+  "type": "article-journal",
+  "title": "Racial, skin tone, and sex disparities in automated proctoring software",
+  "author": [
+   {
+    "family": "Yoder-Himes",
+    "given": "Deborah R."
+   },
+   {
+    "family": "Asif",
+    "given": "Alina"
+   },
+   {
+    "family": "Kinney",
+    "given": "Kaelin"
+   },
+   {
+    "family": "Brandt",
+    "given": "Tiffany J."
+   },
+   {
+    "family": "Cecil",
+    "given": "Rhiannon E."
+   },
+   {
+    "family": "Himes",
+    "given": "Paul"
+   },
+   {
+    "family": "Cashon",
+    "given": "Cara H."
+   },
+   {
+    "family": "Hopp",
+    "given": "Rachel"
+   },
+   {
+    "family": "Ross",
+    "given": "Edna"
+   }
+  ],
+  "container-title": "Frontiers in Education",
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "volume": "7",
+  "page": "881449",
+  "DOI": "10.3389/feduc.2022.881449"
+ },
+ {
+  "id": "nurpeisova2023",
+  "type": "article-journal",
+  "title": "Research on the Development of a Proctoring System for Conducting Online Exams in Kazakhstan",
+  "author": [
+   {
+    "family": "Nurpeisova",
+    "given": "Ardak"
+   },
+   {
+    "family": "Shaushenova",
+    "given": "Anargul"
+   },
+   {
+    "family": "Mutalova",
+    "given": "Zhazira"
+   },
+   {
+    "family": "Ongarbayeva",
+    "given": "Maral"
+   },
+   {
+    "family": "Niyazbekova",
+    "given": "Shakizada Uteulievna"
+   },
+   {
+    "family": "Bekenova",
+    "given": "Anargul"
+   },
+   {
+    "family": "Zhumaliyeva",
+    "given": "Lyazzat"
+   },
+   {
+    "family": "Zhumasseitova",
+    "given": "Samal"
+   }
+  ],
+  "container-title": "Computation",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "volume": "11",
+  "issue": "6",
+  "page": "120",
+  "DOI": "10.3390/computation11060120"
+ },
+ {
+  "id": "shaushenova2021",
+  "type": "article-journal",
+  "title": "Comparison of Russian and Kazakhstan proctoring systems",
+  "author": [
+   {
+    "family": "Shaushenova",
+    "given": "Anargul"
+   },
+   {
+    "family": "Akhmetzhanova",
+    "given": "Sh. E."
+   },
+   {
+    "family": "Ongarbayeva",
+    "given": "Maral"
+   }
+  ],
+  "container-title": "Bulletin of the Karaganda University Pedagogy series",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "volume": "104",
+  "issue": "4",
+  "page": "83–91",
+  "DOI": "10.31489/2021ped4/83-91"
+ },
+ {
+  "id": "james2016",
+  "type": "article-journal",
+  "title": "Tertiary student attitudes to invigilated, online summative examinations",
+  "author": [
+   {
+    "family": "James",
+    "given": "Rosalind"
+   }
+  ],
+  "container-title": "International Journal of Educational Technology in Higher Education",
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "volume": "13",
+  "issue": "1",
+  "page": "19",
+  "DOI": "10.1186/s41239-016-0015-0"
+ },
+ {
+  "id": "badiyani2017",
+  "type": "article-journal",
+  "title": "Experience with Language Online Exam",
+  "author": [
+   {
+    "family": "Badiyani",
+    "given": "Ishita M."
+   }
+  ],
+  "container-title": "SMART MOVES JOURNAL IJELLH",
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "volume": "3",
+  "issue": "7",
+  "URL": "https://ijellh.com/index.php/OJS/article/view/833"
+ },
+ {
+  "id": "hashmi2020",
+  "type": "article-journal",
+  "title": "Medical Student’s Performance and Satisfaction with Online Theory Exams during the Covid-19 Pandemic",
+  "author": [
+   {
+    "family": "Hashmi",
+    "given": "Muhammad Suleman Sadiq"
+   },
+   {
+    "family": "Tabassum",
+    "given": "Afifa"
+   },
+   {
+    "family": "Ali",
+    "given": "Sobia"
+   },
+   {
+    "family": "Ambreen",
+    "given": "Faiza"
+   }
+  ],
+  "container-title": "Medical Forum Monthly",
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "volume": "31",
+  "issue": "10",
+  "URL": "https://medicalforummonthly.com/index.php/mfm/article/view/2569"
+ },
+ {
+  "id": "azzman2021",
+  "type": "article-journal",
+  "title": "Proctoring Test: An Attempt to Improve Fairness during Online Assessment",
+  "author": [
+   {
+    "family": "Azzman",
+    "given": "Nursyuhada"
+   },
+   {
+    "family": "Najib",
+    "given": "Mohd Nadzri Mohd"
+   }
+  ],
+  "container-title": "UiTM Institutional Repositories (Universiti Teknologi MARA)",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "DOI": "10.5281/zenodo.8408977"
+ },
+ {
+  "id": "fatima2021",
+  "type": "article-journal",
+  "title": "Online assessment in undergraduate medical education: Challenges and solutions from a LMIC university",
+  "author": [
+   {
+    "family": "Fatima",
+    "given": "Syeda Sadia"
+   },
+   {
+    "family": "Idress",
+    "given": "Romana"
+   },
+   {
+    "family": "Jabeed",
+    "given": "Kausar"
+   },
+   {
+    "family": "Sabzwari",
+    "given": "Saniya Raghib"
+   },
+   {
+    "family": "Khan",
+    "given": "Sadaf"
+   }
+  ],
+  "container-title": "Pakistan Journal of Medical Sciences",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "volume": "37",
+  "issue": "4",
+  "page": "945–951",
+  "DOI": "10.12669/pjms.37.4.3948"
+ },
+ {
+  "id": "meulmeester2021",
+  "type": "article-journal",
+  "title": "Medical Students’ Perspectives on Online Proctoring During Remote Digital Progress Test",
+  "author": [
+   {
+    "family": "Meulmeester",
+    "given": "Fleur L."
+   },
+   {
+    "family": "Dubois",
+    "given": "Eline A."
+   },
+   {
+    "family": "Es",
+    "given": "C. Krommenhoek-van"
+   },
+   {
+    "family": "Jong",
+    "given": "Peter G. M. de"
+   },
+   {
+    "family": "Langers",
+    "given": "Alexandra M. J."
+   }
+  ],
+  "container-title": "Medical Science Educator",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "volume": "31",
+  "issue": "6",
+  "page": "1773–1777",
+  "DOI": "10.1007/s40670-021-01420-w"
+ },
+ {
+  "id": "felsinger2023",
+  "type": "article-journal",
+  "title": "EXPERIENCES OF CONDUCTING ONLINE EXAM PROCTORING IN LOW-RESOURCE SETTINGS: A SRI LANKAN CASE STUDY",
+  "author": [
+   {
+    "family": "Felsinger",
+    "given": "Dilky N."
+   },
+   {
+    "family": "Halloluwa",
+    "given": "Thilina"
+   },
+   {
+    "family": "Fonseka",
+    "given": "C. L. Ishani"
+   }
+  ],
+  "container-title": "Information Technologies and Learning Tools",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "volume": "93",
+  "issue": "1",
+  "page": "163–177",
+  "DOI": "10.33407/itlt.v93i1.5094"
+ },
+ {
+  "id": "chand2024",
+  "type": "paper-conference",
+  "title": "Insight into the challenges of implementing e - Proctoring exams at a regional university during COVID-19",
+  "author": [
+   {
+    "family": "Chand",
+    "given": "Rajni K."
+   },
+   {
+    "family": "Hussein",
+    "given": "Mohammed Juned"
+   }
+  ],
+  "container-title": "University of the South Pacific Electronic Research Repository (The University of the South Pacific)",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://repository.usp.ac.fj/id/eprint/15114/1/Insight%20into%20the%20challenges%20of%20implementing%20e-Proctoring%20exams%20at%20a%20regional%20university.pdf"
+ },
+ {
+  "id": "yasmin2024",
+  "type": "article-journal",
+  "title": "Challenges in Implementing Online Examination amidst COVID-19 Pandemic",
+  "author": [
+   {
+    "family": "Yasmin",
+    "given": "Camellia"
+   },
+   {
+    "family": "Sinha",
+    "given": "Dharitri"
+   },
+   {
+    "family": "Lahiri",
+    "given": "Sudeshna"
+   }
+  ],
+  "container-title": "Journal of Health Research and Society",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "volume": "3",
+  "issue": "1",
+  "page": "5–15",
+  "DOI": "10.34002/jhrs.v3i0.87"
+ },
+ {
+  "id": "alhoqani2025",
+  "type": "paper-conference",
+  "title": "Artificial Intelligence-Enabled Online Exam Proctoring Systems: Technologies, Challenges, and Scalable Solutions for Remote Education",
+  "author": [
+   {
+    "family": "Al-Hoqani",
+    "given": "Noura"
+   },
+   {
+    "family": "Regula",
+    "given": "Thirupathi"
+   },
+   {
+    "family": "Kumar",
+    "given": "S Gouri Kiran"
+   },
+   {
+    "family": "Battina",
+    "given": "Madhusudhana Rao"
+   },
+   {
+    "family": "Salmi",
+    "given": "Aisha Nasser Al"
+   },
+   {
+    "family": "Ayyaraju",
+    "given": "Kasarapu"
+   }
+  ],
+  "container-title": "IEEE International Conference on Computation, Big-Data and Engineering (ICCBE)",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "page": "179–183",
+  "DOI": "10.1109/iccbe65177.2025.11255752"
+ },
+ {
+  "id": "ali2025",
+  "type": "article-journal",
+  "title": "Navigating the Transition to Remote Online Examinations in Undergraduate Medical Education in a Resource-Limited Setting: A Student Satisfaction and Perception Analysis",
+  "author": [
+   {
+    "family": "Ali",
+    "given": "Sana"
+   },
+   {
+    "family": "Ali",
+    "given": "Syed Muhammad Hammad"
+   },
+   {
+    "family": "Saeed",
+    "given": "Hamayle"
+   },
+   {
+    "family": "Chaudhry",
+    "given": "Minahil Fatima"
+   },
+   {
+    "family": "Khalil",
+    "given": "Javed"
+   },
+   {
+    "family": "Ahsen",
+    "given": "Noor Fatima"
+   }
+  ],
+  "container-title": "Cureus",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "volume": "17",
+  "issue": "5",
+  "page": "e84480",
+  "DOI": "10.7759/cureus.84480"
+ },
+ {
+  "id": "azzahro2025",
+  "type": "article-journal",
+  "title": "Implementing Quilgo to Monitor Online Learning Evaluations: A Qualitative Case Study",
+  "author": [
+   {
+    "family": "Azzahro",
+    "given": "Nursyifa"
+   },
+   {
+    "family": "Dewi",
+    "given": "Citra"
+   },
+   {
+    "family": "Rohmah",
+    "given": "Naelul"
+   }
+  ],
+  "container-title": "Journal of General Education and Humanities",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "volume": "4",
+  "issue": "3",
+  "page": "1051–1068",
+  "DOI": "10.58421/gehu.v4i3.628"
+ },
+ {
+  "id": "eshun2025",
+  "type": "article-journal",
+  "title": "Unpacking the Challenges of Proctored Online Examination in Higher Education: A Case Study of a Ghanaian University",
+  "author": [
+   {
+    "family": "Eshun",
+    "given": "Samuel Nuamah"
+   },
+   {
+    "family": "Manu",
+    "given": "Abigail Abena Owusuwaa"
+   },
+   {
+    "family": "Ocloo",
+    "given": "Patience Emefa Dzandza"
+   },
+   {
+    "family": "Salifu",
+    "given": "Inusah"
+   }
+  ],
+  "container-title": "The International Journal of Assessment and Evaluation",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "volume": "32",
+  "issue": "1",
+  "page": "233–253",
+  "DOI": "10.18848/2327-7920/cgp/v32i01/233-253"
+ },
+ {
+  "id": "ntshingila2025",
+  "type": "article-journal",
+  "title": "Perspectives on Online Assessment: Reflecting on the Voices of Students and Academics Amidst the COVID-19 Era",
+  "author": [
+   {
+    "family": "Ntshingila",
+    "given": "Thembaliphi Jerome"
+   },
+   {
+    "family": "Makhonza",
+    "given": "Lindokuhle Octavia"
+   }
+  ],
+  "container-title": "",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "volume": "16",
+  "issue": "10",
+  "DOI": "10.7176/jep/16-10-06"
+ },
+ {
+  "id": "tandel2025",
+  "type": "article-journal",
+  "title": "Distance Online Exams in Rural India Amid COVID-19: The Engineering Student's Perspectives",
+  "author": [
+   {
+    "family": "Tandel",
+    "given": "Yogendra K."
+   },
+   {
+    "family": "Tandel",
+    "given": "Roshni"
+   },
+   {
+    "family": "Patel",
+    "given": "Jignesh B."
+   }
+  ],
+  "container-title": "Journal of Engineering Education Transformations",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "volume": "38",
+  "issue": "3",
+  "page": "237–249",
+  "DOI": "10.16920/jeet/2024/v38i3/24258"
+ },
+ {
+  "id": "harerimana2026",
+  "type": "article-journal",
+  "title": "Under surveillance: mapping remote proctoring practices in the assessment of nursing students— a scoping review",
+  "author": [
+   {
+    "family": "Harerimana",
+    "given": "Alexis"
+   },
+   {
+    "family": "Mtshali",
+    "given": "Ntombifikile"
+   },
+   {
+    "family": "Mchunu",
+    "given": "Gugu Gladness"
+   }
+  ],
+  "container-title": "International Journal for Educational Integrity",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "volume": "22",
+  "issue": "1",
+  "page": "19",
+  "DOI": "10.1007/s40979-026-00229-7"
+ },
+ {
+  "id": "natawiguna2016",
+  "type": "paper-conference",
+  "title": "Virtualization methods for securing online exam",
+  "author": [
+   {
+    "family": "Natawiguna",
+    "given": "Alvin"
+   },
+   {
+    "family": "Liem",
+    "given": "M. M. Inggriani"
+   }
+  ],
+  "container-title": "International Conference on Data and Software Engineering",
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "page": "1–7",
+  "DOI": "10.1109/icodse.2016.7936145"
+ },
+ {
+  "id": "setiaji2020",
+  "type": "paper-conference",
+  "title": "Assessing User Experience of a Secure Mobile Exam Application using UEQ+",
+  "author": [
+   {
+    "family": "Setiaji",
+    "given": "Bayu"
+   },
+   {
+    "family": "Hayaty",
+    "given": "Mardhiya"
+   },
+   {
+    "family": "Setyanto",
+    "given": "Arief"
+   },
+   {
+    "literal": "Krisnawati"
+   },
+   {
+    "family": "Santoso",
+    "given": "Harry Budi"
+   }
+  ],
+  "container-title": "International Conference on Information and Communications Technology (ICOIACT)",
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "page": "246–251",
+  "DOI": "10.1109/icoiact50329.2020.9332091"
+ },
+ {
+  "id": "muzaffar2024",
+  "type": "article-journal",
+  "title": "An Open-Source Online Examination System to Meet the Integrity Demands of E-Learning",
+  "author": [
+   {
+    "family": "Muzaffar",
+    "given": "Abdul Wahab"
+   }
+  ],
+  "container-title": "Journal of Computer Science",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "volume": "20",
+  "issue": "6",
+  "page": "628–640",
+  "DOI": "10.3844/jcssp.2024.628.640"
+ },
+ {
+  "id": "beevi2025",
+  "type": "article-journal",
+  "title": "Online Exam Proctoring: A Comprehensive Review and Critical Analysis",
+  "author": [
+   {
+    "family": "Hajiram Beevi",
+    "given": "J."
+   }
+  ],
+  "container-title": "Asian Journal of Advanced Academic Research and Analysis",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "volume": "1",
+  "issue": "1",
+  "page": "8–17",
+  "DOI": "10.63258/808bj269"
+ },
+ {
+  "id": "manjula2025",
+  "type": "article-journal",
+  "title": "Watchfull-Eyes: A Gaze Based Tracking System for Exam Integrity Using Computer Vision and Machine Learning",
+  "author": [
+   {
+    "family": "Manjula",
+    "given": "H"
+   },
+   {
+    "family": "Nayana",
+    "given": "G B"
+   },
+   {
+    "family": "Prajwal",
+    "given": "K V"
+   },
+   {
+    "family": "Shashank",
+    "given": "S"
+   },
+   {
+    "family": "Supreeth",
+    "given": "V Ronald"
+   }
+  ],
+  "container-title": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "volume": "09",
+  "issue": "12",
+  "page": "1–9",
+  "DOI": "10.55041/ijsrem55208"
+ },
+ {
+  "id": "rajesh2025",
+  "type": "article-journal",
+  "title": "Smart Proctor: Lightweight, Privacy-Centric Remote Exam Monitoring",
+  "author": [
+   {
+    "family": "Rajesh",
+    "given": "D"
+   },
+   {
+    "family": "Hariharan",
+    "given": "C"
+   },
+   {
+    "family": "Elakkiyan",
+    "given": "S"
+   },
+   {
+    "family": "Harithira",
+    "given": "A"
+   },
+   {
+    "family": "Silambarasan",
+    "given": "B."
+   },
+   {
+    "family": "Kishore",
+    "given": "R"
+   }
+  ],
+  "container-title": "International Journal For Multidisciplinary Research",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "volume": "7",
+  "issue": "6",
+  "DOI": "10.36948/ijfmr.2025.v07i06.64932"
+ },
+ {
+  "id": "alnasser2026",
+  "type": "article",
+  "title": "ExamGuard: A Privacy-Preserving Web-Based Behavioral Analytics System for Online Exam Cheating Detection System",
+  "author": [
+   {
+    "family": "Alnasser",
+    "given": "Ansam_it"
+   }
+  ],
+  "container-title": "Zenodo (CERN European Organization for Nuclear Research)",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.5281/zenodo.19954656"
+ },
+ {
+  "id": "baiasy2026",
+  "type": "article-journal",
+  "title": "Trust: A Web-Based Examination Platform Unifying FIDO2 Password-less Authentication and Lightweight Snapshot-Based Proctoring",
+  "author": [
+   {
+    "family": "Baiasy",
+    "given": "Abdulrahman"
+   },
+   {
+    "family": "Nugraha",
+    "given": "Nugraha"
+   },
+   {
+    "family": "Thohir",
+    "given": "Muhammad Ikhsan"
+   }
+  ],
+  "container-title": "bit-Tech",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "volume": "9",
+  "issue": "1",
+  "page": "908–918",
+  "DOI": "10.32877/bt.v9i1.4009"
+ },
+ {
+  "id": "maheshkumar2026",
+  "type": "article-journal",
+  "title": "Desktop Based Edge AI Proctoring System",
+  "author": [
+   {
+    "family": "Maheshkumar",
+    "given": "Patel Neel"
+   }
+  ],
+  "container-title": "International Journal for Research in Applied Science and Engineering Technology",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "volume": "14",
+  "issue": "1",
+  "page": "432–436",
+  "DOI": "10.22214/ijraset.2026.76876"
+ },
+ {
+  "id": "pane2026",
+  "type": "article-journal",
+  "title": "Analisis Deteksi Kecurangan Ujian Online Dengan Sistem Pakar Berbasis Event Browser Tanpa Kamera: Studi Kasus Penyelenggara Olimpiade Sains Digniti",
+  "author": [
+   {
+    "family": "Pane",
+    "given": "Ade Surya Bakti"
+   },
+   {
+    "family": "Bangun",
+    "given": "Harmiati Bungsu"
+   },
+   {
+    "family": "Rahma",
+    "given": "Astri Mutia"
+   },
+   {
+    "family": "Sitorus",
+    "given": "Erbin"
+   },
+   {
+    "family": "Wijaya",
+    "given": "Rian Farta"
+   },
+   {
+    "family": "Sitorus",
+    "given": "Zulham"
+   }
+  ],
+  "container-title": "Jurnal Nasional Teknologi Komputer",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "volume": "6",
+  "issue": "1",
+  "page": "1–15",
+  "DOI": "10.61306/jnastek.v6i1.337"
+ },
+ {
+  "id": "rajas2026",
+  "type": "paper-conference",
+  "title": "CheatLock AI – Locking Out Cheating with Focus and Typing Tracking",
+  "author": [
+   {
+    "family": "Rajas",
+    "given": "Neha Prabhakar"
+   },
+   {
+    "family": "Rokade",
+    "given": "Srushti"
+   },
+   {
+    "family": "Rathor",
+    "given": "Varad"
+   },
+   {
+    "family": "Patole",
+    "given": "Vaibhav"
+   },
+   {
+    "family": "Sabne",
+    "given": "Sujal"
+   },
+   {
+    "family": "Agasti",
+    "given": "Rohan"
+   }
+  ],
+  "container-title": "International Conference on Information, Implementation, and Innovation in Technology (I2ITCON)",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "page": "1–7",
+  "DOI": "10.1109/i2itcon69735.2026.11747358"
+ },
+ {
+  "id": "yusuf2026",
+  "type": "article-journal",
+  "title": "DEVELOPMENT OF AI-POWERED PROCTORING SYSTEM FOR COMPUTER BASED EXAMINATION",
+  "author": [
+   {
+    "family": "Yusuf",
+    "given": "Ibrahim"
+   }
+  ],
+  "container-title": "Zenodo (CERN European Organization for Nuclear Research)",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.5281/zenodo.23039713"
+ },
+ {
+  "id": "yaghi2022",
+  "type": "paper-conference",
+  "title": "Secure Proctoring of Contactless Handwritten-Assessments with Insufficient Computing Resources using Smartphones",
+  "author": [
+   {
+    "family": "Yaghi",
+    "given": "Maha"
+   },
+   {
+    "family": "Farhan",
+    "given": "Zia"
+   },
+   {
+    "family": "Qamhieh",
+    "given": "Lana"
+   },
+   {
+    "family": "Alhalabi",
+    "given": "Marah Talal"
+   },
+   {
+    "family": "Hammoudi",
+    "given": "Mohamad Mustafa"
+   },
+   {
+    "family": "Yaghi",
+    "given": "Mohammed"
+   },
+   {
+    "family": "Ghazal",
+    "given": "Mohammed Asaad"
+   }
+  ],
+  "container-title": "International Conference on Future Internet of Things and Cloud (FiCloud)",
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "page": "302–306",
+  "DOI": "10.1109/ficloud57274.2022.00050"
+ },
+ {
+  "id": "keyamo2024",
+  "type": "article-journal",
+  "title": "Secure Remote (Home) Electronic Exam Systems: Features, Challenges, and Development of an Offline Model",
+  "author": [
+   {
+    "family": "Keyamo",
+    "given": "Clement Amone"
+   },
+   {
+    "family": "Adebukola",
+    "given": "Onashoga Sadiat"
+   },
+   {
+    "family": "Baale",
+    "given": "Abimbola Adebisi"
+   }
+  ],
+  "container-title": "IJIE (Indonesian Journal of Informatics Education)",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "volume": "8",
+  "issue": "1",
+  "page": "25–37",
+  "DOI": "10.20961/ijie.v8i1.87162"
+ },
+ {
+  "id": "davis2025",
+  "type": "article-journal",
+  "title": "Design and Implementation of a Web-Based Online Exam System with Screen Monitoring for Academic Integrity",
+  "author": [
+   {
+    "family": "Davis",
+    "given": "Rachael"
+   },
+   {
+    "family": "Rahim",
+    "given": "Robbi"
+   }
+  ],
+  "container-title": "Ceddi Journal of Education",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "volume": "4",
+  "issue": "2",
+  "page": "25–32",
+  "DOI": "10.56134/cje.v4i2.105"
+ },
+ {
+  "id": "nugroho2025",
+  "type": "article-journal",
+  "title": "A Horizontally Scalable WebSocket Architecture for Cost-Effective Online Examination Proctoring System on AWS Cloud Infrastructure",
+  "author": [
+   {
+    "family": "Nugroho",
+    "given": "Eko Cahyo"
+   }
+  ],
+  "container-title": "Engineering MAthematics and Computer Science (EMACS) Journal",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "volume": "7",
+  "issue": "1",
+  "page": "115–126",
+  "DOI": "10.21512/emacsjournal.v7i1.12770"
+ },
+ {
+  "id": "mammadov2026",
+  "type": "article",
+  "title": "Conformance Architecture for Network-Isolated Examinations on Candidate Devices with Tamper-Evident Transcripts",
+  "author": [
+   {
+    "family": "Mammadov",
+    "given": "Gulmammad"
+   }
+  ],
+  "container-title": "EdArXiv (OSF Preprints)",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.35542/osf.io/d2jtc_v2"
+ },
+ {
+  "id": "meyliana2020",
+  "type": "article-journal",
+  "title": "Education Value Chain Model for Examination, Grading, and Evaluation Process in Higher Education based on Blockchain Technology",
+  "author": [
+   {
+    "family": "Meyliana",
+    "given": "Meyliana"
+   },
+   {
+    "family": "Chandra",
+    "given": "Yakob Utama"
+   },
+   {
+    "family": "Cassandra",
+    "given": "Cadelina"
+   },
+   {
+    "family": "Surjandy",
+    "given": "Surjandy"
+   },
+   {
+    "family": "Fernando",
+    "given": "Erick"
+   },
+   {
+    "family": "Widjaja",
+    "given": "Henry Antonius Eka"
+   },
+   {
+    "family": "Prabowo",
+    "given": "Harjanto"
+   }
+  ],
+  "container-title": "Advances in Science Technology and Engineering Systems Journal",
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "volume": "5",
+  "issue": "6",
+  "page": "1698–1703",
+  "DOI": "10.25046/aj0506202"
+ },
+ {
+  "id": "chandravathi2025",
+  "type": "paper-conference",
+  "title": "Blockchain-Powered Trust Framework for Securing Online Examination Integrity and Authenticity Through Smart Validation",
+  "author": [
+   {
+    "family": "Chandravathi",
+    "given": "D."
+   },
+   {
+    "family": "Swetha",
+    "given": "M."
+   },
+   {
+    "family": "Shareef",
+    "given": "Sk. Khaja"
+   },
+   {
+    "family": "Haripriya",
+    "given": "Apathi"
+   },
+   {
+    "family": "Adudhodla",
+    "given": "Mallareddy"
+   },
+   {
+    "family": "Bhavsingh",
+    "given": "M"
+   }
+  ],
+  "container-title": "International Conference on Sustainable Communication Networks and Application (ICSCNA)",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "page": "428–435",
+  "DOI": "10.1109/icscn67106.2025.11308576"
+ },
+ {
+  "id": "elza2025",
+  "type": "paper-conference",
+  "title": "Designing a Log Lifecycle System for English Proficiency Tests (EPT)",
+  "author": [
+   {
+    "literal": "Priyagung Elza Y."
+   },
+   {
+    "family": "Cahyani",
+    "given": "Niken Dwi Wahyu"
+   },
+   {
+    "family": "Suryani",
+    "given": "Vera"
+   }
+  ],
+  "container-title": "International Conference on Intelligent Cybernetics Technology & Applications (ICICyTA)",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "page": "180–185",
+  "DOI": "10.1109/icicyta68677.2025.11362739"
+ },
+ {
+  "id": "patil2025",
+  "type": "paper-conference",
+  "title": "EduChainSentinel: A Blockchain-Integrated Real-Time Sentiment Analysis and Exam Proctoring System",
+  "author": [
+   {
+    "family": "Patil",
+    "given": "Tanvi R."
+   },
+   {
+    "family": "Patil",
+    "given": "Sanket"
+   },
+   {
+    "family": "Gurav",
+    "given": "Sayali"
+   },
+   {
+    "family": "Patil",
+    "given": "Siddheshwar Vilas"
+   },
+   {
+    "family": "Patil",
+    "given": "Rajanigandha"
+   },
+   {
+    "family": "Takmare",
+    "given": "Sachin B."
+   },
+   {
+    "family": "Desai",
+    "given": "S"
+   },
+   {
+    "family": "Bhatmare",
+    "given": "Priyanka"
+   }
+  ],
+  "container-title": "IEEE International Conference on Blockchain and Distributed Systems Security (ICBDS)",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "page": "1–6",
+  "DOI": "10.1109/icbds67396.2025.11376906"
+ },
+ {
+  "id": "swetha2025",
+  "type": "paper-conference",
+  "title": "Enhancing Online Exam Outcome Dependability Through a Blockchain-Based Framework for Secure and Transparent Assessment",
+  "author": [
+   {
+    "family": "Swetha",
+    "given": "Reddygari Bhanu"
+   },
+   {
+    "family": "Fathima",
+    "given": "Shaik Anees"
+   },
+   {
+    "family": "Shaik",
+    "given": "Tanju"
+   },
+   {
+    "family": "Madhuri",
+    "given": "Y."
+   },
+   {
+    "family": "Sunitha",
+    "given": "M. Jaya"
+   }
+  ],
+  "container-title": "International Conference on Electronics and Computing, Communication Networking Automation Technologies (ICEC2NT)",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "page": "1–8",
+  "DOI": "10.1109/icec2nt65402.2025.11379944"
+ },
+ {
+  "id": "evoh2026",
+  "type": "article-journal",
+  "title": "Blockchain-Enabled Audit Infrastructure for Artificial Intelligence-Driven Online Examination",
+  "author": [
+   {
+    "family": "Evoh",
+    "given": "O. P."
+   },
+   {
+    "family": "Anireh",
+    "given": "V. I. E."
+   },
+   {
+    "family": "Bennett",
+    "given": "E. O."
+   },
+   {
+    "family": "Taylor",
+    "given": "O. E."
+   }
+  ],
+  "container-title": "Zenodo (CERN European Organization for Nuclear Research)",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.5281/zenodo.21866900"
+ },
+ {
+  "id": "mishra2026",
+  "type": "article-journal",
+  "title": "Defending AI-Assisted Assessments Against Adversarial Prompt Injection: A Multi-Layered Architecture With Real-Time Exam Termination",
+  "author": [
+   {
+    "family": "Mishra",
+    "given": "Isha"
+   },
+   {
+    "family": "Tuwani",
+    "given": "Meenakshi"
+   },
+   {
+    "family": "Gupta",
+    "given": "Isha"
+   },
+   {
+    "family": "Sharma",
+    "given": "Astha"
+   }
+  ],
+  "container-title": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "volume": "10",
+  "issue": "11",
+  "DOI": "10.55041/ijsrem69156"
+ },
+ {
+  "id": "sakhipov2026",
+  "type": "article-journal",
+  "title": "Evaluating integrity and governance efficiency in blockchain-supported online assessment",
+  "author": [
+   {
+    "family": "Sakhipov",
+    "given": "Aivar"
+   },
+   {
+    "family": "Smagulova",
+    "given": "L. A."
+   },
+   {
+    "family": "Yelepbergenova",
+    "given": "A. U."
+   },
+   {
+    "family": "Fedenko",
+    "given": "A. Yu."
+   }
+  ],
+  "container-title": "International Journal of Evaluation and Research in Education (IJERE)",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "volume": "15",
+  "issue": "5",
+  "page": "4068–4079",
+  "DOI": "10.11591/ijere.v15i5.39221"
+ },
+ {
+  "id": "shiva2026",
+  "type": "article-journal",
+  "title": "CryptoProctor: Secure and Transparent Online Proctoring Using Blockchain",
+  "author": [
+   {
+    "literal": "Shiva"
+   }
+  ],
+  "container-title": "International Journal of Innovative Research in Technology",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "volume": "12",
+  "issue": "8",
+  "DOI": "10.64643/ijirtv12i8-191575-459"
+ },
+ {
+  "id": "tamayo2026",
+  "type": "paper-conference",
+  "title": "ExamWatch: Intelligent Real-Time Academic Proctoring System for Detection and Analysis of Irregular Behaviors in Computer-Assisted In-Person Examination Environments",
+  "author": [
+   {
+    "family": "Tamayo Quintero",
+    "given": "Juan David"
+   },
+   {
+    "family": "Vallejo Córdoba",
+    "given": "Silvana Lorena"
+   },
+   {
+    "family": "Vásquez Claros",
+    "given": "Javier Stiven"
+   }
+  ],
+  "container-title": "Encuentro Internacional de Educación en Ingeniería",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "page": "1–4",
+  "DOI": "10.26507/paper.5702"
+ },
+ {
+  "id": "kitchenham2007",
+  "type": "report",
+  "title": "Guidelines for performing systematic literature reviews in software engineering (EBSE Technical Report EBSE-2007-01, version 2.3)",
+  "author": [
+   {
+    "family": "Kitchenham",
+    "given": "Barbara"
+   },
+   {
+    "family": "Charters",
+    "given": "Stuart"
+   }
+  ],
+  "publisher": "Keele University and Durham University",
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  }
+ },
+ {
+  "id": "priem2022openalex",
+  "type": "article",
+  "title": "OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts",
+  "author": [
+   {
+    "family": "Priem",
+    "given": "Jason"
+   },
+   {
+    "family": "Piwowar",
+    "given": "Heather"
+   },
+   {
+    "family": "Orr",
+    "given": "Richard"
+   }
+  ],
+  "container-title": "arXiv",
+  "number": "2205.01833",
+  "DOI": "10.48550/arXiv.2205.01833",
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  }
+ },
+ {
+  "id": "zholdygaliev2026draft",
+  "type": "manuscript",
+  "title": "Сохранность ответов на онлайн-экзаменах при нестабильном интернете: архитектура local-first с журналом событий на хеш-цепочке и её экспериментальная оценка [Preserving answers in online exams under unstable internet: a local-first architecture with a hash-chained event log and its experimental evaluation]",
+  "author": [
+   {
+    "family": "Zholdygaliev",
+    "given": "S."
+   },
+   {
+    "family": "Kulush",
+    "given": "A."
+   },
+   {
+    "family": "Yermukhan",
+    "given": "R."
+   },
+   {
+    "family": "Kamalova",
+    "given": "S."
+   }
+  ],
+  "publisher": "International Information Technology University",
+  "note": "Unpublished manuscript",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  }
+ }
+]

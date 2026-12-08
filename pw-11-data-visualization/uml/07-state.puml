@@ -1,0 +1,22 @@
+@startuml
+title State machine diagram — attempt and connection (Kulush Askhat)
+skinparam shadowing false
+[*] --> Active : start (online or with start code)
+state Active {
+  [*] --> Online
+  Online --> Slow : request > 800 ms\nor 1–2 failures
+  Slow --> Online : fast success
+  Slow --> Offline : 3 failures in a row
+  Online --> Offline : 3 failures in a row
+  Offline --> Online : success / "online" event
+  Offline : answers sealed locally
+  Offline : risk score NOT raised
+}
+Active --> Submitted : student submits
+Active --> Terminated : examiner stops
+Active --> Submitted : deadline + offline window (15 min)\nclosed by worker
+Submitted --> ReadyForReview : analysis done\n(markers, risk score)
+Terminated --> ReadyForReview : analysis done
+ReadyForReview --> Decided : examiner decides
+Decided --> [*] : result published
+@enduml

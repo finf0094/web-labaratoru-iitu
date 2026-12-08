@@ -1,0 +1,21 @@
+@startuml
+title Communication diagram — examiner capture request (Kulush Askhat)
+skinparam shadowing false
+left to right direction
+object ":Examiner UI" as EUI
+object ":review API" as RAPI
+object ":commands table" as CMD
+object ":sync API" as SAPI
+object ":Student sync loop" as SL
+object ":Recorder ring buffer" as RB
+object ":blobs API" as BAPI
+EUI --> RAPI : 1: requestCapture(attempt)
+RAPI --> CMD : 1.1: insert(capture)
+SL --> SAPI : 2: sync(events)
+SAPI --> CMD : 2.1: pending commands
+SAPI --> SL : 2.2: ack + capture command
+SL --> RB : 3: cut fragment (20 s before + after)
+RB --> SL : 3.1: chunks + evidence.fragment event
+SL --> BAPI : 4: upload chunks /chunks/:hash
+SL --> SAPI : 5: sync(evidence.fragment)
+@enduml

@@ -1,0 +1,101 @@
+@startuml
+title Class diagram — core domain model (Kulush Askhat)
+skinparam shadowing false
+hide empty methods
+class User {
+  id: uuid
+  email: text
+  name: text
+  role: Role
+  passwordHash: text (Argon2id)
+}
+class Exam {
+  id: uuid
+  title: text
+  durationMin: int
+  opensAt, closesAt: timestamp
+  profile: jsonb (written / oral, proctoring)
+  publishedAt: timestamp?
+  startCodeEnc: text?
+}
+class Question {
+  id: uuid
+  position: int
+  type: QuestionType
+  text: text
+  options: jsonb
+  correct: jsonb
+  points: int
+}
+class ExamParticipant {
+  examId, userId
+  disabledSignals: SignalKind[]
+}
+class Attempt {
+  id: uuid
+  status: AttemptStatus
+  deadline: timestamp
+  hmacKeyEnc: text
+  lastSeq: int
+  lastHash: text
+  chainBrokenAt: int?
+  riskScore: int?
+  startedOffline: bool
+  --
+  acceptEvents(batch)
+  verifyChain()
+}
+class Event <<append-only>> {
+  seq: int
+  type: EventType
+  data: jsonb
+  at: timestamp
+  prevHash: sha256
+  hash: sha256
+  mac: hex64
+  receivedAt: timestamp
+}
+class Answer {
+  questionId
+  value: jsonb
+  seq: int
+}
+class Blob {
+  hash: sha256
+}
+class Marker {
+  kind: MarkerKind
+  status: MarkerStatus
+  source: client | server
+  discrepancy: bool
+}
+class Decision {
+  verdict: Verdict
+  comment: text
+  score: int?
+  decidedAt: timestamp
+}
+class Command {
+  kind: warn | capture
+  sentAt
+}
+enum AttemptStatus {
+  active
+  terminated
+  submitted
+  ready_for_review
+  decided
+}
+User "1" -- "0..*" Attempt : takes >
+Exam "1" *-- "1..*" Question
+Exam "1" -- "0..*" ExamParticipant
+User "1" -- "0..*" ExamParticipant
+Exam "1" -- "0..*" Attempt
+Attempt "1" *-- "0..*" Event : sealed log
+Attempt "1" *-- "0..*" Answer : projection
+Attempt "1" o-- "0..*" Blob : recorded chunks
+Attempt "1" *-- "0..*" Marker
+Attempt "1" -- "0..1" Decision
+Attempt "1" *-- "0..*" Command
+Attempt ..> AttemptStatus
+@enduml

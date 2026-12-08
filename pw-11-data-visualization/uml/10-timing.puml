@@ -1,0 +1,24 @@
+@startuml
+title Timing diagram — a 60 s connection loss (scenario S3) (Kulush Askhat)
+robust "Network" as N
+robust "Client state" as C
+concise "Answers (local)" as A
+robust "Server copy" as S
+@0
+N is up
+C is online
+A is "3 saved"
+S is "3 answers"
+@20
+N is down
+C is offline
+@25
+A is "5 saved"
+@50
+A is "8 saved"
+@80
+N is up
+C is online
+@80.3
+S is "8 answers"
+@enduml

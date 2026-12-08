@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-08",
+ "openalex_queries": {
+  "Q1": "(\"online exam\" OR \"online examination\" OR \"e-exam\" OR \"remote exam\") AND (proctoring OR invigilation) AND (offline OR connectivity OR \"internet connection\" OR bandwidth OR disconnection)",
+  "Q2": "(\"online exam\" OR \"e-assessment\" OR \"computer-based assessment\") AND (\"offline-first\" OR \"local-first\" OR \"offline mode\" OR \"intermittent connectivity\")",
+  "Q3": "(proctoring) AND (\"tamper-evident\" OR \"hash chain\" OR \"audit log\" OR integrity) AND (exam)"
+ },
+ "arxiv_queries": {
+  "A1": "abs:proctoring AND (abs:exam OR abs:examination)",
+  "A2": "abs:\"online exam\" AND (abs:offline OR abs:connectivity OR abs:network)"
+ },
+ "openalex_filter": "from_publication_date:2015-01-01,to_publication_date:2026-12-31,type:article|preprint|conference-paper|book-chapter|review",
+ "counts": {
+  "Q1": 47,
+  "Q2": 4,
+  "Q3": 456,
+  "A1": 36,
+  "A2": 1
+ },
+ "total": 544
+}

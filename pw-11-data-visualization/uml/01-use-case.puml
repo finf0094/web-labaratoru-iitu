@@ -1,0 +1,42 @@
+@startuml
+title Use case diagram — online exam platform (Kulush Askhat)
+left to right direction
+skinparam shadowing false
+skinparam packageStyle rectangle
+actor Student
+actor Examiner
+actor Administrator
+actor "Phone\n(second camera)" as Phone
+actor "LiveKit server" as LiveKit <<system>>
+rectangle "Exam platform" {
+  usecase "Sign in" as UC0
+  usecase "Take a written exam\n(also without internet)" as UC1
+  usecase "Start offline with\na start code" as UC1b
+  usecase "Take an oral exam\n(video call)" as UC2
+  usecase "Pass preflight check\n(camera, light, device tier)" as UC3
+  usecase "Sync sealed events" as UC4
+  usecase "See published result" as UC5
+  usecase "Author an exam\n(questions, participants)" as UC6
+  usecase "Monitor live attempts" as UC7
+  usecase "Review attempt timeline,\nconfirm or dismiss markers" as UC8
+  usecase "Decide and publish results" as UC9
+  usecase "Manage users" as UC10
+  usecase "Stream second-camera\nevidence" as UC11
+}
+Student --> UC0
+Student --> UC1
+Student --> UC2
+Student --> UC5
+UC1 ..> UC3 : <<include>>
+UC1 ..> UC4 : <<include>>
+UC1b ..> UC1 : <<extend>>
+UC2 ..> UC4 : <<include>>
+UC2 -- LiveKit
+Phone --> UC11
+Examiner --> UC0
+Examiner --> UC6
+Examiner --> UC7
+Examiner --> UC8
+Examiner --> UC9
+Administrator --> UC10
+@enduml

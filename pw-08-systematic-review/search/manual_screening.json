@@ -1,0 +1,504 @@
+{
+ "_criteria": {
+  "E1": "not about a remote/online exam system (paper or in-room CCTV invigilation, courses, other domains)",
+  "E2": "no connectivity/offline aspect and no mechanism for the integrity of exam records",
+  "E3": "not a scholarly primary study or review (course page, blog, guide) or another report of an included study"
+ },
+ "onlineexamsystemandrealtimeproctoring": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Online Exam System and Real Time Proctoring"
+ },
+ "smartproctorlightweightprivacycentricremoteexammonitoring": {
+  "decision": "include",
+  "title": "Smart Proctor: Lightweight, Privacy-Centric Remote Exam Monitoring"
+ },
+ "onlineexamproctoringacomprehensivereviewandcriticalanalysis": {
+  "decision": "include",
+  "title": "Online Exam Proctoring: A Comprehensive Review and Critical Analysis"
+ },
+ "experiencesofconductingonlineexamproctoringinlowresourcesettingsasrilankancasest": {
+  "decision": "include",
+  "title": "EXPERIENCES OF CONDUCTING ONLINE EXAM PROCTORING IN LOW-RESOURCE SETTINGS: A SRI LANKAN CASE STUDY"
+ },
+ "artificialintelligenceenabledonlineexamproctoringsystemstechnologieschallengesan": {
+  "decision": "include",
+  "title": "Artificial Intelligence-Enabled Online Exam Proctoring Systems: Technologies, Challenges, and Scalable Solutions for Remote Education"
+ },
+ "tertiarystudentattitudestoinvigilatedonlinesummativeexaminations": {
+  "decision": "include",
+  "title": "Tertiary student attitudes to invigilated, online summative examinations"
+ },
+ "experiencewithlanguageonlineexam": {
+  "decision": "include",
+  "title": "Experience with Language Online Exam"
+ },
+ "unpackingthechallengesofproctoredonlineexaminationinhighereducationacasestudyofa": {
+  "decision": "include",
+  "title": "Unpacking the Challenges of Proctored Online Examination in Higher Education: A Case Study of a Ghanaian University"
+ },
+ "aiproctoringforofflineexaminationswith2longitudinalstreamconvolutionalneuralnetw": {
+  "decision": "exclude",
+  "reason": "E1",
+  "title": "AI proctoring for offline examinations with 2-Longitudinal-Stream Convolutional Neural Networks"
+ },
+ "ahorizontallyscalablewebsocketarchitectureforcosteffectiveonlineexaminationproct": {
+  "decision": "include",
+  "title": "A Horizontally Scalable WebSocket Architecture for Cost-Effective Online Examination Proctoring System on AWS Cloud Infrastructure"
+ },
+ "virtualizationmethodsforsecuringonlineexam": {
+  "decision": "include",
+  "title": "Virtualization methods for securing online exam"
+ },
+ "examproctoringclassificationusingeyegazedetection": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Exam Proctoring Classification Using Eye Gaze Detection"
+ },
+ "stressanalysisinonlineexaminationusingdeeplearningapproach": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Stress Analysis in Online Examination using Deep Learning Approach"
+ },
+ "acheatingdetectionsysteminonlineexaminationsbasedontheanalysisofeyegazeandheadpo": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "A Cheating Detection System in Online Examinations Based on the Analysis of Eye-Gaze and Head-Pose"
+ },
+ "proctxamaibasedproctoring": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Proct-Xam – AI Based Proctoring"
+ },
+ "statisticalmodelingandanalysisofonlineexaminationsincovid19": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Statistical Modeling and Analysis of Online Examinations in Covid-19"
+ },
+ "hybridaritificialintelligenceandinternetofthingsdrivenproctoringframeworkforsecu": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Hybrid Aritificial Intelligence and Internet of Things-Driven Proctoring Framework for Secure, Scalable, and Ethical Examination Monitoring in Online and Offline Environments"
+ },
+ "statisticalmodelingandanalysisofonlineexaminationsassessingtheprevalenceofcheati": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Statistical Modeling and Analysis of Online Examinations: Assessing the Prevalence of Cheating"
+ },
+ "designandimplementationofawebbasedonlineexamsystemwithscreenmonitoringforacademi": {
+  "decision": "include",
+  "title": "Design and Implementation of a Web-Based Online Exam System with Screen Monitoring for Academic Integrity"
+ },
+ "navigatingtheshiftonlineexaminationformedicalstudentsduringthepandemic": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Navigating The Shift: Online Examination For Medical Students During The Pandemic"
+ },
+ "examguardaprivacypreservingwebbasedbehavioralanalyticssystemforonlineexamcheatin": {
+  "decision": "include",
+  "title": "ExamGuard: A Privacy-Preserving Web-Based Behavioral Analytics System for Online Exam Cheating Detection System"
+ },
+ "challengesinimplementingonlineexaminationamidstcovid19pandemic": {
+  "decision": "include",
+  "title": "Challenges in Implementing Online Examination amidst COVID-19 Pandemic"
+ },
+ "undergraduatestudentsperceptionsoftheuseofonlineexaminationsinanopenanddistancel": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Undergraduate Students’ Perceptions of the Use of Online Examinations in an Open and Distance Learning Environment"
+ },
+ "distanceonlineexamsinruralindiaamidcovid19theengineeringstudentsperspectives": {
+  "decision": "include",
+  "title": "Distance Online Exams in Rural India Amid COVID-19: The Engineering Student's Perspectives"
+ },
+ "medicalstudentsperspectivesononlineproctoringduringremotedigitalprogresstest": {
+  "decision": "include",
+  "title": "Medical Students’ Perspectives on Online Proctoring During Remote Digital Progress Test"
+ },
+ "proctoringtestanattempttoimprovefairnessduringonlineassessment": {
+  "decision": "include",
+  "title": "Proctoring Test: An Attempt to Improve Fairness during Online Assessment"
+ },
+ "opportunitiesandlimitationsofremotetestingthroughonlineproctors": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Opportunities and Limitations of Remote Testing Through Online Proctors"
+ },
+ "objectdetectioninonlineproctoringthroughtwocamerausingfasterrcnn": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Object Detection in Online Proctoring Through Two Camera Using Faster-RCNN"
+ },
+ "insightintothechallengesofimplementingeproctoringexamsataregionaluniversitydurin": {
+  "decision": "include",
+  "title": "Insight into the challenges of implementing e - Proctoring exams at a regional university during COVID-19"
+ },
+ "secureremotehomeelectronicexamsystemsfeatureschallengesanddevelopmentofanoffline": {
+  "decision": "include",
+  "title": "Secure Remote (Home) Electronic Exam Systems: Features, Challenges, and Development of an Offline Model"
+ },
+ "navigatingthetransitiontoremoteonlineexaminationsinundergraduatemedicaleducation": {
+  "decision": "include",
+  "title": "Navigating the Transition to Remote Online Examinations in Undergraduate Medical Education in a Resource-Limited Setting: A Student Satisfaction and Perception Analysis"
+ },
+ "trustawebbasedexaminationplatformunifyingfido2passwordlessauthenticationandlight": {
+  "decision": "include",
+  "title": "Trust: A Web-Based Examination Platform Unifying FIDO2 Password-less Authentication and Lightweight Snapshot-Based Proctoring"
+ },
+ "redesignofonlineproctoredexamsforstemlearnersinhighereducationinstitutionspropos": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Redesign of online proctored exams for STEM learners in higher education institutions: proposal for incorporating higher-order thinking skills and democratic pedagogy via OPERHOT platform"
+ },
+ "implementingquilgotomonitoronlinelearningevaluationsaqualitativecasestudy": {
+  "decision": "include",
+  "title": "Implementing Quilgo to Monitor Online Learning Evaluations: A Qualitative Case Study"
+ },
+ "medicalstudentsperformanceandsatisfactionwithonlinetheoryexamsduringthecovid19pa": {
+  "decision": "include",
+  "title": "Medical Student’s Performance and Satisfaction with Online Theory Exams during the Covid-19 Pandemic"
+ },
+ "areviewofdeeplearningbasedmethodsforexaminationcheatingbehaviordetection": {
+  "decision": "exclude",
+  "reason": "E1",
+  "title": "A Review of Deep Learning-Based Methods for Examination Cheating Behavior Detection"
+ },
+ "assessinguserexperienceofasecuremobileexamapplicationusingueq": {
+  "decision": "include",
+  "title": "Assessing User Experience of a Secure Mobile Exam Application using UEQ+"
+ },
+ "onlineeducationproblemsandprospectsofdevelopment": {
+  "decision": "exclude",
+  "reason": "E3",
+  "title": "Online education: problems and prospects of development"
+ },
+ "analisisdeteksikecuranganujianonlinedengansistempakarberbasiseventbrowsertanpaka": {
+  "decision": "include",
+  "title": "Analisis Deteksi Kecurangan Ujian Online Dengan Sistem Pakar Berbasis Event Browser Tanpa Kamera: Studi Kasus Penyelenggara Olimpiade Sains Digniti"
+ },
+ "watchfulleyesagazebasedtrackingsystemforexamintegrityusingcomputervisionandmachi": {
+  "decision": "include",
+  "title": "Watchfull-Eyes: A Gaze Based Tracking System for Exam Integrity Using Computer Vision and Machine Learning"
+ },
+ "conformancearchitecturefornetworkisolatedexaminationsoncandidatedeviceswithtampe": {
+  "decision": "include",
+  "title": "Conformance Architecture for Network-Isolated Examinations on Candidate Devices with Tamper-Evident Transcripts"
+ },
+ "onlineassessmentinundergraduatemedicaleducationchallengesandsolutionsfromalmicun": {
+  "decision": "include",
+  "title": "Online assessment in undergraduate medical education: Challenges and solutions from a LMIC university"
+ },
+ "howtoprepareformd102effectivelybeyondtraditionallearningmethods": {
+  "decision": "exclude",
+  "reason": "E3",
+  "title": "How to Prepare for MD-102 Effectively: Beyond Traditional Learning Methods"
+ },
+ "whatworkedwhatdidnotuniversityinstructionduringapandemic": {
+  "decision": "exclude",
+  "reason": "E1",
+  "title": "What Worked, What Did Not: University Instruction during a Pandemic"
+ },
+ "onlineassessmentconceptandapplications": {
+  "decision": "exclude",
+  "reason": "E3",
+  "title": "Online assessment: Concept and applications"
+ },
+ "effectofonlineeducationonstudentsengagementandperformance": {
+  "decision": "exclude",
+  "reason": "E1",
+  "title": "EFFECT OF ONLINE EDUCATION ON STUDENTS’ ENGAGEMENT AND PERFORMANCE"
+ },
+ "aidrivenonlineexamproctoringanenhancedmachinelearningapproach": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Ai-Driven Online Exam Proctoring: An Enhanced Machine Learning Approach"
+ },
+ "educhainsentinelablockchainintegratedrealtimesentimentanalysisandexamproctorings": {
+  "decision": "include",
+  "title": "EduChainSentinel: A Blockchain-Integrated Real-Time Sentiment Analysis and Exam Proctoring System"
+ },
+ "integritygaurdanaidrivenproctoringsystemforfaironlineexaminations": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "INTEGRITY GAURD: An AI-Driven Proctoring System for Fair Online Examinations"
+ },
+ "automatedonlineexamproctoringsystemusingcomputervisionhybridmlclassifier": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Automated Online Exam Proctoring System Using Computer Vision Hybrid ML Classifier"
+ },
+ "beyondfacerecognitionamultilayeredapproachtoacademicintegrityinonlineexams": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Beyond Face Recognition: A Multi-Layered Approach to Academic Integrity in Online Exams"
+ },
+ "proctoriserobustonlineexamproctoringsystemusingmovenetcocossdandfaceverification": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Proctorise: Robust online exam proctoring system using MoveNet, COCO-SSD and face verification"
+ },
+ "secureexamaprivacyconsciousaiandbiometricframeworkforonlineassessmentintegrity": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Secure Exam+: A Privacy-Conscious AI and Biometric Framework for Online Assessment Integrity"
+ },
+ "comprehensivesurveillanceacomputervisionapproachtoproctoring": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Comprehensive Surveillance: A Computer Vision Approach to Proctoring"
+ },
+ "offlinemachinebasedproctoredexamination": {
+  "decision": "exclude",
+  "reason": "E1",
+  "title": "Offline Machine-based Proctored Examination"
+ },
+ "amultilayeredaidriveneproctoringsystemusingwearableeegandsecureiotintegrationfor": {
+  "decision": "exclude",
+  "reason": "E1",
+  "title": "A Multi-Layered AI-Driven E-Proctoring System Using Wearable EEG and Secure IoT Integration for Cheating Prevention and Cybersecurity in Online Exams"
+ },
+ "offlineproctoringusingyolov8andvgg16": {
+  "decision": "exclude",
+  "reason": "E1",
+  "title": "Offline Proctoring Using YOLOv8 and VGG-16"
+ },
+ "stepsintakingtheexam": {
+  "decision": "exclude",
+  "reason": "E3",
+  "title": "Steps in Taking the Exam"
+ },
+ "advancingacademicintegritythroughintelligentexaminationoversightacomprehensivefr": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Advancing Academic Integrity Through Intelligent Examination Oversight: A Comprehensive Framework Leveraging Deep Learning and Computer Vision for Next-Generation Automated Proctoring"
+ },
+ "desktopbasededgeaiproctoringsystem": {
+  "decision": "include",
+  "title": "Desktop Based Edge AI Proctoring System"
+ },
+ "developmentofaipoweredproctoringsystemforcomputerbasedexamination": {
+  "decision": "include",
+  "title": "DEVELOPMENT OF AI-POWERED PROCTORING SYSTEM FOR COMPUTER BASED EXAMINATION"
+ },
+ "cryptoproctorblockchainbasedsecuredonlineproctoringsystem": {
+  "decision": "exclude",
+  "reason": "E3",
+  "title": "Cryptoproctor: Blockchain Based Secured Online Proctoring System"
+ },
+ "cryptoproctorsecureandtransparentonlineproctoringusingblockchain": {
+  "decision": "include",
+  "title": "CryptoProctor: Secure and Transparent Online Proctoring Using Blockchain"
+ },
+ "onlineproctoringandassessmentindistancelearningduringcovid19": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "ONLINE PROCTORING AND ASSESSMENT IN DISTANCE LEARNING DURING COVID-19"
+ },
+ "exploringonlineproctoringsolutionsensuringfairandsecureassessment": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Exploring Online Proctoring Solutions: Ensuring Fair and Secure Assessment"
+ },
+ "smartpreparationanaiintegratedunifiedlearningproctoredexaminationplatform": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "SmartPreparation: An AI-Integrated Unified Learning & Proctored Examination Platform"
+ },
+ "realtimeonlineexaminationandintelligentproctoringsystemusingai": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Real-Time Online Examination and Intelligent Proctoring System using AI"
+ },
+ "surveycheatingdetectioninonlineexams": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "SURVEY:CHEATING DETECTION IN ONLINE EXAMS"
+ },
+ "towardsintelligentofflineproctoringaidrivenspatiotemporalbehavioralanalysis": {
+  "decision": "exclude",
+  "reason": "E1",
+  "title": "Towards Intelligent Offline Proctoring: AI-Driven Spatio-Temporal Behavioral Analysis"
+ },
+ "secureproctoringofcontactlesshandwrittenassessmentswithinsufficientcomputingreso": {
+  "decision": "include",
+  "title": "Secure Proctoring of Contactless Handwritten-Assessments with Insufficient Computing Resources using Smartphones"
+ },
+ "opeesonlineproctoredentranceexaminationsystemwithdegreeprogramrecommenderforcoll": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "OPEES: Online Proctored Entrance Examination System with Degree Program Recommender for Colleges and Universities"
+ },
+ "cryptoproctorinelevatingonlineexamsthroughblockchaintechnology": {
+  "decision": "exclude",
+  "reason": "E3",
+  "title": "CryptoProctor In Elevating Online Exams through Blockchain Technology"
+ },
+ "designingwebbasedproctoringsystemforonlineexaminationspirit10intelkomuniversity": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Designing Web Based Proctoring System for Online Examination (SPIRIT 1.0) in Telkom University"
+ },
+ "preferencesandscoresofdifferenttypesofexamsduringcovid19pandemicinfacultyofveter": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Preferences and Scores of Different Types of Exams during COVID-19 Pandemic in Faculty of Veterinary Medicine in Spain: A Cross-Sectional Study of Paper and E-exams"
+ },
+ "undersurveillancemappingremoteproctoringpracticesintheassessmentofnursingstudent": {
+  "decision": "include",
+  "title": "Under surveillance: mapping remote proctoring practices in the assessment of nursing students— a scoping review"
+ },
+ "tokenizationofdigitalassetsforethicalandequitablemodeltraininginanaibasedproctor": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Tokenization of Digital Assets for Ethical and Equitable Model Training in an AI-Based Proctoring Application"
+ },
+ "assuringacademicintegrityofonlinetestinginfundamentalsofaccountingcourses": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Assuring Academic Integrity of Online Testing in Fundamentals of Accounting Courses"
+ },
+ "intelligentofflineexammonitoringsystemforidentifyingsuspiciousbehaviorofthestude": {
+  "decision": "exclude",
+  "reason": "E1",
+  "title": "Intelligent Offline Exam Monitoring System for Identifying Suspicious Behavior of the Student"
+ },
+ "digitalsignalprocessingandmachinelearningforexamfrauddetection": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Digital Signal Processing and Machine Learning for Exam Fraud Detection"
+ },
+ "automatedinvigilationsystemforofflineexammonitoringusingdeeplearning": {
+  "decision": "exclude",
+  "reason": "E1",
+  "title": "Automated Invigilation System for Offline Exam Monitoring Using Deep Learning"
+ },
+ "anopensourceonlineexaminationsystemtomeettheintegritydemandsofelearning": {
+  "decision": "include",
+  "title": "An Open-Source Online Examination System to Meet the Integrity Demands of E-Learning"
+ },
+ "effectivetoolsandstrategiestopromoteacademicintegrityinelearning": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Effective Tools and Strategies to Promote Academic Integrity in e-Learning"
+ },
+ "researchonsomeanticheatingmethodsinonlineuniversityexamsandwaystodealwiththeseis": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Research on Some Anti-Cheating Methods in Online University Exams and Ways to Deal with These Issues"
+ },
+ "evaluatingintegrityandgovernanceefficiencyinblockchainsupportedonlineassessment": {
+  "decision": "include",
+  "title": "Evaluating integrity and governance efficiency in blockchain-supported online assessment"
+ },
+ "examwatchintelligentrealtimeacademicproctoringsystemfordetectionandanalysisofirr": {
+  "decision": "include",
+  "title": "ExamWatch: Intelligent Real-Time Academic Proctoring System for Detection and Analysis of Irregular Behaviors in Computer-Assisted In-Person Examination Environments"
+ },
+ "defendingaiassistedassessmentsagainstadversarialpromptinjectionamultilayeredarch": {
+  "decision": "include",
+  "title": "Defending AI-Assisted Assessments Against Adversarial Prompt Injection: A Multi-Layered Architecture With Real-Time Exam Termination"
+ },
+ "enhancingonlineexamoutcomedependabilitythroughablockchainbasedframeworkforsecure": {
+  "decision": "include",
+  "title": "Enhancing Online Exam Outcome Dependability Through a Blockchain-Based Framework for Secure and Transparent Assessment"
+ },
+ "blockchainpoweredtrustframeworkforsecuringonlineexaminationintegrityandauthentic": {
+  "decision": "include",
+  "title": "Blockchain-Powered Trust Framework for Securing Online Examination Integrity and Authenticity Through Smart Validation"
+ },
+ "assessmentàlamodeimplementinganadaptablelargescalemultivariantonlinedeferredgrad": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Assessment à la Mode: Implementing an Adaptable Large-Scale Multivariant Online Deferred-Grade Exam for Virtual Learning"
+ },
+ "school360xacoherenterplmsemsplatformwithconscientiousgenaitosupportacademicandco": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "\"School 360X: A Coherent ERP-LMS-EMS Platform with Conscientious GenAI to Support Academic and Conduct Exams Privately\""
+ },
+ "ahybriddeeplearningapproachforrealtimecheatingbehaviourdetectioninonlineexamsusi": {
+  "decision": "exclude",
+  "reason": "E1",
+  "title": "A Hybrid Deep Learning Approach for Real-Time Cheating Behaviour Detection in Online Exams Using Video Captured Analysis"
+ },
+ "exammalpracticedetectorarealtimerulebasedcomputervisionsystemwithseatlevelriskhe": {
+  "decision": "exclude",
+  "reason": "E1",
+  "title": "Exam Malpractice Detector: A Real-Time, Rule-Based Computer Vision System with Seat-Level Risk Heatmaps and Automated Evidence Reporting"
+ },
+ "movingassessmentonlineexperienceswithinaschoolofpharmacy": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Moving Assessment Online: Experiences within a School of Pharmacy"
+ },
+ "designingaloglifecyclesystemforenglishproficiencytestsept": {
+  "decision": "include",
+  "title": "Designing a Log Lifecycle System for English Proficiency Tests (EPT)"
+ },
+ "administeringoralandwrittenboardexaminationsremotelyduringthecovid19pandemic": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Administering oral and written board examinations remotely during the COVID‐19 pandemic"
+ },
+ "educationvaluechainmodelforexaminationgradingandevaluationprocessinhighereducati": {
+  "decision": "include",
+  "title": "Education Value Chain Model for Examination, Grading, and Evaluation Process in Higher Education based on Blockchain Technology"
+ },
+ "cheatlockailockingoutcheatingwithfocusandtypingtracking": {
+  "decision": "include",
+  "title": "CheatLock AI – Locking Out Cheating with Focus and Typing Tracking"
+ },
+ "exammateonlineexaminationportal": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "ExamMate-Online Examination Portal"
+ },
+ "invigilensasmartrealtimemalpracticedetectionandmonitoringsystem": {
+  "decision": "exclude",
+  "reason": "E1",
+  "title": "InvigiLens: A Smart, Real-Time Malpractice Detection and Monitoring System"
+ },
+ "eduproctorxaipoweredremoteassessmentmonitor": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "EDU Proctorx: AI Powered Remote Assessment Monitor"
+ },
+ "heliostoolssignedremoteoperationsforsecuremanagementofnondomainwindowsteachingla": {
+  "decision": "exclude",
+  "reason": "E1",
+  "title": "HeliosTools: Signed Remote Operations for Secure Management of Non-Domain Windows Teaching Laboratories"
+ },
+ "blockchainenabledauditinfrastructureforartificialintelligencedrivenonlineexamina": {
+  "decision": "include",
+  "title": "Blockchain-Enabled Audit Infrastructure for Artificial Intelligence-Driven Online Examination"
+ },
+ "200onlmicrobiology": {
+  "decision": "exclude",
+  "reason": "E3",
+  "title": "200-ONL Microbiology"
+ },
+ "privacypreservingonscreenactivitytrackingandclassificationinelearningusingai": {
+  "decision": "exclude",
+  "reason": "E1",
+  "title": "Privacy-Preserving On-Screen Activity Tracking and Classification in E-Learning using AI"
+ },
+ "perspectivesononlineassessmentreflectingonthevoicesofstudentsandacademicsamidstt": {
+  "decision": "include",
+  "title": "Perspectives on Online Assessment: Reflecting on the Voices of Students and Academics Amidst the COVID-19 Era"
+ },
+ "movingonlineroadmapandlongtermforecast": {
+  "decision": "exclude",
+  "reason": "E1",
+  "title": "Moving online: roadmap and long-term forecast"
+ },
+ "imagehashingbasedanomalydetectionforprivacypreservingonlineproctoring": {
+  "decision": "exclude",
+  "reason": "E2",
+  "title": "Image-Hashing-Based Anomaly Detection for Privacy-Preserving Online Proctoring"
+ },
+ "designingairesilientassessmentsusinginterconnectedproblemsatheoreticallygrounded": {
+  "decision": "exclude",
+  "reason": "E1",
+  "title": "Designing AI-Resilient Assessments Using Interconnected Problems: A Theoretically Grounded and Empirically Validated Framework"
+ }
+}

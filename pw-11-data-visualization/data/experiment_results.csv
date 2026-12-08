@@ -1,0 +1,11 @@
+scenario,description,runs,offline_answers,lost,td_min_ms,td_max_ms,td_mean_ms,tui_min_ms,tui_max_ms,tui_mean_ms
+S1,Connection lost 10 s,3,15.0,0,78.0,278.0,210.0,161.0,285.0,242.0
+S2,Connection lost 30 s,6,30.0,0,37.0,290.0,210.0,176.0,299.0,260.0
+S3,Connection lost 60 s,3,15.0,0,55.0,295.0,137.0,241.0,302.0,267.0
+S4,Connection lost 120 s,3,15.0,0,43.0,62.0,55.0,231.0,257.0,247.0
+S5,Server unreachable 60 s,3,15.0,0,9945.0,19133.0,14772.0,10135.0,19139.0,14901.0
+S6,Reload without network,3,6.0,0,51.0,75.0,,,,
+S7,Reload at the moment of answering,6,,5,,,,,,
+S8,Tab closed and reopened,3,,0,539.0,569.0,,,,
+S9,"Slow network (2000 ms, 51 kbit/s)",2,8.0,0,,,,,,
+S10,Answer changed in IndexedDB (tamper),3,,0,335.0,346.0,,,,

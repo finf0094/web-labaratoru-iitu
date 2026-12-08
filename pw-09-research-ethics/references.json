@@ -1,0 +1,569 @@
+[
+ {
+  "id": "belmont1979",
+  "type": "report",
+  "author": [
+   {
+    "literal": "National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1979,
+     4,
+     18
+    ]
+   ]
+  },
+  "title": "The Belmont Report: Ethical principles and guidelines for the protection of human subjects of research",
+  "publisher": "U.S. Department of Health, Education, and Welfare",
+  "publisher-place": "Washington, DC",
+  "URL": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html"
+ },
+ {
+  "id": "apa2017",
+  "type": "report",
+  "author": [
+   {
+    "literal": "American Psychological Association"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "title": "Ethical principles of psychologists and code of conduct (2002, amended effective June 1, 2010, and January 1, 2017)",
+  "publisher": "American Psychological Association",
+  "publisher-place": "Washington, DC",
+  "URL": "https://www.apa.org/ethics/code"
+ },
+ {
+  "id": "iied2014",
+  "type": "report",
+  "author": [
+   {
+    "literal": "International Institute for Environment and Development (IIED)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     3
+    ]
+   ]
+  },
+  "title": "Research ethics: Putting our principles into practice",
+  "collection-title": "Our thinking…",
+  "publisher": "IIED",
+  "publisher-place": "London"
+ },
+ {
+  "id": "acm2018",
+  "type": "report",
+  "author": [
+   {
+    "literal": "Association for Computing Machinery"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "title": "ACM Code of Ethics and Professional Conduct",
+  "publisher": "ACM",
+  "publisher-place": "New York, NY",
+  "URL": "https://www.acm.org/code-of-ethics"
+ },
+ {
+  "id": "bailey2012menlo",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Bailey",
+    "given": "Michael"
+   },
+   {
+    "family": "Dittrich",
+    "given": "David"
+   },
+   {
+    "family": "Kenneally",
+    "given": "Erin"
+   },
+   {
+    "family": "Maughan",
+    "given": "Douglas"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "title": "The Menlo Report",
+  "container-title": "IEEE Security & Privacy",
+  "volume": "10",
+  "issue": "2",
+  "page": "71-75",
+  "DOI": "10.1109/MSP.2012.52"
+ },
+ {
+  "id": "kz2013pdl",
+  "type": "legislation",
+  "author": [
+   {
+    "literal": "Republic of Kazakhstan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013,
+     5,
+     21
+    ]
+   ]
+  },
+  "title": "Law of the Republic of Kazakhstan No. 94-V “On Personal Data and Their Protection”",
+  "URL": "https://adilet.zan.kz/eng/docs/Z1300000094"
+ },
+ {
+  "id": "gdpr2016",
+  "type": "legislation",
+  "author": [
+   {
+    "literal": "European Parliament and Council of the European Union"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     4,
+     27
+    ]
+   ]
+  },
+  "title": "Regulation (EU) 2016/679 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data (General Data Protection Regulation)",
+  "container-title": "Official Journal of the European Union",
+  "volume": "L 119",
+  "page": "1-88",
+  "URL": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+ },
+ {
+  "id": "euaiact2024",
+  "type": "legislation",
+  "author": [
+   {
+    "literal": "European Parliament and Council of the European Union"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     13
+    ]
+   ]
+  },
+  "title": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act)",
+  "container-title": "Official Journal of the European Union",
+  "URL": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+ },
+ {
+  "id": "coghlan2021",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Coghlan",
+    "given": "Simon"
+   },
+   {
+    "family": "Miller",
+    "given": "Tim"
+   },
+   {
+    "family": "Paterson",
+    "given": "Jeannie"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "title": "Good proctor or “Big Brother”? Ethics of online exam supervision technologies",
+  "container-title": "Philosophy & Technology",
+  "volume": "34",
+  "issue": "4",
+  "page": "1581-1606",
+  "DOI": "10.1007/s13347-021-00476-1"
+ },
+ {
+  "id": "yoderhimes2022",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Yoder-Himes",
+    "given": "Deborah R."
+   },
+   {
+    "family": "Asif",
+    "given": "Alina"
+   },
+   {
+    "family": "Kinney",
+    "given": "Kaelin"
+   },
+   {
+    "family": "Brandt",
+    "given": "Tiffany J."
+   },
+   {
+    "family": "Cecil",
+    "given": "Rhiannon E."
+   },
+   {
+    "family": "Himes",
+    "given": "Paul"
+   },
+   {
+    "family": "Cashon",
+    "given": "Cara H."
+   },
+   {
+    "family": "Hopp",
+    "given": "Rachel"
+   },
+   {
+    "family": "Ross",
+    "given": "Edna"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "title": "Racial, skin tone, and sex disparities in automated proctoring software",
+  "container-title": "Frontiers in Education",
+  "volume": "7",
+  "page": "881449",
+  "DOI": "10.3389/feduc.2022.881449"
+ },
+ {
+  "id": "burgess2022",
+  "type": "paper-conference",
+  "author": [
+   {
+    "family": "Burgess",
+    "given": "Ben"
+   },
+   {
+    "family": "Ginsberg",
+    "given": "Avi"
+   },
+   {
+    "family": "Felten",
+    "given": "Edward W."
+   },
+   {
+    "family": "Cohney",
+    "given": "Shaanan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "title": "Watching the watchers: Bias and vulnerability in remote proctoring software",
+  "container-title": "Proceedings of the 31st USENIX Security Symposium",
+  "publisher": "USENIX Association",
+  "DOI": "10.48550/arXiv.2205.03009"
+ },
+ {
+  "id": "meulmeester2021",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Meulmeester",
+    "given": "Fleur L."
+   },
+   {
+    "family": "Dubois",
+    "given": "Eline A."
+   },
+   {
+    "family": "Krommenhoek-van Es",
+    "given": "C."
+   },
+   {
+    "family": "de Jong",
+    "given": "Peter G. M."
+   },
+   {
+    "family": "Langers",
+    "given": "Alexandra M. J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "title": "Medical students’ perspectives on online proctoring during remote digital progress test",
+  "container-title": "Medical Science Educator",
+  "volume": "31",
+  "issue": "6",
+  "page": "1773-1777",
+  "DOI": "10.1007/s40670-021-01420-w"
+ },
+ {
+  "id": "buolamwini2018",
+  "type": "paper-conference",
+  "author": [
+   {
+    "family": "Buolamwini",
+    "given": "Joy"
+   },
+   {
+    "family": "Gebru",
+    "given": "Timnit"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "title": "Gender shades: Intersectional accuracy disparities in commercial gender classification",
+  "container-title": "Proceedings of the 1st Conference on Fairness, Accountability and Transparency",
+  "collection-title": "Proceedings of Machine Learning Research",
+  "volume": "81",
+  "page": "77-91"
+ },
+ {
+  "id": "isbell2023",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Isbell",
+    "given": "Daniel R."
+   },
+   {
+    "family": "Kremmel",
+    "given": "Benjamin"
+   },
+   {
+    "family": "Kim",
+    "given": "Jieun"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "title": "Remote proctoring in language testing: Implications for fairness and justice",
+  "container-title": "Language Assessment Quarterly",
+  "volume": "20",
+  "issue": "4-5",
+  "page": "469-487",
+  "DOI": "10.1080/15434303.2023.2288251"
+ },
+ {
+  "id": "kramer2014",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Kramer",
+    "given": "Adam D. I."
+   },
+   {
+    "family": "Guillory",
+    "given": "Jamie E."
+   },
+   {
+    "family": "Hancock",
+    "given": "Jeffrey T."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "title": "Experimental evidence of massive-scale emotional contagion through social networks",
+  "container-title": "Proceedings of the National Academy of Sciences",
+  "volume": "111",
+  "issue": "24",
+  "page": "8788-8790",
+  "DOI": "10.1073/pnas.1320040111"
+ },
+ {
+  "id": "fanelli2009",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Fanelli",
+    "given": "Daniele"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2009
+    ]
+   ]
+  },
+  "title": "How many scientists fabricate and falsify research? A systematic review and meta-analysis of survey data",
+  "container-title": "PLoS ONE",
+  "volume": "4",
+  "issue": "5",
+  "page": "e5738",
+  "DOI": "10.1371/journal.pone.0005738"
+ },
+ {
+  "id": "narayanan2008",
+  "type": "paper-conference",
+  "author": [
+   {
+    "family": "Narayanan",
+    "given": "Arvind"
+   },
+   {
+    "family": "Shmatikov",
+    "given": "Vitaly"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2008
+    ]
+   ]
+  },
+  "title": "Robust de-anonymization of large sparse datasets",
+  "container-title": "2008 IEEE Symposium on Security and Privacy",
+  "page": "111-125",
+  "publisher": "IEEE",
+  "DOI": "10.1109/SP.2008.33"
+ },
+ {
+  "id": "newton2024",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Newton",
+    "given": "Philip M."
+   },
+   {
+    "family": "Essex",
+    "given": "Keioni"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "title": "How common is cheating in online exams and did it increase during the COVID-19 pandemic? A systematic review",
+  "container-title": "Journal of Academic Ethics",
+  "volume": "22",
+  "issue": "2",
+  "page": "323-343",
+  "DOI": "10.1007/s10805-023-09485-5"
+ },
+ {
+  "id": "team2026article",
+  "type": "manuscript",
+  "author": [
+   {
+    "family": "Zholdygaliev",
+    "given": "Serik"
+   },
+   {
+    "family": "Kulush",
+    "given": "Askhat"
+   },
+   {
+    "family": "Yermukhan",
+    "given": "Ravil"
+   },
+   {
+    "family": "Kamalova",
+    "given": "Sofia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "title": "Preserving answers in online exams over unstable internet: A local-first architecture with a hash-chained event log and its experimental evaluation",
+  "genre": "Unpublished manuscript (in Russian)",
+  "publisher": "International Information Technology University",
+  "publisher-place": "Almaty"
+ },
+ {
+  "id": "examrepo2026",
+  "type": "software",
+  "author": [
+   {
+    "family": "Zholdygaliev",
+    "given": "Serik"
+   },
+   {
+    "family": "Kulush",
+    "given": "Askhat"
+   },
+   {
+    "family": "Yermukhan",
+    "given": "Ravil"
+   },
+   {
+    "family": "Kamalova",
+    "given": "Sofia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "title": "exam — online exams that keep working without internet (source code, README and AGENTS.md)",
+  "URL": "https://github.com/siko-zh/exam-platform"
+ }
+]

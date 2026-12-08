@@ -1,0 +1,27 @@
+id,source,comment,category,decision,action,section,group,status
+R1-1,R1,"Novelty claims 2–4 untested but stated as results in §5",critical,accept,"Split novelty: evaluated (1, 5) vs designed (2–4)",Abs; 2.5; 5,Novelty & conclusion,done in text
+R1-2,R1,"2–6 runs, no uncertainty; independence of outage length not tested",critical,accept,"Median, range, coverage, bounds; 20 runs for S1–S5",3.3; 4.1,Results,text done; runs needed
+R1-3,R1,"Save time: median 15, medians 17/13, mean 16 ms",major,accept,"One statistic everywhere from raw data",Abs; 4.4; 5,Results,needs raw data
+R1-4,R1,"32 runs in Table 2 vs 31 in text; answers per scenario missing",major,accept,"Add “answers” column to Table 2",3.3,Methods,needs raw data
+R1-5,R1,"All parts on one VM; 230 of 250 req/s",major,partly,"Report CPU; second VM in re-run",3.2; 4.4,Methods,runs needed
+R1-6,R1,"No video in load test; video share not in Table 2",major,accept,"Add scenario row; state scope",3.3; 4.4,Methods,done in text
+R1-7,R1,"Chrome only, emulated camera; not in abstract",major,partly,"Scope in abstract; Firefox run planned",Abs; 4.5,Discussion & limitations,done in text
+R1-8,R1,"RQs lack criteria and miss the analogue objective",major,accept,"Four RQs with pass criteria",1; 3.3,Abstract & introduction,done in text
+R1-9,R1,"Analogue table from vendor texts; no selection rule; own system all “+”",major,accept,"Selection paragraph; K3–K4 “designed”",2.3,Literature & analogues,done in text
+R1-10,R1,"“Confirmed answer” undefined; S7 label before write",major,accept,"Define committed answer; report S7 in abstract",Abs; 3.3; 4.2,Results,done in text
+R1-11,R1,"Only a naive tamper test",major,accept,"Add S10b–S10d",3.3; 4.3,Methods,runs needed
+R1-12,R1,"Figure defects (overlap, overflow, no legend for box plot)",minor,accept,"Redraw; full captions",Figs 1–3,Figures & references,done in text
+R1-13,R1,"Mixed reference style; missing data",minor,accept,"One rule; OpenAlex fixes",Refs,Figures & references,done in text
+R1-14,R1,"Name order, decimals, “ten scenarios”",minor,accept,"Copy-edit",Front; 2.5; 4.4,Abstract & introduction,done in text
+R1-15,R1,"Thin implications for universities",major,partly,"Implications paragraph",4.5; 5,Discussion & limitations,done in text
+R1-16,R1,"“Impossible” to modify existing systems",minor,accept,"Design argument instead",2.4,Literature & analogues,done in text
+R1-17,R1,"T_d polled every 200 ms",major,accept,"Use server receive time",3.3; 4.1,Methods,runs needed
+R2-1,R2,"No threat model; key is non-extractable but usable",critical,accept,"Attackers A1–A3 paragraph",3.1; 4.3,Methods,done in text
+R2-2,R2,"Deleted unsent tail events not detectable",major,partly,"Limitation; checkpoints as future work",4.3; 4.5,Discussion & limitations,done in text
+R2-3,R2,"Whose clock defines the deadline?",major,accept,"Describe clock offset and clamping",3.1,Methods,done in text
+R2-4,R2,"IndexedDB eviction",minor,partly,"Mention persist() check",3.1,Methods,done in text
+R2-5,R2,"No versions, commit, raw data",major,accept,"Versions table; availability note",3.2,Methods,done in text
+R2-6,R2,"Energy cost of proctoring not measured",major,reject,"Out of scope; claim reworded",2.5,Novelty & conclusion,not done
+R2-7,R2,"No baseline system",minor,reject,"Not like-for-like; S5 vs S1–S4",3.3,Methods,not done
+R2-8,R2,"Abstract too long",minor,partly,"Shorten abstract, keep title",Abs,Abstract & introduction,done in text
+R2-9,R2,"Privacy of local video not discussed",major,accept,"Ethics paragraph",4.5,Discussion & limitations,done in text
