@@ -1,10 +1,16 @@
 # Research Methods — лабораторные и практические работы (IITU)
 
-Все шесть работ выполнены на одну сквозную тему, чтобы они складывались в единое исследование (заготовку для дипломной работы):
+Работы 1–6 выполнены на одну сквозную тему, чтобы они складывались в единое исследование (заготовку для дипломной работы):
 
 > **Design and Evaluation of an Agentic AI Platform Integrating the Agent Loop, Model Context Protocol (MCP) Tools and Retrieval-Augmented Generation (RAG)**
 >
 > *Проектирование и оценка агентной AI-платформы с интеграцией агентного цикла (agent loop), инструментов через Model Context Protocol (MCP) и генерации с дополнением извлечённой информацией (RAG).*
+
+Работы **PW7–PW11 и End of Term** сделаны на тему дипломного проекта:
+
+> **Development of a Web-Based System for Written and Oral Online Examinations with Adaptive Proctoring under Unstable Internet Conditions** — веб-система для онлайн-экзаменов, которая не теряет ответы при обрыве интернета.
+
+В этих папках есть `README.md`, шпаргалка `explanation.md` и текст выступления `speech.md`. Собрать: `./build.sh pw-11` или `./build.sh end-term`.
 
 Отчёты написаны на английском (как и задания). Они следуют структуре из лекционных материалов курса (*Writing a Research Report*, *How to Write an Effective Research Report*, *Research Methodology: An Introduction*): Title → Table of Contents → Abstract → основная часть → Conclusion → References → Appendices. Тип исследования классифицирован по Kothari, этапы соотнесены с research process.
 
@@ -18,6 +24,12 @@
 | [`pw-04-citation-and-literature-review/`](pw-04-citation-and-literature-review/) | **Practical Work 4.** Citation styles, Zotero, literature review | Задание 1 — источники 10 типов в APA, Chicago, IEEE, MLA; задание 2 — библиотека для Zotero (RIS/BibTeX) и документы с цитатами в 4 стилях; задание 3 — обзор литературы |
 | [`pw-05-research-methodology/`](pw-05-research-methodology/) | **Practical Work 5.** Research plan and methodology | RQ/гипотезы, дизайн исследования, выборка (со скриптом расчёта), методы и инструменты сбора данных, процесс, анализ, summary; приложения: гайд интервью, анкета SUS/TAM, спецификация датасетов, форма согласия |
 | [`pw-06-research-report/`](pw-06-research-report/) | **Practical Work 6.** Writing a research report | Полный отчёт по малому реальному эксперименту про **RAG**: 5 методов поиска для казахского языка на датасете KazQAD (1 929 вопросов ЕНТ); Introduction, Methodology, Results, Discussion, Conclusion, References (IEEE), Appendices; код и графики; имя студента подставляется из `student.json` |
+| [`pw-07-critical-evaluation/`](pw-07-critical-evaluation/) | **Practical Work 7.** Critical evaluation of research | *Тема диплома (exam platform).* Критический разбор двух статей по онлайн-прокторингу |
+| [`pw-08-systematic-review/`](pw-08-systematic-review/) | **Practical Work 8.** Systematic review (PRISMA 2020) | 513 записей из OpenAlex и arXiv → 43 исследования, 4 темы, статья в формате EKTU |
+| [`pw-09-research-ethics/`](pw-09-research-ethics/) | **Practical Work 9.** Research ethics | Этика прокторинга: согласие, персональные данные, протокол пилота |
+| [`pw-10-peer-review/`](pw-10-peer-review/) | **Practical Work 10.** Peer review simulation | Рецензия на статью команды про exam platform |
+| [`pw-11-data-visualization/`](pw-11-data-visualization/) | **Practical Work 11.** Visualization of research data | 12 рисунков без bar/pie/line, интерактивный дашборд и 11 UML-диаграмм платформы |
+| [`end-term-diploma/`](end-term-diploma/) | **End of Term.** Первая часть дипломного проекта | Титульные листы из шаблона, аннотации на 3 языках, введение, теоретическая глава (8 таблиц, 10 диаграмм, 13 аналогов), заключение, 63 источника |
 | [`common/`](common/) | Общие ресурсы | `references.json` — единая база проверенных источников (CSL-JSON); `csl/` — стили APA, Chicago, IEEE, MLA; `reference.docx` — шаблон оформления Word |
 | [`build.sh`](build.sh) | Сборка | Собирает все отчёты в DOCX |
 
@@ -56,7 +68,7 @@ cd web-labaratoru-iitu
 Скрипт:
 
 1. для ПР4 запускает `tools/generate_citations.py` (генерирует списки литературы в 4 стилях и файлы для Zotero);
-2. для каждой папки `lab-*` и `pw-*` вызывает Pandoc с `--citeproc`: ссылки вида `[@lewis2020]` в тексте превращаются в нумерованные ссылки IEEE `[1]`, а в конце формируется список литературы из `common/references.json`;
+2. для каждой папки `lab-*`, `pw-*` и `end-term-*` вызывает Pandoc с `--citeproc`: ссылки вида `[@lewis2020]` в тексте превращаются в нумерованные ссылки IEEE `[1]`, а в конце формируется список литературы из `common/references.json`;
 3. применяет шаблон `common/reference.docx` (Times New Roman 12, интервал 1,5, поля 3/1,5/2/2 см, таблицы с рамками) и добавляет оглавление.
 
 ### 3. ПР6: имя, группа и эксперимент

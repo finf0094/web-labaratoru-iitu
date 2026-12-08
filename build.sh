@@ -51,11 +51,12 @@ for dir in lab-* pw-* end-term-*; do
   fi
   # A work may carry build.conf (PW7+): OUT_NAME (file name), PROFILE (formatting profile of
   # common/make_reference_docx.py), CSL (citation style), TOC (1/0), FILTERS (Lua filters),
-  # PRE (a command run first, e.g. figure generation), BIBFILE (bibliography). references.json in the folder replaces
+  # PRE (a command run first, e.g. figure generation), POST (a command run on the built file, which
+  # is passed as $1), BIBFILE (bibliography). references.json in the folder replaces
   # the common bibliography.
-  bib="$BIB"; csl="common/csl/ieee.csl"; toc=(--toc --toc-depth 2)
+  bib="$BIB"; csl="common/csl/ieee.csl"; toc=(--toc --toc-depth 2); POST=""
   if [ -f "$dir/build.conf" ]; then
-    OUT_NAME=""; PROFILE=""; CSL=""; TOC=1; FILTERS=""; PRE=""; BIBFILE=""
+    OUT_NAME=""; PROFILE=""; CSL=""; TOC=1; FILTERS=""; PRE=""; POST=""; BIBFILE=""
     # shellcheck disable=SC1090
     source "$dir/build.conf"
     if [ -n "$PRE" ]; then (eval "$PRE") >/dev/null; fi
@@ -79,5 +80,6 @@ for dir in lab-* pw-* end-term-*; do
     "${toc[@]}" \
     "${extra[@]}" \
     -o "$out"
+  if [ -n "$POST" ]; then (set -- "$out"; eval "$POST"); fi
   echo "built $out"
 done
